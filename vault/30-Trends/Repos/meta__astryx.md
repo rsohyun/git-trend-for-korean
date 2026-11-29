@@ -2,13 +2,13 @@
 repo: meta/astryx
 url: https://github.com/meta/astryx
 language: TypeScript
-stars: 33554
+stars: 33719
 summary: "사람과 AI 어시스턴트가 함께 웹 애플리케이션을 만들 수 있도록 지원하는 오픈소스 디자인 시스템입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "디자인 시스템", "UI 컴포넌트"]
 first_seen: 2026-11-08
-last_seen: 2026-11-28
-appearances: 20
+last_seen: 2026-11-29
+appearances: 21
 tags: [ai-trend, repo]
 ---
 # meta/astryx
@@ -51,3 +51,4 @@ tags: [ai-trend, repo]
 | 2026-11-26 | – | 10위 (+2,635) | – | 33,176 |
 | 2026-11-27 | – | 10위 (+2,519) | – | 33,393 |
 | 2026-11-28 | – | 10위 (+2,306) | – | 33,554 |
+| 2026-11-29 | – | 10위 (+2,042) | – | 33,719 |

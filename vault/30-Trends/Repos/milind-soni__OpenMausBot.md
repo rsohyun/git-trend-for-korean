@@ -2,13 +2,13 @@
 repo: milind-soni/OpenMausBot
 url: https://github.com/milind-soni/OpenMausBot
 language: TypeScript
-stars: 28608
+stars: 28856
 summary: "채팅 앱 형태로 여러 인공지능 봇과 대화하며 작업을 맡길 수 있는 오픈소스 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "기기 유틸"]
 first_seen: 2026-11-06
-last_seen: 2026-11-28
-appearances: 21
+last_seen: 2026-11-29
+appearances: 22
 tags: [ai-trend, repo]
 ---
 # milind-soni/OpenMausBot
@@ -51,3 +51,4 @@ tags: [ai-trend, repo]
 | 2026-11-26 | – | – | 3위 (+22,391) | 27,895 |
 | 2026-11-27 | – | – | 3위 (+22,590) | 28,227 |
 | 2026-11-28 | – | – | 3위 (+22,900) | 28,608 |
+| 2026-11-29 | – | – | 3위 (+23,013) | 28,856 |

@@ -2,13 +2,13 @@
 repo: XiaoYouChR/Ghost-Downloader-3
 url: https://github.com/XiaoYouChR/Ghost-Downloader-3
 language: Python
-stars: 19973
+stars: 20582
 summary: "다양한 프로토콜과 웹사이트의 파일을 안정적으로 내려받을 수 있는 통합 다운로더입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "기기 유틸"]
 first_seen: 2026-11-20
-last_seen: 2026-11-28
-appearances: 9
+last_seen: 2026-11-29
+appearances: 10
 tags: [ai-trend, repo]
 ---
 # XiaoYouChR/Ghost-Downloader-3
@@ -40,3 +40,4 @@ tags: [ai-trend, repo]
 | 2026-11-26 | 15위 (+951) | – | – | 18,415 |
 | 2026-11-27 | 15위 (+889) | – | – | 19,306 |
 | 2026-11-28 | 15위 (+836) | – | – | 19,973 |
+| 2026-11-29 | 15위 (+654) | – | – | 20,582 |
