@@ -2,13 +2,13 @@
 repo: Tracer-Cloud/opensre
 url: https://github.com/Tracer-Cloud/opensre
 language: Python
-stars: 16451
+stars: 16754
 summary: "실패한 CI/CD 빌드의 원인을 분석하고 해결책을 찾아 수정안을 만들어 주는 오픈소스 CLI 에이전트입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "CI/CD", "AI 에이전트"]
 first_seen: 2026-11-20
-last_seen: 2026-11-29
-appearances: 10
+last_seen: 2026-11-30
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # Tracer-Cloud/opensre
@@ -40,3 +40,4 @@ CI/CD 빌드가 실패했을 때 개발자가 직접 로그를 분석하고 원�
 | 2026-11-27 | 13위 (+327) | – | – | 15,883 |
 | 2026-11-28 | 13위 (+328) | – | – | 16,180 |
 | 2026-11-29 | 13위 (+272) | – | – | 16,451 |
+| 2026-11-30 | 13위 (+309) | – | – | 16,754 |

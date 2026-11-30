@@ -2,13 +2,13 @@
 repo: HKUDS/DeepTutor
 url: https://github.com/HKUDS/DeepTutor
 language: Python
-stars: 64054
+stars: 64347
 summary: "DeepTutor는 개인 맞춤형 평생 학습을 제공하는 AI 기반 튜터링 플랫폼입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "교육", "개발자 도구"]
 first_seen: 2026-11-06
-last_seen: 2026-11-29
-appearances: 23
+last_seen: 2026-11-30
+appearances: 24
 tags: [ai-trend, repo]
 ---
 # HKUDS/DeepTutor
@@ -56,3 +56,4 @@ DeepTutor는 사용자의 학습 이력과 목표를 기반으로 맞춤형 학�
 | 2026-11-27 | – | – | 10위 (+20,206) | 63,459 |
 | 2026-11-28 | – | – | 10위 (+19,184) | 63,853 |
 | 2026-11-29 | – | – | 10위 (+17,009) | 64,054 |
+| 2026-11-30 | – | – | 10위 (+15,346) | 64,347 |

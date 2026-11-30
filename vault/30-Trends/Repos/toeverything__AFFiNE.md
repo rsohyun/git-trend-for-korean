@@ -2,13 +2,13 @@
 repo: toeverything/AFFiNE
 url: https://github.com/toeverything/AFFiNE
 language: TypeScript
-stars: 79956
+stars: 80441
 summary: "문서 작성, 백서, 일정 관리, 시각적 화이트보드 기능을 하나로 합친 오픈소스 지식 관리 도구입니다."
 main_category: "생산성"
 categories: ["생산성", "지식 관리", "개발자 도구"]
 first_seen: 2026-11-20
-last_seen: 2026-11-29
-appearances: 10
+last_seen: 2026-11-30
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # toeverything/AFFiNE
@@ -41,3 +41,4 @@ tags: [ai-trend, repo]
 | 2026-11-27 | 14위 (+525) | – | – | 79,061 |
 | 2026-11-28 | 14위 (+474) | – | – | 79,523 |
 | 2026-11-29 | 14위 (+498) | – | – | 79,956 |
+| 2026-11-30 | 14위 (+458) | – | – | 80,441 |

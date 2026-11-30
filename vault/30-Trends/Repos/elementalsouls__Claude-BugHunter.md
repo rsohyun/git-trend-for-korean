@@ -2,13 +2,13 @@
 repo: elementalsouls/Claude-BugHunter
 url: https://github.com/elementalsouls/Claude-BugHunter
 language: Python
-stars: 27455
+stars: 28807
 summary: "Claude Code에 버그 사냥과 외부 모의 해킹(Red-team) 전문 지식을 추가해 주는 도구 모음입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "AI 에이전트"]
 first_seen: 2026-11-16
-last_seen: 2026-11-29
-appearances: 13
+last_seen: 2026-11-30
+appearances: 14
 tags: [ai-trend, repo]
 ---
 # elementalsouls/Claude-BugHunter
@@ -43,3 +43,4 @@ tags: [ai-trend, repo]
 | 2026-11-27 | 1위 (+1,597) | – | 17위 (+18,637) | 24,863 |
 | 2026-11-28 | 1위 (+1,608) | – | 17위 (+20,246) | 26,288 |
 | 2026-11-29 | 1위 (+1,367) | – | 17위 (+21,662) | 27,455 |
+| 2026-11-30 | 1위 (+1,221) | – | 17위 (+22,883) | 28,807 |

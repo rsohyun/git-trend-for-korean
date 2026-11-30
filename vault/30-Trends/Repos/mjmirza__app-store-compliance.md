@@ -2,13 +2,13 @@
 repo: mjmirza/app-store-compliance
 url: https://github.com/mjmirza/app-store-compliance
 language: Shell
-stars: 8690
+stars: 9260
 summary: "앱스토어와 구글 플레이의 앱 심사 반려를 미리 막아 주는 검사 도구이자 대응 지침서입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "모바일 앱", "보안"]
 first_seen: 2026-11-20
-last_seen: 2026-11-29
-appearances: 10
+last_seen: 2026-11-30
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # mjmirza/app-store-compliance
@@ -41,3 +41,4 @@ tags: [ai-trend, repo]
 | 2026-11-27 | 12위 (+562) | – | – | 7,118 |
 | 2026-11-28 | 12위 (+530) | – | – | 7,997 |
 | 2026-11-29 | 12위 (+908) | – | – | 8,690 |
+| 2026-11-30 | 12위 (+715) | – | – | 9,260 |

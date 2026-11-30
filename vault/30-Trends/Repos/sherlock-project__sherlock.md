@@ -2,13 +2,13 @@
 repo: sherlock-project/sherlock
 url: https://github.com/sherlock-project/sherlock
 language: Python
-stars: 118968
+stars: 119335
 summary: "특정 사용자 이름으로 400개가 넘는 소셜 미디어 플랫폼에서 계정 존재 여부를 한 번에 찾아 주는 도구입니다."
 main_category: "보안"
 categories: ["보안", "기기 유틸", "개발자 도구"]
 first_seen: 2026-11-08
-last_seen: 2026-11-29
-appearances: 21
+last_seen: 2026-11-30
+appearances: 22
 tags: [ai-trend, repo]
 ---
 # sherlock-project/sherlock
@@ -51,3 +51,4 @@ tags: [ai-trend, repo]
 | 2026-11-27 | – | – | 13위 (+23,328) | 118,201 |
 | 2026-11-28 | – | – | 13위 (+23,807) | 118,631 |
 | 2026-11-29 | – | – | 13위 (+24,113) | 118,968 |
+| 2026-11-30 | – | – | 13위 (+24,380) | 119,335 |
