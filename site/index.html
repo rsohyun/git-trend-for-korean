@@ -242,8 +242,8 @@ h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing:
 .week .label a:hover, a.back:hover { text-decoration-color: var(--accent); }
 ::selection { background: color-mix(in oklab, var(--accent) 25%, transparent); }
 /* full: a workbench, the rail holds when and what, the main column leads with one reading */
-.day { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 32px; align-items: start; }
-.rail { position: sticky; top: 76px; }
+.day { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 32px; align-items: start; padding-top: 24px; }
+.rail { position: sticky; top: 81px; }
 .day-title { margin: 0; font-size: 28px; line-height: 1.15; }
 .rail .source { margin-top: 4px; }
 .rail .week { margin: 16px 0 4px; grid-template-columns: 24px 1fr 24px; gap: 4px; }
@@ -260,13 +260,13 @@ h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing:
 .rail .chips { margin: 0; }
 .main { min-width: 0; }
 .main .insight { margin-top: 0; }
-.lead { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; margin: 0 0 16px; }
+.lead { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 22px; margin: 0 0 16px; }
 .lead .nm { font-family: var(--mono); font-size: 16px; font-weight: 500; }
 .lead .nm .owner { color: var(--muted); font-weight: 400; }
 .lead:hover .nm { text-decoration: underline; text-decoration-color: var(--accent); }
-.reading { margin: 10px 0 4px; font-family: var(--mono); font-size: clamp(44px, 7vw, 72px); line-height: 1; letter-spacing: -.04em; color: var(--week); font-variant-numeric: tabular-nums slashed-zero; }
+.reading { margin: 6px 0 2px; font-family: var(--mono); font-size: clamp(42px, 7vw, 69px); line-height: 1; letter-spacing: -.04em; color: var(--week); font-variant-numeric: tabular-nums slashed-zero; }
 .reading span { margin-left: 10px; font-size: 16px; letter-spacing: 0; color: var(--muted); }
-.lead-cap { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.lead-cap { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
 .lead .sm { margin: 0; color: var(--ink-2); max-width: 62ch; }
 .main .row { padding: 12px 18px; grid-template-columns: 40px minmax(0, 1fr) 150px 96px; }
 .main .row .nm { word-break: normal; overflow-wrap: anywhere; }
