@@ -440,7 +440,7 @@ function renderDay(date) {
       <p class="sm">${esc(top.r.summary)}</p>
     </a>` : ""}
     <p class="sortnote">${isRepos
-      ? "GitHub 공식 트렌딩 순서입니다. 막대는 해당 기간에 늘어난 스타 수입니다. 노란 줄은 전날 같은 목록에 없던 저장소입니다."
+      ? "GitHub 공식 트렌딩 순서입니다. 순위는 GitHub가 매기며 계산 방식은 공개되지 않았습니다. 스타가 많이 늘어난 순서와 다를 수 있어서, 막대(해당 기간에 늘어난 스타 수)가 순위와 어긋나기도 합니다. 노란 줄은 전날 같은 목록에 없던 저장소입니다."
       : "GitHub 공식 트렌딩 개발자 순서입니다. 노란 줄은 전날 같은 목록에 없던 개발자입니다."}</p>
     ${isRepos ? `<div class="board k-${state.tab}" role="tabpanel">${shown.length ? shown.map(x => `
       <a class="row ${x.isNew ? "is-new" : ""}" href="${esc(x.href)}"${x.external ? ' target="_blank" rel="noopener"' : ""}>
