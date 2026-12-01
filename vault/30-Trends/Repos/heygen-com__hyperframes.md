@@ -2,13 +2,13 @@
 repo: heygen-com/hyperframes
 url: https://github.com/heygen-com/hyperframes
 language: TypeScript
-stars: 92823
+stars: 93635
 summary: "HTML과 CSS로 작성한 콘텐츠와 애니메이션을 고화질 MP4 동영상으로 변환해 주는 오픈소스 프레임워크입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "기기 유틸"]
 first_seen: 2026-11-05
-last_seen: 2026-11-30
-appearances: 26
+last_seen: 2026-12-01
+appearances: 27
 tags: [ai-trend, repo]
 ---
 # heygen-com/hyperframes
@@ -56,3 +56,4 @@ HTML, CSS, 미디어 파일을 입력받아 오차 없는 고정밀 MP4 동영�
 | 2026-11-28 | – | – | 16위 (+18,066) | 91,602 |
 | 2026-11-29 | – | – | 16위 (+17,828) | 92,164 |
 | 2026-11-30 | – | – | 16위 (+17,617) | 92,823 |
+| 2026-12-01 | – | – | 16위 (+17,156) | 93,635 |

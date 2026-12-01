@@ -2,13 +2,13 @@
 repo: openvinotoolkit/openvino
 url: https://github.com/openvinotoolkit/openvino
 language: C++
-stars: 13184
+stars: 13374
 summary: "다양한 딥러닝 모델의 연산 속도를 최적화하고 CPU, GPU, NPU 등 여러 하드웨어에서 실행할 수 있게 해 주는 AI 배포 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "머신러닝", "기기 유틸"]
 first_seen: 2026-11-19
-last_seen: 2026-11-30
-appearances: 12
+last_seen: 2026-12-01
+appearances: 13
 tags: [ai-trend, repo]
 ---
 # openvinotoolkit/openvino
@@ -42,3 +42,4 @@ tags: [ai-trend, repo]
 | 2026-11-28 | 8위 (+151) | – | – | 12,969 |
 | 2026-11-29 | 8위 (+113) | – | – | 13,052 |
 | 2026-11-30 | 8위 (+101) | – | – | 13,184 |
+| 2026-12-01 | 8위 (+143) | – | – | 13,374 |

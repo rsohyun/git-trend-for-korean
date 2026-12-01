@@ -2,13 +2,13 @@
 repo: ag-ui-protocol/ag-ui
 url: https://github.com/ag-ui-protocol/ag-ui
 language: TypeScript
-stars: 22179
+stars: 22320
 summary: "AI 에이전트와 사용자 인터페이스를 쉽게 연결할 수 있게 해 주는 표준 프로토콜입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-15
-last_seen: 2026-11-30
-appearances: 16
+last_seen: 2026-12-01
+appearances: 17
 tags: [ai-trend, repo]
 ---
 # ag-ui-protocol/ag-ui
@@ -47,3 +47,4 @@ AI 에이전트를 프론트엔드 애플리케이션에 매끄럽게 통합하�
 | 2026-11-28 | – | 9위 (+1,185) | – | 21,967 |
 | 2026-11-29 | – | 9위 (+1,105) | – | 22,086 |
 | 2026-11-30 | – | 9위 (+1,035) | – | 22,179 |
+| 2026-12-01 | – | 9위 (+947) | – | 22,320 |

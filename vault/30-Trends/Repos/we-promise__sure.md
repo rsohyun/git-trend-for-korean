@@ -2,13 +2,13 @@
 repo: we-promise/sure
 url: https://github.com/we-promise/sure
 language: Ruby
-stars: 18472
+stars: 18643
 summary: "자신의 자산과 현금 흐름을 한눈에 관리하고 AI 비서와 상담할 수 있는 개인 자산 관리 프로그램입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개발자 도구"]
 first_seen: 2026-11-11
-last_seen: 2026-11-30
-appearances: 20
+last_seen: 2026-12-01
+appearances: 21
 tags: [ai-trend, repo]
 ---
 # we-promise/sure
@@ -50,3 +50,4 @@ tags: [ai-trend, repo]
 | 2026-11-28 | – | 12위 (+1,375) | – | 18,237 |
 | 2026-11-29 | – | 12위 (+1,285) | – | 18,353 |
 | 2026-11-30 | – | 12위 (+1,190) | – | 18,472 |
+| 2026-12-01 | – | 12위 (+1,105) | – | 18,643 |
