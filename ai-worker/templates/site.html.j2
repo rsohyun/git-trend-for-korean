@@ -119,7 +119,7 @@ main { padding: 28px 0 64px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .chip { font: inherit; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--chip); color: var(--ink); border: 1px solid transparent; cursor: pointer; text-decoration: none; white-space: nowrap; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
-.chip.new { background: var(--new-mark); color: #2b2100; font-weight: 600; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
+.chip.new { background: var(--new-mark); color: #ffffff; font-weight: 600; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
 
 /* 순위 목록 */
 .board { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
@@ -320,7 +320,7 @@ function weekHtml(date) {
     }).join("")}</div>
     ${mv(next, "다음 주", "›")}
   </nav>
-  <p class="week-note"><b>NEW</b> 전날 목록에는 없다가 그날 새로 트렌딩에 오른 저장소·개발자 수예요. 목록에서는 노란 줄로 표시돼요.</p>`;
+  <p class="week-note"><b>NEW</b> 당일 트렌딩 목록에 새롭게 등장한 저장소·개발자 수예요. 전날 목록에는 없었던 항목을 의미하며, 목록에서는 노란색으로 표시돼요.</p>`;
 }
 
 function renderDay(date) {
