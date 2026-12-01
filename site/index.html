@@ -522,6 +522,9 @@ function renderRepo(name) {
     </div>`;
 }
 
+// 검색 대상: 목록의 한 줄 요약 + 상세 페이지 내용(개요, 주요 기능, 참고·주의, 카테고리, 언어)
+const searchText = r => [r.name, r.summary, r.overview, ...r.features, ...r.cautions, ...r.categories, r.language].join(" ").toLowerCase();
+
 function renderRepos(params) {
   if (params.get("cat") != null) state.fcat = params.get("cat");
   const seen = D.repos.filter(r => r.appearances > 0);  // 대표 저장소로만 본 노트·전환 전 노트는 등장하기 전까지 숨김
@@ -543,7 +546,7 @@ function renderRepos(params) {
   const draw = () => {
     const q = state.q.trim().toLowerCase();
     const cutoff = days[Math.max(0, days.length - 7)];
-    let rs = seen.filter(r => (!q || (r.name + " " + r.summary + " " + r.overview).toLowerCase().includes(q))
+    let rs = seen.filter(r => (!q || searchText(r).includes(q))
       && (!state.fcat || r.categories.includes(state.fcat)) && (!state.flang || r.language === state.flang)
       && (!state.recent || r.first_seen >= cutoff));
     const key = { recent: r => r.last_seen, first: r => r.first_seen, appear: r => r.appearances, stars: r => r.stars };
