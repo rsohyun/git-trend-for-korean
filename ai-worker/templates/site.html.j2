@@ -4,66 +4,80 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Github 트렌딩</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cstyle%3Epath%7Bstroke:%231f2328%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23f0f6fc%7D%7D%3C/style%3E%3Cpath fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' d='M3 17l6-6 4 4 8-8M15 7h6v6'/%3E%3C/svg%3E">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="GitHub 공식 트렌딩 저장소와 개발자를 매일 한국어 요약과 함께 정리합니다.">
 <meta property="og:title" content="Github 트렌딩">
 <meta property="og:description" content="매일 오후 2시, GitHub 공식 트렌딩 저장소와 개발자를 한국어 요약과 함께 정리합니다.">
 <meta property="og:type" content="website">
 {% if site_url %}<meta property="og:url" content="{{ site_url }}/">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Console, dealt 2/3 · console: paper (light) + graphite (dark) · redesign: full
+ * nav: kept (the shell) · signature: the period\'s top star gain set as a reading · layout: workbench, a sticky rail of date and filters beside the ranking · states: 8 · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: R, the ranking rows keep their old composition; the rail and the reading carry the change */
+/* Hallmark · dismissed 41 · .panel inherits var(--ink) from body in both modes */
+/* Hallmark · answered F7 · the week cells, arrows and panels share one hairline recipe by the theme's rule: panels cut from one surface */
 :root {
-  --bg: #f4f6f8; --surface: #ffffff; --ink: #1a1d21; --muted: #66707a; --line: #e2e6ea;
-  --today: #e8590c; --today-soft: #fde8dc; --week: #1c7ed6; --week-soft: #dcebfa; --month: #7048e8; --month-soft: #e9e3fc;
-  --new: #fff4c2; --new-mark: #d9a100; --chip: #eef1f4; --focus: #1c7ed6;
+  --bg: oklch(98% 0.006 85); --surface: oklch(99.5% 0.003 85); --ink: oklch(19% 0.010 60); --ink-2: oklch(32% 0.010 60); --muted: oklch(47% 0.010 60); --line: oklch(89% 0.008 85); --line-2: oklch(78% 0.010 85);
+  --today: var(--ink-2); --today-soft: oklch(92% 0.006 85); --week: oklch(52% 0.14 250); --week-soft: oklch(93% 0.03 250); --month: var(--muted); --month-soft: oklch(92% 0.006 85);
+  --accent: oklch(54% 0.14 70); --accent-ink: oklch(99% 0.01 85); --accent-soft: oklch(96% 0.04 85);
+  --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(95% 0.006 85); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(19% 0.010 60 / .10);
+  --font: "Host Grotesk", "Pretendard Variable", Pretendard, "Noto Sans KR", system-ui, sans-serif;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, Consolas, monospace;
 }
 :root[data-theme="dark"] {
-  --bg: #15181c; --surface: #1d2126; --ink: #e8eaed; --muted: #98a1ab; --line: #2e343b;
-  --today: #ff8a4c; --today-soft: #3a2519; --week: #5aa9f0; --week-soft: #1a2b3d; --month: #9775fa; --month-soft: #2a2340;
-  --new: #3a3218; --new-mark: #f0c541; --chip: #2a2f35; --focus: #5aa9f0;
+  --bg: oklch(17% 0.008 250); --surface: oklch(21% 0.009 250); --ink: oklch(95% 0.005 250); --ink-2: oklch(83% 0.008 250); --muted: oklch(71% 0.01 250); --line: oklch(31% 0.01 250); --line-2: oklch(42% 0.012 250);
+  --today: var(--ink-2); --today-soft: oklch(27% 0.01 250); --week: oklch(77% 0.12 245); --week-soft: oklch(29% 0.05 245); --month: var(--muted); --month-soft: oklch(27% 0.01 250);
+  --accent: oklch(82% 0.15 80); --accent-ink: oklch(18% 0.04 75); --accent-soft: oklch(29% 0.05 80);
+  --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(13.5% 0.007 250); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(0% 0 0 / .4);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #15181c; --surface: #1d2126; --ink: #e8eaed; --muted: #98a1ab; --line: #2e343b;
-    --today: #ff8a4c; --today-soft: #3a2519; --week: #5aa9f0; --week-soft: #1a2b3d; --month: #9775fa; --month-soft: #2a2340;
-    --new: #3a3218; --new-mark: #f0c541; --chip: #2a2f35; --focus: #5aa9f0;
+    --bg: oklch(17% 0.008 250); --surface: oklch(21% 0.009 250); --ink: oklch(95% 0.005 250); --ink-2: oklch(83% 0.008 250); --muted: oklch(71% 0.01 250); --line: oklch(31% 0.01 250); --line-2: oklch(42% 0.012 250);
+    --today: var(--ink-2); --today-soft: oklch(27% 0.01 250); --week: oklch(77% 0.12 245); --week-soft: oklch(29% 0.05 245); --month: var(--muted); --month-soft: oklch(27% 0.01 250);
+    --accent: oklch(82% 0.15 80); --accent-ink: oklch(18% 0.04 75); --accent-soft: oklch(29% 0.05 80);
+    --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(13.5% 0.007 250); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(0% 0 0 / .4);
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 "Pretendard Variable", Pretendard, system-ui, sans-serif; font-feature-settings: "tnum"; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font); font-feature-settings: "tnum"; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
 
-header.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.top { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
 header.top .wrap { display: flex; align-items: center; gap: 20px; height: 56px; }
-.brand { font-weight: 800; text-decoration: none; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+.brand { font-weight: 600; text-decoration: none; letter-spacing: 0; display: flex; align-items: center; gap: 8px; }
 .brand svg { flex: none; }
-nav.main { display: flex; gap: 4px; margin-left: auto; }
-nav.main a, .icon-btn { text-decoration: none; padding: 6px 12px; border-radius: 8px; color: var(--muted); font-weight: 600; font-size: 14px; background: none; border: 0; cursor: pointer; font-family: inherit; }
-nav.main a[aria-current="page"] { color: var(--ink); background: var(--chip); }
-.icon-btn { padding: 6px 8px; }
+nav.main { display: flex; gap: 8px; margin-left: auto; align-items: center; }
+.seg { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--chip); }
+.seg a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; padding: 5px 12px; border-radius: 6px; color: var(--muted); font-weight: 600; font-size: 14px; }
+.seg a:hover { color: var(--ink); }
+.seg a[aria-current="page"] { color: var(--ink); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1px 2px var(--shadow-seg); }
+.seg svg { flex: none; }
+.icon-btn { padding: 6px 8px; border-radius: 6px; color: var(--muted); font-size: 14px; background: none; border: 1px solid var(--line); cursor: pointer; font-family: inherit; }
 
 main { padding: 28px 0 64px; }
 
 /* 날짜 머리 */
 .dayhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-.dayhead h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -.035em; font-weight: 800; }
+.dayhead h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -.01em; font-weight: 600; }
 .dayhead h1 small { font-size: .45em; color: var(--muted); font-weight: 600; letter-spacing: 0; margin-left: 8px; }
-.daynav { display: flex; gap: 6px; }
-.daynav a, .daynav span { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); text-decoration: none; font-weight: 600; font-size: 14px; }
-.daynav span { color: var(--muted); opacity: .45; }
 .source { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
 .source b { color: var(--ink); font-weight: 600; }
 .stale { margin: 10px 0 0; padding: 10px 12px; border-radius: 8px; background: color-mix(in srgb, var(--new-mark) 18%, transparent); font-size: 13px; }
-.insight { margin: 22px 0 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.insight { margin: 22px 0 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
 .insight .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .insight h2 { margin: 0; font-size: 13px; color: var(--week); }
-.insight .sum { font-size: 12.5px; color: var(--muted); }
+.insight .sum { font-size: 12.5px; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; }
 .insight .sum b { color: var(--ink); }
-.insight .hl { font-size: clamp(17px, 2.4vw, 20px); font-weight: 800; letter-spacing: -.02em; line-height: 1.4; margin: 6px 0 12px; }
+.insight .hl { font-size: clamp(17px, 2.4vw, 20px); font-weight: 600; letter-spacing: 0; line-height: 1.4; margin: 6px 0 12px; }
 .insight .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.insight .card { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.insight .card { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
 .insight .card h3 { margin: 0; font-size: 14px; }
 .insight .card h3 span { font-weight: 500; color: var(--muted); font-size: 12px; margin-left: 4px; }
 .insight .card p { margin: 4px 0 8px; font-size: 13px; color: var(--muted); line-height: 1.5; }
@@ -74,45 +88,62 @@ main { padding: 28px 0 64px; }
 .insight details .when-open, .insight details[open] .when-closed { display: none; }
 .insight details[open] .when-open { display: inline; }
 .insight details p { margin: 8px 0 0; font-size: 14px; }
-.insight details p b { font-weight: 700; }
-.today-insight { margin: 0 0 12px; padding: 10px 14px; border-left: 4px solid var(--today); background: var(--surface); font-size: 14px; }
+.insight details p b { font-weight: 600; }
+.today-insight { margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font-size: 14px; }
 @media (max-width: 760px) { .insight .cards { grid-template-columns: 1fr; } }
-.stale { margin: 12px 0 0; padding: 10px 12px; border-left: 4px solid var(--today); background: var(--today-soft); border-radius: 6px; font-size: 13.5px; }
+.stale { margin: 12px 0 0; padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--new-mark) 40%, transparent); background: var(--new); border-radius: 6px; font-size: 13.5px; }
 
-/* 날짜 띠: 하루 = 한 칸, 진하기 = 신규 수 */
-.strip { margin: 22px 0 6px; display: flex; gap: 4px; overflow-x: auto; padding-bottom: 6px; }
-.strip a { flex: none; width: 46px; text-decoration: none; text-align: center; font-size: 11px; color: var(--muted); }
-.strip a i { display: block; height: 34px; border-radius: 6px; margin-bottom: 4px; background: var(--chip); position: relative; }
-.strip a[aria-current="date"] { color: var(--ink); font-weight: 700; }
-.strip a[aria-current="date"] i { box-shadow: 0 0 0 2px var(--ink); }
-.strip a i b { position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 12px; color: var(--ink); font-weight: 700; }
-.strip-legend { font-size: 12px; color: var(--muted); margin: 0 0 22px; }
+/* 주간 날짜 띠: 선택한 날이 속한 월~일 7칸, 화살표로 주 이동 */
+.week { margin: 22px 0 6px; max-width: 680px; display: grid; grid-template-columns: 26px 1fr 26px; gap: 6px; }
+.week .label { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+.week .label b { color: var(--ink); font-weight: 600; }
+.week .label a { color: var(--link); text-decoration: none; }
+.week .mv { display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); text-decoration: none; font-size: 15px; }
+.week .mv:hover { border-color: var(--muted); }
+.week .mv[aria-disabled="true"] { color: var(--muted); opacity: .4; pointer-events: none; }
+.week .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.week .d { display: flex; flex-direction: column; align-items: center; gap: 0; padding: 4px 0 3px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); text-decoration: none; color: var(--ink); }
+.week a.d:hover { border-color: var(--muted); }
+.week .d small { font-size: 11px; color: var(--muted); }
+.week .d strong { font-size: 13px; font-weight: 600; line-height: 1.2; }
+.week .d em { font-style: normal; font-size: 11px; color: var(--muted); min-height: 15px; line-height: 15px; }
+.week .d em.has { color: var(--today); font-weight: 600; }
+.week .d[aria-current="date"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+.week .d[aria-current="date"] small, .week .d[aria-current="date"] em { color: var(--surface); }
+.week span.d { opacity: .35; }
+.seg a:active, .week a.d:active, .week a.mv:active, .kinds button:active, .tabs button:active, .chip:active, .icon-btn:active, .btn:active { transform: scale(.97); }
+h1, h2 { text-wrap: balance; }
+@media (max-width: 760px) { .week { grid-template-columns: 24px 1fr 24px; gap: 4px; } .week .d .nw { display: none; } }
+.week-note { max-width: 680px; margin: 0 0 22px; font-size: 12px; color: var(--muted); }
+.week-note b { color: var(--today); font-weight: 600; }
 
 /* 탭 + 칩 */
-.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
-.tabs button { font: inherit; font-weight: 700; font-size: 16px; background: none; border: 0; padding: 10px 18px 12px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.listbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 0 12px; flex-wrap: wrap-reverse; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.tabs { display: flex; gap: 0; }
+.tabs button { font: inherit; font-weight: 600; font-size: 16px; background: none; border: 0; padding: 10px 18px 12px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
 .tabs button[aria-selected="true"][data-k="daily"] { color: var(--today); border-color: var(--today); }
 .tabs button[aria-selected="true"][data-k="weekly"] { color: var(--week); border-color: var(--week); }
 .tabs button[aria-selected="true"][data-k="monthly"] { color: var(--month); border-color: var(--month); }
-.kinds { display: flex; gap: 6px; margin: 0 0 12px; }
-.kinds button { font: inherit; font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; }
-.kinds button[aria-selected="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.kinds { display: inline-flex; gap: 2px; padding: 2px; margin: 0 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--chip); }
+.kinds button { font: inherit; font-weight: 600; font-size: 13px; padding: 4px 12px; border-radius: 6px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.kinds button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 0 0 1px var(--line), 0 1px 2px var(--shadow-seg); }
 .tabs button span { font-size: 12px; font-weight: 600; margin-left: 6px; opacity: .8; }
 .sortnote { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .chip { font: inherit; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--chip); color: var(--ink); border: 1px solid transparent; cursor: pointer; text-decoration: none; white-space: nowrap; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
-.chip.new { background: var(--new-mark); color: #2b2100; font-weight: 700; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
+.chip.new { background: var(--new-mark); color: var(--on-new); font-weight: 600; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
 
 /* 순위 목록 */
-.board { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.board { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .row { display: grid; grid-template-columns: 44px 1fr 200px 90px; gap: 14px; align-items: center; padding: 14px 18px; border-top: 1px solid var(--line); text-decoration: none; }
 .row:first-child { border-top: 0; }
-.row:hover { background: color-mix(in srgb, var(--chip) 55%, transparent); }
+.row:hover { background: var(--bg); }
 .row.is-new { background: var(--new); }
-.row .rk { font-size: 22px; font-weight: 800; text-align: center; color: var(--k); letter-spacing: -.03em; }
-.row .nm { font-weight: 700; font-size: 15px; word-break: break-all; }
-.row .nm .owner { color: var(--muted); font-weight: 500; }
+.row .rk { font-size: 22px; font-weight: 600; text-align: center; color: var(--k); letter-spacing: -.01em; }
+.row .nm { font-weight: 600; font-size: 15px; word-break: break-all; color: var(--link); font-family: var(--mono); }
+.row:hover .nm { text-decoration: underline; }
+.row .nm .owner { color: var(--link); font-weight: 400; }
 .row .sm { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 .row .meta { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 12px; color: var(--muted); }
 .vel { font-size: 12px; color: var(--muted); }
@@ -133,27 +164,27 @@ main { padding: 28px 0 64px; }
 /* 상세 */
 .back { display: inline-block; margin-bottom: 18px; color: var(--muted); text-decoration: none; font-size: 14px; }
 .repo-h { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
-.repo-h h1 { margin: 0; font-size: clamp(24px, 4vw, 34px); letter-spacing: -.03em; line-height: 1.2; word-break: break-all; }
+.repo-h h1 { margin: 0; font-size: clamp(24px, 4vw, 34px); letter-spacing: -.01em; line-height: 1.2; word-break: break-all; }
 .repo-h h1 .owner { color: var(--muted); font-weight: 500; }
 .lede { font-size: 18px; margin: 12px 0 0; max-width: 62ch; }
-.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: var(--ink); color: var(--surface); text-decoration: none; font-weight: 700; font-size: 14px; white-space: nowrap; }
-.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 24px 0; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: var(--ink); color: var(--surface); text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin: 24px 0; }
 .facts div { background: var(--surface); padding: 14px 16px; }
 .facts dt { font-size: 12px; color: var(--muted); }
-.facts dd { margin: 2px 0 0; font-weight: 700; font-size: 17px; }
+.facts dd { margin: 2px 0 0; font-weight: 600; font-size: 17px; }
 .cols { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; }
 .cols h2 { font-size: 16px; margin: 0 0 8px; }
 .cols p { margin: 0 0 20px; max-width: 62ch; }
 .cols ul { margin: 0 0 20px; padding-left: 18px; }
 .cols li { margin-bottom: 6px; }
-.cols li b { font-weight: 700; }
-.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.cols li b { font-weight: 600; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px; margin-bottom: 16px; }
 .panel h2 { display: flex; justify-content: space-between; align-items: baseline; }
 .panel h2 small { font-weight: 500; color: var(--muted); font-size: 12px; }
 .legend { display: flex; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 6px; }
 .legend i { display: inline-block; width: 10px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 4px; }
 svg.chart { width: 100%; height: auto; display: block; }
-svg.chart text { font-size: 10px; fill: var(--muted); font-family: inherit; }
+svg.chart text { font-size: 10px; fill: var(--muted); font-family: var(--mono); }
 table.hist { width: 100%; border-collapse: collapse; font-size: 13px; }
 table.hist th, table.hist td { padding: 6px 4px; border-top: 1px solid var(--line); text-align: right; }
 table.hist th:first-child, table.hist td:first-child { text-align: left; }
@@ -167,12 +198,12 @@ table.hist th { color: var(--muted); font-weight: 600; border-top: 0; }
 .list .row { grid-template-columns: 1fr 120px 110px 90px; }
 .list .row .num { text-align: right; font-size: 13px; color: var(--muted); }
 .list .row .num b { display: block; color: var(--ink); font-size: 14px; }
-h1.page { margin: 0; font-size: clamp(28px, 4.5vw, 40px); letter-spacing: -.035em; }
+h1.page { margin: 0; font-size: clamp(28px, 4.5vw, 40px); letter-spacing: -.01em; }
 
 footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 12.5px; color: var(--muted); }
 
 @media (max-width: 760px) {
-  nav.main a { padding: 6px 8px; }
+  .seg a { padding: 5px 9px; }
   .brand span { display: none; }
   .row, .list .row { grid-template-columns: 34px 1fr; gap: 10px; padding: 12px 14px; }
   .devs .row { grid-template-columns: 34px 32px 1fr; }
@@ -191,14 +222,76 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 12.
   .vel .bar i { animation: grow .5s ease-out both; transform-origin: left; }
   @keyframes grow { from { transform: scaleX(0); } }
 }
+/* Console restyle: hairline panels at 10px, controls at 6px, mono for what was measured, amber for the current day */
+h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing: -.02em; }
+.board, .panel, .insight, .facts { border-radius: 10px; }
+.row .rk, .vel b, .row .tot b, .list .row .num b, .week .d strong, .week .d em, .source, .facts dd, table.hist td, .tabs button span, .insight .sum b {
+  font-family: var(--mono); font-variant-numeric: tabular-nums slashed-zero; }
+.row .rk { font-weight: 400; color: var(--muted); }
+.row .nm a, .row .nm { color: var(--ink); }
+.row:hover .nm { text-decoration-color: var(--accent); }
+.row .nm .owner { color: var(--muted); }
+.week .d[aria-current="date"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.week .d[aria-current="date"] small, .week .d[aria-current="date"] em { color: var(--accent-ink); }
+.week .d em.has { color: var(--accent); }
+.week-note b { color: var(--accent); }
+.chip[aria-pressed="true"], .kinds button[aria-selected="true"] { background: var(--week-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+.chip { border-radius: 4px; }
+.seg a[aria-current="page"] { box-shadow: inset 0 0 0 1px var(--line-2); }
+.btn { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); font-weight: 500; }
+.week .label a, a.back { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+.week .label a:hover, a.back:hover { text-decoration-color: var(--accent); }
+::selection { background: color-mix(in oklab, var(--accent) 25%, transparent); }
+/* full: a workbench, the rail holds when and what, the main column leads with one reading */
+.day { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 32px; align-items: start; padding-top: 24px; }
+.rail { position: sticky; top: 81px; }
+.day-title { margin: 0; font-size: 28px; line-height: 1.15; }
+.rail .source { margin-top: 4px; }
+.rail .week { margin: 16px 0 4px; grid-template-columns: 24px 1fr 24px; gap: 4px; }
+.rail .week .label { flex-direction: column; gap: 0; }
+.rail .week .d .nw { display: none; }
+.rail .week-note { margin: 0; }
+.rail-group { margin-top: 20px; }
+.rail-h { margin: 0 0 8px; font-size: 13px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.rail .kinds { margin: 0; }
+.rail .tabs { flex-direction: column; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; margin: 0; }
+.rail .tabs button { display: flex; justify-content: space-between; align-items: center; text-align: left; padding: 8px 12px; font-size: 15px; margin: 0; border: 0; border-left: 3px solid transparent; border-radius: 0; }
+.rail .tabs button + button { border-top: 1px solid var(--line); }
+.rail .tabs button[aria-selected="true"] { background: var(--today-soft); }
+.rail .chips { margin: 0; }
+.main { min-width: 0; }
+.main .insight { margin-top: 0; }
+.lead { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 22px; margin: 0 0 16px; }
+.lead .nm { font-family: var(--mono); font-size: 16px; font-weight: 500; }
+.lead .nm .owner { color: var(--muted); font-weight: 400; }
+.lead:hover .nm { text-decoration: underline; text-decoration-color: var(--accent); }
+.reading { margin: 6px 0 2px; font-family: var(--mono); font-size: clamp(42px, 7vw, 69px); line-height: 1; letter-spacing: -.04em; color: var(--week); font-variant-numeric: tabular-nums slashed-zero; }
+.reading span { margin-left: 10px; font-size: 16px; letter-spacing: 0; color: var(--muted); }
+.lead-cap { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.lead .sm { margin: 0; color: var(--ink-2); max-width: 62ch; }
+.main .row { padding: 12px 18px; }
+@media (min-width: 761px) { .main .board:not(.devs) .row { grid-template-columns: 40px minmax(0, 1fr) 150px 96px; } }
+.main .devs .row { grid-template-columns: 40px 36px minmax(0, 1fr); }
+@media (max-width: 760px) { .main .devs .row { grid-template-columns: 34px 32px minmax(0, 1fr); } }
+.main .row .nm { word-break: normal; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .day { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .rail { position: static; }
+  .rail .tabs { flex-direction: row; }
+  .rail .tabs button { flex: 1; justify-content: center; gap: 6px; border-left: 0; border-bottom: 3px solid transparent; }
+  .rail .tabs button + button { border-top: 0; border-left: 1px solid var(--line); }
+  .rail .week .label { flex-direction: row; }
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="#/"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--today)" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg><span>Github 트렌딩</span></a>
+  <a class="brand" href="#/"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Github 트렌딩</span></a>
   <nav class="main" aria-label="주요 메뉴">
-    <a href="#/" data-nav="day">오늘</a>
-    <a href="#/repos" data-nav="repos">전체 저장소</a>
+    <div class="seg">
+      <a href="#/" data-nav="day"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>오늘</a>
+      <a href="#/repos" data-nav="repos"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>전체 저장소</a>
+    </div>
     <button class="icon-btn" id="theme" type="button" aria-label="화면 테마 바꾸기">◐</button>
   </nav>
 </div></header>
@@ -252,7 +345,7 @@ function insightHtml(ins) {
   const chip = n => `<a class="chip" href="${byName[n] ? repoHref(n) : `https://github.com/${esc(n)}`}"${byName[n] ? "" : ' target="_blank" rel="noopener"'}>${esc(n.split("/")[1])}</a>`;
   return `<section class="insight" aria-label="최근 7일 트렌드">
     <div class="top"><h2>최근 7일 트렌드</h2>
-      <span class="sum">상위 ${s.count}개 <b>+${num(s.total_gain)}★</b> · 1위 ${esc(s.leader.name)} <b>+${num(s.leader.gain)}★</b></span></div>
+      <span class="sum"><span>상위 ${s.count}개 <b>+${num(s.total_gain)}★</b></span><span>1위 ${esc(s.leader.name)} <b>+${num(s.leader.gain)}★</b></span></span></div>
     ${ins.headline ? `<p class="hl">${esc(ins.headline)}</p>` : '<div style="height:10px"></div>'}
     <div class="cards">${ins.groups.map(g => `<div class="card">
       <h3>${esc(g.name)}<span>${g.repos.length}개</span></h3>
@@ -260,7 +353,7 @@ function insightHtml(ins) {
       <div class="chips">${g.repos.slice(0, 3).map(chip).join("")}</div></div>`).join("")}</div>
     ${ins.categories ? `<details>
       <summary><span class="when-closed">분야별 설명 펼치기</span><span class="when-open">분야별 설명 접기</span></summary>
-      ${ins.categories.map(c => `<p><b>${esc(c.name)}</b> · ${esc(c.detail)}</p>`).join("")}</details>` : ""}
+      ${ins.categories.map(c => `<p><b>${esc(c.name)}</b><br>${esc(c.detail)}</p>`).join("")}</details>` : ""}
   </section>`;
 }
 
@@ -273,9 +366,34 @@ function devRow(d) {
         <img class="av" src="${esc(d.avatar)}" alt="" width="32" height="32" loading="lazy">
         <div>
           <div class="nm"><a href="https://github.com/${esc(d.login)}" target="_blank" rel="noopener">${esc(d.name)}</a> <span class="owner">@${esc(d.login)}</span> ${d.is_new ? '<span class="chip new">NEW</span>' : ""}</div>
-          ${repo ? `<div class="sm"><a href="${esc(repo.href)}"${repo.ext}>${nameHtml(d.repo)}</a> · ${esc(summary)}</div>` : ""}
+          ${repo ? `<div class="sm"><a href="${esc(repo.href)}"${repo.ext}>${nameHtml(d.repo)}</a></div>${summary ? `<div class="sm">${esc(summary)}</div>` : ""}` : ""}
         </div>
       </div>`;
+}
+
+// 날짜 문자열 ↔ 로컬 Date. 시간대·서머타임 영향을 피하려고 정오로 만든다
+const toD = d => { const [y, m, dd] = d.split("-").map(Number); return new Date(y, m - 1, dd, 12); };
+const isoD = t => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+const addDays = (d, n) => { const t = toD(d); t.setDate(t.getDate() + n); return isoD(t); };
+const monday = d => addDays(d, -((toD(d).getDay() + 6) % 7));
+
+function weekHtml(date) {
+  const mon = monday(date), week = [...Array(7)].map((_, i) => addDays(mon, i));
+  const prev = days.filter(d => d < mon).pop(), next = days.find(d => d > week[6]);  // 데이터가 있는 가장 가까운 날
+  const mv = (d, label, sym) => d ? `<a class="mv" href="#/day/${d}" aria-label="${label}">${sym}</a>` : `<a class="mv" aria-disabled="true" aria-label="${label}">${sym}</a>`;
+  const [, m1, d1] = mon.split("-").map(Number), [, m2, d2] = week[6].split("-").map(Number);
+  return `<nav class="week" aria-label="날짜 선택">
+    <div class="label"><b>${m1}월 ${d1}일 – ${m1 === m2 ? "" : m2 + "월 "}${d2}일</b>${date !== latest ? '<a href="#/">최신 날짜로 이동</a>' : ""}</div>
+    ${mv(prev, "이전 주", "‹")}
+    <div class="days">${week.map(d => {
+      const dd = Number(d.slice(8)), w = wk[toD(d).getDay()];
+      if (!D.days[d]) return `<span class="d" aria-hidden="true"><small>${w}</small><strong>${dd}</strong><em></em></span>`;
+      const n = newCount(d);
+      return `<a class="d" href="#/day/${d}"${d === date ? ' aria-current="date"' : ""} aria-label="${fmtDate(d, true)}, 신규 ${n}개"><small>${w}</small><strong>${dd}</strong><em class="${n ? "has" : ""}">${n ? `<span class="nw">NEW </span>${n}` : "–"}</em></a>`;
+    }).join("")}</div>
+    ${mv(next, "다음 주", "›")}
+  </nav>
+  <p class="week-note"><b>NEW</b> 당일 트렌딩 목록에 새롭게 등장한 저장소·개발자 수예요. 전날 목록에는 없었던 항목을 의미하며, 목록에서는 노란색으로 표시돼요.</p>`;
 }
 
 function renderDay(date) {
@@ -290,37 +408,41 @@ function renderDay(date) {
   if (state.cat && !cats.includes(state.cat)) state.cat = null;
   const shown = state.cat ? items.filter(x => x.r.categories[0] === state.cat) : items;
   const maxGain = Math.max(1, ...items.map(x => x.gain || 0));
-  const maxNew = Math.max(1, ...days.map(newCount));
   const unit = UNIT[state.tab];
-  const nav = (d, label, rel) => d ? `<a href="#/day/${d}" aria-label="${rel}">${label}</a>` : `<span aria-hidden="true">${label}</span>`;
   const count = k => (isRepos ? L[k] : devs[k] || []).length;
+  const top = isRepos ? shown[0] : null;
   app.innerHTML = `
-    <div class="dayhead">
-      <h1>${fmtDate(date)}${date === latest ? "<small>오늘의 순위</small>" : ""}</h1>
-      <div class="daynav">${nav(days[i - 1], "◀ 이전 날", "이전 날")}${nav(days[i + 1], "다음 날 ▶", "다음 날")}${date !== latest ? `<a href="#/">오늘로</a>` : ""}</div>
-    </div>
-    <p class="source">GitHub 트렌딩 수집 ${esc(when(D.days[date].collected_at))} (KST)</p>
-    ${D.days[date].stale ? '<p class="stale" role="note">GitHub 트렌딩 목록이 전날과 같습니다. GitHub가 순위를 갱신하지 않은 것으로 보입니다.</p>' : ""}
+    <div class="day">
+    <aside class="rail" aria-label="날짜와 필터">
+      <h1 class="day-title">${fmtDate(date)}</h1>
+      <p class="source">수집 ${esc(when(D.days[date].collected_at))} KST</p>
+      ${D.days[date].stale ? '<p class="stale" role="note">GitHub 트렌딩 목록이 전날과 같습니다. GitHub가 순위를 갱신하지 않은 것으로 보입니다.</p>' : ""}
+      ${weekHtml(date)}
+      <div class="rail-group"><h2 class="rail-h">종류</h2>
+        <div class="kinds" role="tablist" aria-label="종류">
+          <button role="tab" data-kind="repos" aria-selected="${isRepos}">Repositories</button>
+          <button role="tab" data-kind="devs" aria-selected="${!isRepos}">Developers</button>
+        </div></div>
+      <div class="rail-group"><h2 class="rail-h">기간</h2>
+        <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
+          `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
+        </div></div>
+      ${isRepos ? `<div class="rail-group"><h2 class="rail-h">카테고리</h2><div class="chips" aria-label="카테고리로 거르기">
+        <button class="chip" data-cat="" aria-pressed="${!state.cat}">전체</button>
+        ${cats.map(c => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}</button>`).join("")}
+      </div></div>` : ""}
+    </aside>
+    <section class="main">
     ${insightHtml(D.days[date].insight)}
-    <nav class="strip" aria-label="날짜 선택">${days.map(d => {
-      const n = newCount(d), a = n ? .15 + .85 * n / maxNew : 0;
-      return `<a href="#/day/${d}" ${d === date ? 'aria-current="date"' : ""} title="${fmtDate(d, true)} 신규 ${n}개"><i style="background:${n ? `color-mix(in srgb, var(--new-mark) ${Math.round(a * 100)}%, var(--chip))` : ""}"><b>${n || ""}</b></i>${short(d)}</a>`;
-    }).join("")}</nav>
-    <p class="strip-legend">칸의 숫자와 진하기 = 그날 처음 등장한 저장소·개발자 수</p>
-    <div class="kinds" role="tablist" aria-label="종류">
-      <button role="tab" data-kind="repos" aria-selected="${isRepos}">Repositories</button>
-      <button role="tab" data-kind="devs" aria-selected="${!isRepos}">Developers</button>
-    </div>
-    <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
-      `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
-    </div>
+    ${top ? `<a class="lead" href="${esc(top.href)}"${top.external ? ' target="_blank" rel="noopener"' : ""}>
+      <div class="nm">${nameHtml(top.r.name)}</div>
+      <p class="reading">+${num(top.gain)}<span>★ / ${unit}</span></p>
+      <p class="lead-cap">${LABEL[state.tab]} ${state.cat ? esc(state.cat) + " " : ""}1위, 이 기간에 가장 많이 늘어난 스타 수</p>
+      <p class="sm">${esc(top.r.summary)}</p>
+    </a>` : ""}
     <p class="sortnote">${isRepos
       ? "GitHub 공식 트렌딩 순서입니다. 막대는 해당 기간에 늘어난 스타 수입니다. 노란 줄은 전날 같은 목록에 없던 저장소입니다."
       : "GitHub 공식 트렌딩 개발자 순서입니다. 노란 줄은 전날 같은 목록에 없던 개발자입니다."}</p>
-    ${isRepos ? `<div class="chips" aria-label="카테고리로 거르기">
-      <button class="chip" data-cat="" aria-pressed="${!state.cat}">전체</button>
-      ${cats.map(c => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}</button>`).join("")}
-    </div>` : ""}
     ${isRepos ? `<div class="board k-${state.tab}" role="tabpanel">${shown.length ? shown.map(x => `
       <a class="row ${x.isNew ? "is-new" : ""}" href="${esc(x.href)}"${x.external ? ' target="_blank" rel="noopener"' : ""}>
         <div class="rk">${x.rank}</div>
@@ -332,11 +454,11 @@ function renderDay(date) {
         <div class="vel"><div class="bar"><i style="width:${Math.round(100 * (x.gain || 0) / maxGain)}%"></i></div><b>+${num(x.gain)}</b> ★ / ${unit}</div>
         <div class="tot"><b>${num(x.stars)}</b>수집 시점 ★</div>
       </a>`).join("") : `<div class="empty">이 카테고리의 저장소가 없습니다. 전체를 눌러 모두 보세요.</div>`}
-    </div>` : `<div class="board devs k-${state.tab}" role="tabpanel">${(devs[state.tab] || []).map(devRow).join("") || '<div class="empty">개발자 목록이 없습니다.</div>'}</div>`}`;
+    </div>` : `<div class="board devs k-${state.tab}" role="tabpanel">${(devs[state.tab] || []).map(devRow).join("") || '<div class="empty">개발자 목록이 없습니다.</div>'}</div>`}
+    </section></div>`;
   app.querySelectorAll(".kinds button").forEach(b => b.onclick = () => { state.kind = b.dataset.kind; state.cat = null; renderDay(date); });
   app.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { state.tab = b.dataset.k; state.cat = null; renderDay(date); });
   app.querySelectorAll(".chips button").forEach(b => b.onclick = () => { state.cat = b.dataset.cat || null; renderDay(date); });
-  app.querySelector(".strip [aria-current]")?.scrollIntoView({ inline: "center", block: "nearest" });
 }
 
 function chart(r, kind) {
@@ -369,10 +491,10 @@ function chart(r, kind) {
 
 function renderRepo(name) {
   const r = byName[name];
-  if (!r) { app.innerHTML = `<a class="back" href="#/repos">◀ 전체 저장소</a><div class="empty">${esc(name)} 저장소를 찾지 못했습니다. 전체 저장소에서 검색해 보세요.</div>`; return; }
+  if (!r) { app.innerHTML = `<a class="back" href="#/repos">전체 저장소로 돌아가기</a><div class="empty">${esc(name)} 저장소를 찾지 못했습니다. 전체 저장소에서 검색해 보세요.</div>`; return; }
   const feat = f => { const m = f.match(/^([^:]{1,30}):\s*(.*)$/); return m ? `<b>${esc(m[1])}</b>: ${esc(m[2])}` : esc(f); };
   app.innerHTML = `
-    <a class="back" href="javascript:history.back()">◀ 뒤로</a>
+    <a class="back" href="javascript:history.back()">이전 화면으로</a>
     <div class="repo-h">
       <div><h1>${nameHtml(r.name)}</h1><p class="lede">${esc(r.summary)}</p>
         <div class="chips" style="margin-top:12px">${r.categories.map(c => `<a class="chip" href="#/repos?cat=${encodeURIComponent(c)}">${esc(c)}</a>`).join("")}${r.language ? `<span class="chip">${esc(r.language)}</span>` : ""}</div>
