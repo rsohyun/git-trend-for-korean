@@ -2,13 +2,13 @@
 repo: Ebony-Vinyl/dsh-our-free-model
 url: https://github.com/Ebony-Vinyl/dsh-our-free-model
 language: JavaScript
-stars: 91766
+stars: 92120
 summary: "dsh 플러그인을 설치하면 로그인·API 키 없이 DeepSeek V4.1 Flash, Kimi K3 등 최신 모델을 무료로 사용할 수 있습니다."
 main_category: "AI 모델 플러그인"
 categories: ["AI 모델 플러그인", "개발자 도구", "로컬 AI"]
 first_seen: 2026-11-25
-last_seen: 2026-12-01
-appearances: 7
+last_seen: 2026-12-02
+appearances: 8
 tags: [ai-trend, repo]
 ---
 # Ebony-Vinyl/dsh-our-free-model
@@ -41,3 +41,4 @@ tags: [ai-trend, repo]
 | 2026-11-29 | – | – | 9위 (+44,500) | 89,893 |
 | 2026-11-30 | – | – | 9위 (+43,076) | 90,786 |
 | 2026-12-01 | – | – | 9위 (+40,507) | 91,766 |
+| 2026-12-02 | – | – | 9위 (+40,507) | 92,120 |

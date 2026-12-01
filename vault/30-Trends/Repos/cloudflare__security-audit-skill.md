@@ -2,13 +2,13 @@
 repo: cloudflare/security-audit-skill
 url: https://github.com/cloudflare/security-audit-skill
 language: JavaScript
-stars: 80816
+stars: 81053
 summary: "코딩 에이전트를 보안 감사 도구로 전환해, 다단계 검증과 기계 판독 가능한 결과를 제공하는 스킬입니다."
 main_category: "보안"
 categories: ["보안", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-12-01
-appearances: 28
+last_seen: 2026-12-02
+appearances: 29
 tags: [ai-trend, repo]
 ---
 # cloudflare/security-audit-skill
@@ -63,3 +63,4 @@ security-audit 스킬은 AI 기반 코딩 에이전트가 코드베이스를 체
 | 2026-11-29 | – | – | 2위 (+28,876) | 79,691 |
 | 2026-11-30 | – | – | 2위 (+27,928) | 80,175 |
 | 2026-12-01 | – | – | 2위 (+26,065) | 80,816 |
+| 2026-12-02 | – | – | 2위 (+26,065) | 81,053 |

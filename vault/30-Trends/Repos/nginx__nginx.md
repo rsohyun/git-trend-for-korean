@@ -2,13 +2,13 @@
 repo: nginx/nginx
 url: https://github.com/nginx/nginx
 language: C
-stars: 34063
+stars: 34115
 summary: "웹 서버, 부하 분산기(로드 밸런서), 리버스 프록시 등으로 사용할 수 있는 오픈소스 프로그램입니다."
 main_category: "웹 서버"
 categories: ["웹 서버", "개발자 도구", "인프라"]
 first_seen: 2026-11-20
-last_seen: 2026-12-01
-appearances: 12
+last_seen: 2026-12-02
+appearances: 13
 tags: [ai-trend, repo]
 ---
 # nginx/nginx
@@ -44,3 +44,4 @@ tags: [ai-trend, repo]
 | 2026-11-29 | 7위 (+135) | – | – | 33,776 |
 | 2026-11-30 | 7위 (+94) | – | – | 33,892 |
 | 2026-12-01 | 7위 (+143) | – | – | 34,063 |
+| 2026-12-02 | 7위 (+145) | – | – | 34,115 |

@@ -2,13 +2,13 @@
 repo: vercel-labs/agent-browser
 url: https://github.com/vercel-labs/agent-browser
 language: Rust
-stars: 54874
+stars: 54944
 summary: "AI 에이전트가 셸 명령어로 웹 브라우저를 조작하여 페이지를 읽고 행동할 수 있게 해 주는 브라우저 자동화 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 자동화"]
 first_seen: 2026-11-06
-last_seen: 2026-12-01
-appearances: 25
+last_seen: 2026-12-02
+appearances: 26
 tags: [ai-trend, repo]
 ---
 # vercel-labs/agent-browser
@@ -55,3 +55,4 @@ tags: [ai-trend, repo]
 | 2026-11-29 | – | – | 19위 (+9,856) | 54,511 |
 | 2026-11-30 | – | – | 19위 (+9,951) | 54,673 |
 | 2026-12-01 | – | – | 19위 (+9,950) | 54,874 |
+| 2026-12-02 | – | – | 19위 (+9,950) | 54,944 |

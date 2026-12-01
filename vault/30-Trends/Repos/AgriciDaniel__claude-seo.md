@@ -2,13 +2,13 @@
 repo: AgriciDaniel/claude-seo
 url: https://github.com/AgriciDaniel/claude-seo
 language: Python
-stars: 33732
+stars: 33875
 summary: "클로드 코드(Claude Code)에서 웹사이트의 검색엔진 최적화(SEO) 상태를 진단하고 개선 계획을 세워 주는 오픈소스 플러그인입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트"]
 first_seen: 2026-11-04
-last_seen: 2026-12-01
-appearances: 22
+last_seen: 2026-12-02
+appearances: 23
 tags: [ai-trend, repo]
 ---
 # AgriciDaniel/claude-seo
@@ -53,3 +53,4 @@ tags: [ai-trend, repo]
 | 2026-11-29 | – | – | 14위 (+10,084) | 33,124 |
 | 2026-11-30 | – | – | 14위 (+9,620) | 33,349 |
 | 2026-12-01 | – | – | 14위 (+8,860) | 33,732 |
+| 2026-12-02 | – | – | 14위 (+8,860) | 33,875 |

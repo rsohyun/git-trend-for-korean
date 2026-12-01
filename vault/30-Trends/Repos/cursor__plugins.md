@@ -2,13 +2,13 @@
 repo: cursor/plugins
 url: https://github.com/cursor/plugins
 language: TypeScript
-stars: 20708
+stars: 20792
 summary: "Cursor 에디터에서 활용할 수 있는 공식 플러그인과 사양을 모아둔 저장소입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "생산성"]
 first_seen: 2026-11-18
-last_seen: 2026-12-01
-appearances: 14
+last_seen: 2026-12-02
+appearances: 15
 tags: [ai-trend, repo]
 ---
 # cursor/plugins
@@ -45,3 +45,4 @@ Cursor AI 에디터의 기능을 확장하여 개발 생산성을 높이고 외�
 | 2026-11-29 | 5위 (+215) | – | – | 20,219 |
 | 2026-11-30 | 5위 (+175) | – | – | 20,424 |
 | 2026-12-01 | 5위 (+247) | – | – | 20,708 |
+| 2026-12-02 | 5위 (+231) | – | – | 20,792 |
