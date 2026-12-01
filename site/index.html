@@ -15,21 +15,22 @@
 :root {
   --bg: #f6f8fa; --surface: #ffffff; --ink: #1f2328; --muted: #59636e; --line: #d1d9e0;
   --today: #1a7f37; --today-soft: #dafbe1; --week: #0969da; --week-soft: #ddf4ff; --month: #8250df; --month-soft: #fbefff;
-  --new: #fffad8; --new-mark: #9a6700; --chip: #eff2f5; --focus: #0969da; --link: #0969da;
+  --new: #fffad8; --new-mark: #9a6700; --chip: #eff2f5; --focus: #0969da; --link: #0969da; --on-new: #ffffff; --shadow-seg: rgba(31,35,40,.12);
 }
 :root[data-theme="dark"] {
   --bg: #0d1117; --surface: #151b23; --ink: #f0f6fc; --muted: #9198a1; --line: #3d444d;
   --today: #3fb950; --today-soft: #12261e; --week: #4493f8; --week-soft: #121d2f; --month: #ab7df8; --month-soft: #231c33;
-  --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8;
+  --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8; --on-new: #0d1117; --shadow-seg: rgba(1,4,9,.6);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0d1117; --surface: #151b23; --ink: #f0f6fc; --muted: #9198a1; --line: #3d444d;
     --today: #3fb950; --today-soft: #12261e; --week: #4493f8; --week-soft: #121d2f; --month: #ab7df8; --month-soft: #231c33;
-    --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8;
+    --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8; --on-new: #0d1117; --shadow-seg: rgba(1,4,9,.6);
   }
 }
 * { box-sizing: border-box; }
+html, body { overflow-x: clip; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif; font-feature-settings: "tnum"; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
@@ -43,7 +44,7 @@ nav.main { display: flex; gap: 8px; margin-left: auto; align-items: center; }
 .seg { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--chip); }
 .seg a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; padding: 5px 12px; border-radius: 6px; color: var(--muted); font-weight: 600; font-size: 14px; }
 .seg a:hover { color: var(--ink); }
-.seg a[aria-current="page"] { color: var(--ink); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(31,35,40,.12); }
+.seg a[aria-current="page"] { color: var(--ink); background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1px 2px var(--shadow-seg); }
 .seg svg { flex: none; }
 .icon-btn { padding: 6px 8px; border-radius: 6px; color: var(--muted); font-size: 14px; background: none; border: 1px solid var(--line); cursor: pointer; font-family: inherit; }
 
@@ -53,16 +54,13 @@ main { padding: 28px 0 64px; }
 .dayhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .dayhead h1 { margin: 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -.01em; font-weight: 600; }
 .dayhead h1 small { font-size: .45em; color: var(--muted); font-weight: 600; letter-spacing: 0; margin-left: 8px; }
-.daynav { display: flex; gap: 6px; }
-.daynav a, .daynav span { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); text-decoration: none; font-weight: 600; font-size: 14px; }
-.daynav span { color: var(--muted); opacity: .45; }
 .source { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
 .source b { color: var(--ink); font-weight: 600; }
 .stale { margin: 10px 0 0; padding: 10px 12px; border-radius: 8px; background: color-mix(in srgb, var(--new-mark) 18%, transparent); font-size: 13px; }
 .insight { margin: 22px 0 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
 .insight .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .insight h2 { margin: 0; font-size: 13px; color: var(--week); }
-.insight .sum { font-size: 12.5px; color: var(--muted); }
+.insight .sum { font-size: 12.5px; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; }
 .insight .sum b { color: var(--ink); }
 .insight .hl { font-size: clamp(17px, 2.4vw, 20px); font-weight: 600; letter-spacing: 0; line-height: 1.4; margin: 6px 0 12px; }
 .insight .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
@@ -78,7 +76,7 @@ main { padding: 28px 0 64px; }
 .insight details[open] .when-open { display: inline; }
 .insight details p { margin: 8px 0 0; font-size: 14px; }
 .insight details p b { font-weight: 600; }
-.today-insight { margin: 0 0 12px; padding: 10px 14px; border-left: 4px solid var(--today); background: var(--surface); font-size: 14px; }
+.today-insight { margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font-size: 14px; }
 @media (max-width: 760px) { .insight .cards { grid-template-columns: 1fr; } }
 .stale { margin: 12px 0 0; padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--new-mark) 40%, transparent); background: var(--new); border-radius: 6px; font-size: 13.5px; }
 
@@ -100,25 +98,28 @@ main { padding: 28px 0 64px; }
 .week .d[aria-current="date"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 .week .d[aria-current="date"] small, .week .d[aria-current="date"] em { color: var(--surface); }
 .week span.d { opacity: .35; }
+.seg a:active, .week a.d:active, .week a.mv:active, .kinds button:active, .tabs button:active, .chip:active, .icon-btn:active, .btn:active { transform: scale(.97); }
+h1, h2 { text-wrap: balance; }
 @media (max-width: 760px) { .week { grid-template-columns: 24px 1fr 24px; gap: 4px; } .week .d .nw { display: none; } }
 .week-note { max-width: 680px; margin: 0 0 22px; font-size: 12px; color: var(--muted); }
 .week-note b { color: var(--today); font-weight: 600; }
 
 /* 탭 + 칩 */
-.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.listbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 0 12px; flex-wrap: wrap-reverse; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.tabs { display: flex; gap: 0; }
 .tabs button { font: inherit; font-weight: 600; font-size: 16px; background: none; border: 0; padding: 10px 18px 12px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; }
 .tabs button[aria-selected="true"][data-k="daily"] { color: var(--today); border-color: var(--today); }
 .tabs button[aria-selected="true"][data-k="weekly"] { color: var(--week); border-color: var(--week); }
 .tabs button[aria-selected="true"][data-k="monthly"] { color: var(--month); border-color: var(--month); }
-.kinds { display: flex; gap: 6px; margin: 0 0 12px; }
-.kinds button { font: inherit; font-weight: 600; font-size: 14px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; }
-.kinds button[aria-selected="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.kinds { display: inline-flex; gap: 2px; padding: 2px; margin: 0 0 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--chip); }
+.kinds button { font: inherit; font-weight: 600; font-size: 13px; padding: 4px 12px; border-radius: 6px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+.kinds button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 0 0 1px var(--line), 0 1px 2px var(--shadow-seg); }
 .tabs button span { font-size: 12px; font-weight: 600; margin-left: 6px; opacity: .8; }
 .sortnote { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .chip { font: inherit; font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--chip); color: var(--ink); border: 1px solid transparent; cursor: pointer; text-decoration: none; white-space: nowrap; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
-.chip.new { background: var(--new-mark); color: #ffffff; font-weight: 600; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
+.chip.new { background: var(--new-mark); color: var(--on-new); font-weight: 600; font-size: 10.5px; padding: 1px 6px; border-radius: 4px; cursor: default; }
 
 /* 순위 목록 */
 .board { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
@@ -271,7 +272,7 @@ function insightHtml(ins) {
   const chip = n => `<a class="chip" href="${byName[n] ? repoHref(n) : `https://github.com/${esc(n)}`}"${byName[n] ? "" : ' target="_blank" rel="noopener"'}>${esc(n.split("/")[1])}</a>`;
   return `<section class="insight" aria-label="최근 7일 트렌드">
     <div class="top"><h2>최근 7일 트렌드</h2>
-      <span class="sum">상위 ${s.count}개 <b>+${num(s.total_gain)}★</b> · 1위 ${esc(s.leader.name)} <b>+${num(s.leader.gain)}★</b></span></div>
+      <span class="sum"><span>상위 ${s.count}개 <b>+${num(s.total_gain)}★</b></span><span>1위 ${esc(s.leader.name)} <b>+${num(s.leader.gain)}★</b></span></span></div>
     ${ins.headline ? `<p class="hl">${esc(ins.headline)}</p>` : '<div style="height:10px"></div>'}
     <div class="cards">${ins.groups.map(g => `<div class="card">
       <h3>${esc(g.name)}<span>${g.repos.length}개</span></h3>
@@ -279,7 +280,7 @@ function insightHtml(ins) {
       <div class="chips">${g.repos.slice(0, 3).map(chip).join("")}</div></div>`).join("")}</div>
     ${ins.categories ? `<details>
       <summary><span class="when-closed">분야별 설명 펼치기</span><span class="when-open">분야별 설명 접기</span></summary>
-      ${ins.categories.map(c => `<p><b>${esc(c.name)}</b> · ${esc(c.detail)}</p>`).join("")}</details>` : ""}
+      ${ins.categories.map(c => `<p><b>${esc(c.name)}</b><br>${esc(c.detail)}</p>`).join("")}</details>` : ""}
   </section>`;
 }
 
@@ -292,7 +293,7 @@ function devRow(d) {
         <img class="av" src="${esc(d.avatar)}" alt="" width="32" height="32" loading="lazy">
         <div>
           <div class="nm"><a href="https://github.com/${esc(d.login)}" target="_blank" rel="noopener">${esc(d.name)}</a> <span class="owner">@${esc(d.login)}</span> ${d.is_new ? '<span class="chip new">NEW</span>' : ""}</div>
-          ${repo ? `<div class="sm"><a href="${esc(repo.href)}"${repo.ext}>${nameHtml(d.repo)}</a> · ${esc(summary)}</div>` : ""}
+          ${repo ? `<div class="sm"><a href="${esc(repo.href)}"${repo.ext}>${nameHtml(d.repo)}</a></div>${summary ? `<div class="sm">${esc(summary)}</div>` : ""}` : ""}
         </div>
       </div>`;
 }
@@ -309,7 +310,7 @@ function weekHtml(date) {
   const mv = (d, label, sym) => d ? `<a class="mv" href="#/day/${d}" aria-label="${label}">${sym}</a>` : `<a class="mv" aria-disabled="true" aria-label="${label}">${sym}</a>`;
   const [, m1, d1] = mon.split("-").map(Number), [, m2, d2] = week[6].split("-").map(Number);
   return `<nav class="week" aria-label="날짜 선택">
-    <div class="label"><b>${m1}월 ${d1}일 – ${m1 === m2 ? "" : m2 + "월 "}${d2}일</b>${date !== latest ? '<a href="#/">최신 날짜로 →</a>' : ""}</div>
+    <div class="label"><b>${m1}월 ${d1}일 – ${m1 === m2 ? "" : m2 + "월 "}${d2}일</b>${date !== latest ? '<a href="#/">최신 날짜로 이동</a>' : ""}</div>
     ${mv(prev, "이전 주", "‹")}
     <div class="days">${week.map(d => {
       const dd = Number(d.slice(8)), w = wk[toD(d).getDay()];
@@ -335,23 +336,23 @@ function renderDay(date) {
   const shown = state.cat ? items.filter(x => x.r.categories[0] === state.cat) : items;
   const maxGain = Math.max(1, ...items.map(x => x.gain || 0));
   const unit = UNIT[state.tab];
-  const nav = (d, label, rel) => d ? `<a href="#/day/${d}" aria-label="${rel}">${label}</a>` : `<span aria-hidden="true">${label}</span>`;
   const count = k => (isRepos ? L[k] : devs[k] || []).length;
   app.innerHTML = `
     <div class="dayhead">
       <h1>${fmtDate(date)}${date === latest ? "<small>오늘의 순위</small>" : ""}</h1>
-      <div class="daynav">${nav(days[i - 1], "◀ 이전 날", "이전 날")}${nav(days[i + 1], "다음 날 ▶", "다음 날")}${date !== latest ? `<a href="#/">오늘로</a>` : ""}</div>
     </div>
     <p class="source">GitHub 트렌딩 수집 ${esc(when(D.days[date].collected_at))} (KST)</p>
     ${D.days[date].stale ? '<p class="stale" role="note">GitHub 트렌딩 목록이 전날과 같습니다. GitHub가 순위를 갱신하지 않은 것으로 보입니다.</p>' : ""}
     ${insightHtml(D.days[date].insight)}
     ${weekHtml(date)}
+    <div class="listbar">
+    <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
+      `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
+    </div>
     <div class="kinds" role="tablist" aria-label="종류">
       <button role="tab" data-kind="repos" aria-selected="${isRepos}">Repositories</button>
       <button role="tab" data-kind="devs" aria-selected="${!isRepos}">Developers</button>
     </div>
-    <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
-      `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
     </div>
     <p class="sortnote">${isRepos
       ? "GitHub 공식 트렌딩 순서입니다. 막대는 해당 기간에 늘어난 스타 수입니다. 노란 줄은 전날 같은 목록에 없던 저장소입니다."
@@ -407,10 +408,10 @@ function chart(r, kind) {
 
 function renderRepo(name) {
   const r = byName[name];
-  if (!r) { app.innerHTML = `<a class="back" href="#/repos">◀ 전체 저장소</a><div class="empty">${esc(name)} 저장소를 찾지 못했습니다. 전체 저장소에서 검색해 보세요.</div>`; return; }
+  if (!r) { app.innerHTML = `<a class="back" href="#/repos">전체 저장소로 돌아가기</a><div class="empty">${esc(name)} 저장소를 찾지 못했습니다. 전체 저장소에서 검색해 보세요.</div>`; return; }
   const feat = f => { const m = f.match(/^([^:]{1,30}):\s*(.*)$/); return m ? `<b>${esc(m[1])}</b>: ${esc(m[2])}` : esc(f); };
   app.innerHTML = `
-    <a class="back" href="javascript:history.back()">◀ 뒤로</a>
+    <a class="back" href="javascript:history.back()">이전 화면으로</a>
     <div class="repo-h">
       <div><h1>${nameHtml(r.name)}</h1><p class="lede">${esc(r.summary)}</p>
         <div class="chips" style="margin-top:12px">${r.categories.map(c => `<a class="chip" href="#/repos?cat=${encodeURIComponent(c)}">${esc(c)}</a>`).join("")}${r.language ? `<span class="chip">${esc(r.language)}</span>` : ""}</div>
