@@ -15,9 +15,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* Hallmark · shape: app screen · genre: modern-minimal · theme: Console, dealt 2/3 · console: paper (light) + graphite (dark) · redesign: restyle
- * nav: kept · signature: kept · states: 8 · contrast: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: S, the layout is kept so nothing is set large; a full redesign would lead with one reading */
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Console, dealt 2/3 · console: paper (light) + graphite (dark) · redesign: full
+ * nav: kept (the shell) · signature: the period\'s top star gain set as a reading · layout: workbench, a sticky rail of date and filters beside the ranking · states: 8 · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: R, the ranking rows keep their old composition; the rail and the reading carry the change */
 /* Hallmark · dismissed 41 · .panel inherits var(--ink) from body in both modes */
 /* Hallmark · answered F7 · the week cells, arrows and panels share one hairline recipe by the theme's rule: panels cut from one surface */
 :root {
@@ -47,7 +47,7 @@ html, body { overflow-x: clip; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font); font-feature-settings: "tnum"; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
 
 header.top { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
 header.top .wrap { display: flex; align-items: center; gap: 20px; height: 56px; }
@@ -242,6 +242,43 @@ h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing:
 .week .label a, a.back { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
 .week .label a:hover, a.back:hover { text-decoration-color: var(--accent); }
 ::selection { background: color-mix(in oklab, var(--accent) 25%, transparent); }
+/* full: a workbench, the rail holds when and what, the main column leads with one reading */
+.day { display: grid; grid-template-columns: 296px minmax(0, 1fr); gap: 32px; align-items: start; }
+.rail { position: sticky; top: 76px; }
+.day-title { margin: 0; font-size: 28px; line-height: 1.15; }
+.rail .source { margin-top: 4px; }
+.rail .week { margin: 16px 0 4px; grid-template-columns: 24px 1fr 24px; gap: 4px; }
+.rail .week .label { flex-direction: column; gap: 0; }
+.rail .week .d .nw { display: none; }
+.rail .week-note { margin: 0; }
+.rail-group { margin-top: 20px; }
+.rail-h { margin: 0 0 8px; font-size: 13px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.rail .kinds { margin: 0; }
+.rail .tabs { flex-direction: column; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; margin: 0; }
+.rail .tabs button { display: flex; justify-content: space-between; align-items: center; text-align: left; padding: 8px 12px; font-size: 15px; margin: 0; border: 0; border-left: 3px solid transparent; border-radius: 0; }
+.rail .tabs button + button { border-top: 1px solid var(--line); }
+.rail .tabs button[aria-selected="true"] { background: var(--today-soft); }
+.rail .chips { margin: 0; }
+.main { min-width: 0; }
+.main .insight { margin-top: 0; }
+.lead { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; margin: 0 0 16px; }
+.lead .nm { font-family: var(--mono); font-size: 16px; font-weight: 500; }
+.lead .nm .owner { color: var(--muted); font-weight: 400; }
+.lead:hover .nm { text-decoration: underline; text-decoration-color: var(--accent); }
+.reading { margin: 10px 0 4px; font-family: var(--mono); font-size: clamp(44px, 7vw, 72px); line-height: 1; letter-spacing: -.04em; color: var(--week); font-variant-numeric: tabular-nums slashed-zero; }
+.reading span { margin-left: 10px; font-size: 16px; letter-spacing: 0; color: var(--muted); }
+.lead-cap { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.lead .sm { margin: 0; color: var(--ink-2); max-width: 62ch; }
+.main .row { padding: 12px 18px; grid-template-columns: 40px minmax(0, 1fr) 150px 96px; }
+.main .row .nm { word-break: normal; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .day { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .rail { position: static; }
+  .rail .tabs { flex-direction: row; }
+  .rail .tabs button { flex: 1; justify-content: center; gap: 6px; border-left: 0; border-bottom: 3px solid transparent; }
+  .rail .tabs button + button { border-top: 0; border-left: 1px solid var(--line); }
+  .rail .week .label { flex-direction: row; }
+}
 </style>
 </head>
 <body>
@@ -370,30 +407,39 @@ function renderDay(date) {
   const maxGain = Math.max(1, ...items.map(x => x.gain || 0));
   const unit = UNIT[state.tab];
   const count = k => (isRepos ? L[k] : devs[k] || []).length;
+  const top = isRepos ? shown[0] : null;
   app.innerHTML = `
-    <div class="dayhead">
-      <h1>${fmtDate(date)}${date === latest ? "<small>오늘의 순위</small>" : ""}</h1>
-    </div>
-    <p class="source">GitHub 트렌딩 수집 ${esc(when(D.days[date].collected_at))} (KST)</p>
-    ${D.days[date].stale ? '<p class="stale" role="note">GitHub 트렌딩 목록이 전날과 같습니다. GitHub가 순위를 갱신하지 않은 것으로 보입니다.</p>' : ""}
+    <div class="day">
+    <aside class="rail" aria-label="날짜와 필터">
+      <h1 class="day-title">${fmtDate(date)}</h1>
+      <p class="source">수집 ${esc(when(D.days[date].collected_at))} KST</p>
+      ${D.days[date].stale ? '<p class="stale" role="note">GitHub 트렌딩 목록이 전날과 같습니다. GitHub가 순위를 갱신하지 않은 것으로 보입니다.</p>' : ""}
+      ${weekHtml(date)}
+      <div class="rail-group"><h2 class="rail-h">종류</h2>
+        <div class="kinds" role="tablist" aria-label="종류">
+          <button role="tab" data-kind="repos" aria-selected="${isRepos}">Repositories</button>
+          <button role="tab" data-kind="devs" aria-selected="${!isRepos}">Developers</button>
+        </div></div>
+      <div class="rail-group"><h2 class="rail-h">기간</h2>
+        <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
+          `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
+        </div></div>
+      ${isRepos ? `<div class="rail-group"><h2 class="rail-h">카테고리</h2><div class="chips" aria-label="카테고리로 거르기">
+        <button class="chip" data-cat="" aria-pressed="${!state.cat}">전체</button>
+        ${cats.map(c => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}</button>`).join("")}
+      </div></div>` : ""}
+    </aside>
+    <section class="main">
     ${insightHtml(D.days[date].insight)}
-    ${weekHtml(date)}
-    <div class="listbar">
-    <div class="tabs" role="tablist" aria-label="기간">${periods.map(k =>
-      `<button role="tab" data-k="${k}" aria-selected="${state.tab === k}">${LABEL[k]}<span>${count(k)}</span></button>`).join("")}
-    </div>
-    <div class="kinds" role="tablist" aria-label="종류">
-      <button role="tab" data-kind="repos" aria-selected="${isRepos}">Repositories</button>
-      <button role="tab" data-kind="devs" aria-selected="${!isRepos}">Developers</button>
-    </div>
-    </div>
+    ${top ? `<a class="lead" href="${esc(top.href)}"${top.external ? ' target="_blank" rel="noopener"' : ""}>
+      <div class="nm">${nameHtml(top.r.name)}</div>
+      <p class="reading">+${num(top.gain)}<span>★ / ${unit}</span></p>
+      <p class="lead-cap">${LABEL[state.tab]} ${state.cat ? esc(state.cat) + " " : ""}1위, 이 기간에 가장 많이 늘어난 스타 수</p>
+      <p class="sm">${esc(top.r.summary)}</p>
+    </a>` : ""}
     <p class="sortnote">${isRepos
       ? "GitHub 공식 트렌딩 순서입니다. 막대는 해당 기간에 늘어난 스타 수입니다. 노란 줄은 전날 같은 목록에 없던 저장소입니다."
       : "GitHub 공식 트렌딩 개발자 순서입니다. 노란 줄은 전날 같은 목록에 없던 개발자입니다."}</p>
-    ${isRepos ? `<div class="chips" aria-label="카테고리로 거르기">
-      <button class="chip" data-cat="" aria-pressed="${!state.cat}">전체</button>
-      ${cats.map(c => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${esc(c)}</button>`).join("")}
-    </div>` : ""}
     ${isRepos ? `<div class="board k-${state.tab}" role="tabpanel">${shown.length ? shown.map(x => `
       <a class="row ${x.isNew ? "is-new" : ""}" href="${esc(x.href)}"${x.external ? ' target="_blank" rel="noopener"' : ""}>
         <div class="rk">${x.rank}</div>
@@ -405,7 +451,8 @@ function renderDay(date) {
         <div class="vel"><div class="bar"><i style="width:${Math.round(100 * (x.gain || 0) / maxGain)}%"></i></div><b>+${num(x.gain)}</b> ★ / ${unit}</div>
         <div class="tot"><b>${num(x.stars)}</b>수집 시점 ★</div>
       </a>`).join("") : `<div class="empty">이 카테고리의 저장소가 없습니다. 전체를 눌러 모두 보세요.</div>`}
-    </div>` : `<div class="board devs k-${state.tab}" role="tabpanel">${(devs[state.tab] || []).map(devRow).join("") || '<div class="empty">개발자 목록이 없습니다.</div>'}</div>`}`;
+    </div>` : `<div class="board devs k-${state.tab}" role="tabpanel">${(devs[state.tab] || []).map(devRow).join("") || '<div class="empty">개발자 목록이 없습니다.</div>'}</div>`}
+    </section></div>`;
   app.querySelectorAll(".kinds button").forEach(b => b.onclick = () => { state.kind = b.dataset.kind; state.cat = null; renderDay(date); });
   app.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { state.tab = b.dataset.k; state.cat = null; renderDay(date); });
   app.querySelectorAll(".chips button").forEach(b => b.onclick = () => { state.cat = b.dataset.cat || null; renderDay(date); });
