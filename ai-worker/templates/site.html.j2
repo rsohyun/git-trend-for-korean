@@ -11,28 +11,40 @@
 <meta property="og:description" content="매일 오후 2시, GitHub 공식 트렌딩 저장소와 개발자를 한국어 요약과 함께 정리합니다.">
 <meta property="og:type" content="website">
 {% if site_url %}<meta property="og:url" content="{{ site_url }}/">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Console, dealt 2/3 · console: paper (light) + graphite (dark) · redesign: restyle
+ * nav: kept · signature: kept · states: 8 · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: S, the layout is kept so nothing is set large; a full redesign would lead with one reading */
+/* Hallmark · dismissed 41 · .panel inherits var(--ink) from body in both modes */
+/* Hallmark · answered F7 · the week cells, arrows and panels share one hairline recipe by the theme's rule: panels cut from one surface */
 :root {
-  --bg: #f6f8fa; --surface: #ffffff; --ink: #1f2328; --muted: #59636e; --line: #d1d9e0;
-  --today: #1a7f37; --today-soft: #dafbe1; --week: #0969da; --week-soft: #ddf4ff; --month: #8250df; --month-soft: #fbefff;
-  --new: #fffad8; --new-mark: #9a6700; --chip: #eff2f5; --focus: #0969da; --link: #0969da; --on-new: #ffffff; --shadow-seg: rgba(31,35,40,.12);
+  --bg: oklch(98% 0.006 85); --surface: oklch(99.5% 0.003 85); --ink: oklch(19% 0.010 60); --ink-2: oklch(32% 0.010 60); --muted: oklch(47% 0.010 60); --line: oklch(89% 0.008 85); --line-2: oklch(78% 0.010 85);
+  --today: var(--ink-2); --today-soft: oklch(92% 0.006 85); --week: oklch(52% 0.14 250); --week-soft: oklch(93% 0.03 250); --month: var(--muted); --month-soft: oklch(92% 0.006 85);
+  --accent: oklch(54% 0.14 70); --accent-ink: oklch(99% 0.01 85); --accent-soft: oklch(96% 0.04 85);
+  --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(95% 0.006 85); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(19% 0.010 60 / .10);
+  --font: "Host Grotesk", "Pretendard Variable", Pretendard, "Noto Sans KR", system-ui, sans-serif;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, Consolas, monospace;
 }
 :root[data-theme="dark"] {
-  --bg: #0d1117; --surface: #151b23; --ink: #f0f6fc; --muted: #9198a1; --line: #3d444d;
-  --today: #3fb950; --today-soft: #12261e; --week: #4493f8; --week-soft: #121d2f; --month: #ab7df8; --month-soft: #231c33;
-  --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8; --on-new: #0d1117; --shadow-seg: rgba(1,4,9,.6);
+  --bg: oklch(17% 0.008 250); --surface: oklch(21% 0.009 250); --ink: oklch(95% 0.005 250); --ink-2: oklch(83% 0.008 250); --muted: oklch(71% 0.01 250); --line: oklch(31% 0.01 250); --line-2: oklch(42% 0.012 250);
+  --today: var(--ink-2); --today-soft: oklch(27% 0.01 250); --week: oklch(77% 0.12 245); --week-soft: oklch(29% 0.05 245); --month: var(--muted); --month-soft: oklch(27% 0.01 250);
+  --accent: oklch(82% 0.15 80); --accent-ink: oklch(18% 0.04 75); --accent-soft: oklch(29% 0.05 80);
+  --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(13.5% 0.007 250); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(0% 0 0 / .4);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0d1117; --surface: #151b23; --ink: #f0f6fc; --muted: #9198a1; --line: #3d444d;
-    --today: #3fb950; --today-soft: #12261e; --week: #4493f8; --week-soft: #121d2f; --month: #ab7df8; --month-soft: #231c33;
-    --new: #2e2a1a; --new-mark: #d29922; --chip: #212830; --focus: #4493f8; --link: #4493f8; --on-new: #0d1117; --shadow-seg: rgba(1,4,9,.6);
+    --bg: oklch(17% 0.008 250); --surface: oklch(21% 0.009 250); --ink: oklch(95% 0.005 250); --ink-2: oklch(83% 0.008 250); --muted: oklch(71% 0.01 250); --line: oklch(31% 0.01 250); --line-2: oklch(42% 0.012 250);
+    --today: var(--ink-2); --today-soft: oklch(27% 0.01 250); --week: oklch(77% 0.12 245); --week-soft: oklch(29% 0.05 245); --month: var(--muted); --month-soft: oklch(27% 0.01 250);
+    --accent: oklch(82% 0.15 80); --accent-ink: oklch(18% 0.04 75); --accent-soft: oklch(29% 0.05 80);
+    --new: var(--accent-soft); --new-mark: var(--accent); --on-new: var(--accent-ink); --chip: oklch(13.5% 0.007 250); --focus: var(--accent); --link: var(--ink); --shadow-seg: oklch(0% 0 0 / .4);
   }
 }
 * { box-sizing: border-box; }
 html, body { overflow-x: clip; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif; font-feature-settings: "tnum"; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font); font-feature-settings: "tnum"; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
@@ -129,7 +141,7 @@ h1, h2 { text-wrap: balance; }
 .row:hover { background: var(--bg); }
 .row.is-new { background: var(--new); }
 .row .rk { font-size: 22px; font-weight: 600; text-align: center; color: var(--k); letter-spacing: -.01em; }
-.row .nm { font-weight: 600; font-size: 15px; word-break: break-all; color: var(--link); font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+.row .nm { font-weight: 600; font-size: 15px; word-break: break-all; color: var(--link); font-family: var(--mono); }
 .row:hover .nm { text-decoration: underline; }
 .row .nm .owner { color: var(--link); font-weight: 400; }
 .row .sm { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
@@ -172,7 +184,7 @@ h1, h2 { text-wrap: balance; }
 .legend { display: flex; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 6px; }
 .legend i { display: inline-block; width: 10px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 4px; }
 svg.chart { width: 100%; height: auto; display: block; }
-svg.chart text { font-size: 10px; fill: var(--muted); font-family: inherit; }
+svg.chart text { font-size: 10px; fill: var(--muted); font-family: var(--mono); }
 table.hist { width: 100%; border-collapse: collapse; font-size: 13px; }
 table.hist th, table.hist td { padding: 6px 4px; border-top: 1px solid var(--line); text-align: right; }
 table.hist th:first-child, table.hist td:first-child { text-align: left; }
@@ -210,6 +222,26 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 12.
   .vel .bar i { animation: grow .5s ease-out both; transform-origin: left; }
   @keyframes grow { from { transform: scaleX(0); } }
 }
+/* Console restyle: hairline panels at 10px, controls at 6px, mono for what was measured, amber for the current day */
+h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing: -.02em; }
+.board, .panel, .insight, .facts { border-radius: 10px; }
+.row .rk, .vel b, .row .tot b, .list .row .num b, .week .d strong, .week .d em, .source, .facts dd, table.hist td, .tabs button span, .insight .sum b {
+  font-family: var(--mono); font-variant-numeric: tabular-nums slashed-zero; }
+.row .rk { font-weight: 400; color: var(--muted); }
+.row .nm a, .row .nm { color: var(--ink); }
+.row:hover .nm { text-decoration-color: var(--accent); }
+.row .nm .owner { color: var(--muted); }
+.week .d[aria-current="date"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.week .d[aria-current="date"] small, .week .d[aria-current="date"] em { color: var(--accent-ink); }
+.week .d em.has { color: var(--accent); }
+.week-note b { color: var(--accent); }
+.chip[aria-pressed="true"], .kinds button[aria-selected="true"] { background: var(--week-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+.chip { border-radius: 4px; }
+.seg a[aria-current="page"] { box-shadow: inset 0 0 0 1px var(--line-2); }
+.btn { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); font-weight: 500; }
+.week .label a, a.back { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+.week .label a:hover, a.back:hover { text-decoration-color: var(--accent); }
+::selection { background: color-mix(in oklab, var(--accent) 25%, transparent); }
 </style>
 </head>
 <body>
