@@ -268,7 +268,10 @@ h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing:
 .reading span { margin-left: 10px; font-size: 16px; letter-spacing: 0; color: var(--muted); }
 .lead-cap { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
 .lead .sm { margin: 0; color: var(--ink-2); max-width: 62ch; }
-.main .row { padding: 12px 18px; grid-template-columns: 40px minmax(0, 1fr) 150px 96px; }
+.main .row { padding: 12px 18px; }
+@media (min-width: 761px) { .main .board:not(.devs) .row { grid-template-columns: 40px minmax(0, 1fr) 150px 96px; } }
+.main .devs .row { grid-template-columns: 40px 36px minmax(0, 1fr); }
+@media (max-width: 760px) { .main .devs .row { grid-template-columns: 34px 32px minmax(0, 1fr); } }
 .main .row .nm { word-break: normal; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .day { grid-template-columns: minmax(0, 1fr); gap: 20px; }
