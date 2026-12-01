@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Github 트렌딩</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cstyle%3Epath%7Bstroke:%231f2328%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23f0f6fc%7D%7D%3C/style%3E%3Cpath fill='none' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' d='M3 17l6-6 4 4 8-8M15 7h6v6'/%3E%3C/svg%3E">
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="GitHub 공식 트렌딩 저장소와 개발자를 매일 한국어 요약과 함께 정리합니다.">
 <meta property="og:title" content="Github 트렌딩">
@@ -83,24 +84,26 @@ main { padding: 28px 0 64px; }
 .stale { margin: 12px 0 0; padding: 10px 12px; border: 1px solid color-mix(in srgb, var(--new-mark) 40%, transparent); background: var(--new); border-radius: 6px; font-size: 13.5px; }
 
 /* 주간 날짜 띠: 선택한 날이 속한 월~일 7칸, 화살표로 주 이동 */
-.week { margin: 22px 0; display: grid; grid-template-columns: 36px 1fr 36px; gap: 8px; }
+.week { margin: 22px 0 6px; max-width: 680px; display: grid; grid-template-columns: 26px 1fr 26px; gap: 6px; }
 .week .label { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
 .week .label b { color: var(--ink); font-weight: 600; }
 .week .label a { color: var(--link); text-decoration: none; }
-.week .mv { display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); text-decoration: none; font-size: 18px; }
+.week .mv { display: grid; place-items: center; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); text-decoration: none; font-size: 15px; }
 .week .mv:hover { border-color: var(--muted); }
 .week .mv[aria-disabled="true"] { color: var(--muted); opacity: .4; pointer-events: none; }
-.week .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
-.week .d { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); text-decoration: none; color: var(--ink); }
+.week .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.week .d { display: flex; flex-direction: column; align-items: center; gap: 0; padding: 4px 0 3px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); text-decoration: none; color: var(--ink); }
 .week a.d:hover { border-color: var(--muted); }
-.week .d small { font-size: 12px; color: var(--muted); }
-.week .d strong { font-size: 18px; font-weight: 600; line-height: 1.2; }
-.week .d em { font-style: normal; font-size: 11px; color: var(--muted); min-height: 16px; }
+.week .d small { font-size: 11px; color: var(--muted); }
+.week .d strong { font-size: 13px; font-weight: 600; line-height: 1.2; }
+.week .d em { font-style: normal; font-size: 11px; color: var(--muted); min-height: 15px; line-height: 15px; }
 .week .d em.has { color: var(--today); font-weight: 600; }
 .week .d[aria-current="date"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 .week .d[aria-current="date"] small, .week .d[aria-current="date"] em { color: var(--surface); }
 .week span.d { opacity: .35; }
-@media (max-width: 760px) { .week { grid-template-columns: 30px 1fr 30px; gap: 4px; } .week .d strong { font-size: 16px; } .week .d em { font-size: 12px; } .week .d .nw { display: none; } }
+@media (max-width: 760px) { .week { grid-template-columns: 24px 1fr 24px; gap: 4px; } .week .d .nw { display: none; } }
+.week-note { max-width: 680px; margin: 0 0 22px; font-size: 12px; color: var(--muted); }
+.week-note b { color: var(--today); font-weight: 600; }
 
 /* 탭 + 칩 */
 .tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
@@ -125,7 +128,7 @@ main { padding: 28px 0 64px; }
 .row:hover { background: var(--bg); }
 .row.is-new { background: var(--new); }
 .row .rk { font-size: 22px; font-weight: 600; text-align: center; color: var(--k); letter-spacing: -.01em; }
-.row .nm { font-weight: 600; font-size: 14px; word-break: break-all; color: var(--link); font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+.row .nm { font-weight: 600; font-size: 15px; word-break: break-all; color: var(--link); font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
 .row:hover .nm { text-decoration: underline; }
 .row .nm .owner { color: var(--link); font-weight: 400; }
 .row .sm { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
@@ -307,7 +310,7 @@ function weekHtml(date) {
   const mv = (d, label, sym) => d ? `<a class="mv" href="#/day/${d}" aria-label="${label}">${sym}</a>` : `<a class="mv" aria-disabled="true" aria-label="${label}">${sym}</a>`;
   const [, m1, d1] = mon.split("-").map(Number), [, m2, d2] = week[6].split("-").map(Number);
   return `<nav class="week" aria-label="날짜 선택">
-    <div class="label"><b>${m1}월 ${d1}일 – ${m1 === m2 ? "" : m2 + "월 "}${d2}일</b>${date !== latest ? '<a href="#/">최신 날짜로 →</a>' : "<span>NEW = 그날 처음 등장한 수</span>"}</div>
+    <div class="label"><b>${m1}월 ${d1}일 – ${m1 === m2 ? "" : m2 + "월 "}${d2}일</b>${date !== latest ? '<a href="#/">최신 날짜로 →</a>' : ""}</div>
     ${mv(prev, "이전 주", "‹")}
     <div class="days">${week.map(d => {
       const dd = Number(d.slice(8)), w = wk[toD(d).getDay()];
@@ -316,7 +319,8 @@ function weekHtml(date) {
       return `<a class="d" href="#/day/${d}"${d === date ? ' aria-current="date"' : ""} aria-label="${fmtDate(d, true)}, 신규 ${n}개"><small>${w}</small><strong>${dd}</strong><em class="${n ? "has" : ""}">${n ? `<span class="nw">NEW </span>${n}` : "–"}</em></a>`;
     }).join("")}</div>
     ${mv(next, "다음 주", "›")}
-  </nav>`;
+  </nav>
+  <p class="week-note"><b>NEW</b> 전날 목록에는 없다가 그날 새로 트렌딩에 오른 저장소·개발자 수예요. 목록에서는 노란 줄로 표시돼요.</p>`;
 }
 
 function renderDay(date) {
