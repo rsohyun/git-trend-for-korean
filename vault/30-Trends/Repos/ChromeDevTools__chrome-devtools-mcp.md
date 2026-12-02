@@ -2,13 +2,13 @@
 repo: ChromeDevTools/chrome-devtools-mcp
 url: https://github.com/ChromeDevTools/chrome-devtools-mcp
 language: TypeScript
-stars: 60070
+stars: 60171
 summary: "AI 코딩 에이전트가 크롬 브라우저를 직접 조작하고 검사할 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 자동화"]
 first_seen: 2026-11-14
-last_seen: 2026-12-02
-appearances: 19
+last_seen: 2026-12-03
+appearances: 20
 tags: [ai-trend, repo]
 ---
 # ChromeDevTools/chrome-devtools-mcp
@@ -49,3 +49,4 @@ tags: [ai-trend, repo]
 | 2026-11-30 | – | 7위 (+1,061) | – | 59,853 |
 | 2026-12-01 | – | 7위 (+1,006) | – | 60,034 |
 | 2026-12-02 | – | 7위 (+1,006) | – | 60,070 |
+| 2026-12-03 | – | 7위 (+969) | – | 60,171 |

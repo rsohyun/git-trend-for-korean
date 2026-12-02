@@ -2,13 +2,13 @@
 repo: GoogleChrome/modern-web-guidance-src
 url: https://github.com/GoogleChrome/modern-web-guidance-src
 language: TypeScript
-stars: 12194
+stars: 12358
 summary: "코딩 에이전트가 구형 웹 기술 대신 최신 표준 웹 기술과 브라우저 기능을 사용하도록 안내하는 개발 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 개발"]
 first_seen: 2026-11-12
-last_seen: 2026-12-02
-appearances: 21
+last_seen: 2026-12-03
+appearances: 22
 tags: [ai-trend, repo]
 ---
 # GoogleChrome/modern-web-guidance-src
@@ -52,3 +52,4 @@ tags: [ai-trend, repo]
 | 2026-11-30 | – | 3위 (+1,662) | – | 11,806 |
 | 2026-12-01 | – | 3위 (+1,547) | – | 12,125 |
 | 2026-12-02 | – | 3위 (+1,547) | – | 12,194 |
+| 2026-12-03 | – | 3위 (+1,487) | – | 12,358 |

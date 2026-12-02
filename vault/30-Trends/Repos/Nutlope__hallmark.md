@@ -2,13 +2,13 @@
 repo: Nutlope/hallmark
 url: https://github.com/Nutlope/hallmark
 language: CSS
-stars: 64180
+stars: 64861
 summary: "Hallmark는 Claude Code, Codex, Cursor 등 AI 코딩 에이전트용 디자인 스킬로, AI가 만든 흔적을 제거하고 깔끔한 웹 페이지를 자동 생성합니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "디자인 자동화", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-12-02
-appearances: 29
+last_seen: 2026-12-03
+appearances: 30
 tags: [ai-trend, repo]
 ---
 # Nutlope/hallmark
@@ -62,3 +62,4 @@ Hallmark는 AI 코딩 에이전트가 웹 페이지를 디자인할 때 AI 특�
 | 2026-11-30 | – | – | 1위 (+21,544) | 63,072 |
 | 2026-12-01 | – | – | 1위 (+20,258) | 63,871 |
 | 2026-12-02 | – | – | 1위 (+20,258) | 64,180 |
+| 2026-12-03 | – | – | 1위 (+20,003) | 64,861 |

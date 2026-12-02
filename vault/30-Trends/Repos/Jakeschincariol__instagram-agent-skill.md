@@ -2,13 +2,13 @@
 repo: Jakeschincariol/instagram-agent-skill
 url: https://github.com/Jakeschincariol/instagram-agent-skill
 language: Python
-stars: 10928
+stars: 11223
 summary: "Claude에 추가해 인스타그램 계정 운영을 자동화하는 13가지 스킬 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "마케팅"]
 first_seen: 2026-11-20
-last_seen: 2026-12-02
-appearances: 13
+last_seen: 2026-12-03
+appearances: 14
 tags: [ai-trend, repo]
 ---
 # Jakeschincariol/instagram-agent-skill
@@ -44,3 +44,4 @@ tags: [ai-trend, repo]
 | 2026-11-30 | – | – | 7위 (+6,697) | 10,439 |
 | 2026-12-01 | – | – | 7위 (+6,570) | 10,809 |
 | 2026-12-02 | – | – | 7위 (+6,570) | 10,928 |
+| 2026-12-03 | – | – | 7위 (+6,655) | 11,223 |

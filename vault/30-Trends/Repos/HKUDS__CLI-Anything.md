@@ -2,13 +2,13 @@
 repo: HKUDS/CLI-Anything
 url: https://github.com/HKUDS/CLI-Anything
 language: Python
-stars: 69293
+stars: 69787
 summary: "다양한 소프트웨어를 AI 에이전트가 명령줄 인터페이스(CLI)를 통해 직접 다룰 수 있도록 변환해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "유틸리티"]
 first_seen: 2026-11-19
-last_seen: 2026-12-02
-appearances: 14
+last_seen: 2026-12-03
+appearances: 15
 tags: [ai-trend, repo]
 ---
 # HKUDS/CLI-Anything
@@ -44,3 +44,4 @@ AI 에이전트와 기존 소프트웨어 사이의 간극을 좁혀 주는 프�
 | 2026-11-30 | 3위 (+622) | – | – | 68,315 |
 | 2026-12-01 | 3위 (+723) | – | – | 69,067 |
 | 2026-12-02 | 3위 (+617) | – | – | 69,293 |
+| 2026-12-03 | 3위 (+578) | – | – | 69,787 |

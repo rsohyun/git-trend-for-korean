@@ -2,13 +2,13 @@
 repo: n8n-io/nod
 url: https://github.com/n8n-io/nod
 language: TypeScript
-stars: 5900
+stars: 6146
 summary: "사용자의 컴퓨터에서 직접 실행되며 이메일 확인, 웹 서핑, 일정 관리 등의 반복 업무를 대신 처리해 주는 오픈소스 개인 AI 비서입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "생산성", "기기 유틸"]
 first_seen: 2026-11-26
-last_seen: 2026-12-02
-appearances: 7
+last_seen: 2026-12-03
+appearances: 8
 tags: [ai-trend, repo]
 ---
 # n8n-io/nod
@@ -39,3 +39,4 @@ tags: [ai-trend, repo]
 | 2026-11-30 | – | 4위 (+2,065) | – | 5,305 |
 | 2026-12-01 | – | 4위 (+2,264) | – | 5,767 |
 | 2026-12-02 | – | 4위 (+2,264) | – | 5,900 |
+| 2026-12-03 | – | 4위 (+2,504) | – | 6,146 |
