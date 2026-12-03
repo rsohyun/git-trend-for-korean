@@ -2,13 +2,13 @@
 repo: pbakaus/impeccable
 url: https://github.com/pbakaus/impeccable
 language: Rust
-stars: 120759
+stars: 121443
 summary: "Impeccable은 코딩 에이전트용 디자인 어휘 체계로, 디자인을 조정·검토하고 AI가 만든 UI의 품질 문제를 사전에 탐지합니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "디자인 툴"]
 first_seen: 2026-11-04
-last_seen: 2026-12-03
-appearances: 30
+last_seen: 2026-12-04
+appearances: 31
 tags: [ai-trend, repo]
 ---
 # pbakaus/impeccable
@@ -64,3 +64,4 @@ Impeccable은 코딩 에이전트가 UI 코드를 생성·수정할 때 사용�
 | 2026-12-01 | – | – | 12위 (+22,149) | 119,849 |
 | 2026-12-02 | – | – | 12위 (+22,149) | 120,150 |
 | 2026-12-03 | – | – | 12위 (+21,714) | 120,759 |
+| 2026-12-04 | – | – | 12위 (+21,211) | 121,443 |

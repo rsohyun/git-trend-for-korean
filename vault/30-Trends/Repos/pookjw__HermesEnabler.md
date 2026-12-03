@@ -2,13 +2,13 @@
 repo: pookjw/HermesEnabler
 url: https://github.com/pookjw/HermesEnabler
 language: Objective-C
-stars: 2751
+stars: 2776
 summary: "모든 애플워치(Apple Watch) 기기에서 에르메스(Hermès) 전용 시계 페이스를 쓸 수 있게 해 주는 프로그램입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개인화", "애플워치"]
 first_seen: 2026-11-13
-last_seen: 2026-12-03
-appearances: 15
+last_seen: 2026-12-04
+appearances: 16
 tags: [ai-trend, repo]
 ---
 # pookjw/HermesEnabler
@@ -47,3 +47,4 @@ tags: [ai-trend, repo]
 | 2026-12-01 | – | 11위 (+259) | – | 2,713 |
 | 2026-12-02 | – | 11위 (+259) | – | 2,718 |
 | 2026-12-03 | – | 11위 (+253) | – | 2,751 |
+| 2026-12-04 | – | 11위 (+251) | – | 2,776 |
