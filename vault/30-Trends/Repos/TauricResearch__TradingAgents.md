@@ -2,13 +2,13 @@
 repo: TauricResearch/TradingAgents
 url: https://github.com/TauricResearch/TradingAgents
 language: Python
-stars: 120408
+stars: 125079
 summary: "인공지능 에이전트들이 협력하여 금융 시장 상황을 분석하고 매매 전략을 세워 주는 다중 에이전트 트레이딩 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "금융", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-11-04
-appearances: 1
+last_seen: 2026-12-05
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # TauricResearch/TradingAgents
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-04 | – | 14위 (+3,336) | – | 120,408 |
+| 2026-12-05 | 10위 (+212) | – | – | 125,079 |
