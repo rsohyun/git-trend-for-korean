@@ -2,13 +2,13 @@
 repo: Alishahryar1/free-claude-code
 url: https://github.com/Alishahryar1/free-claude-code
 language: Python
-stars: 69409
+stars: 77217
 summary: "터미널, IDE, 브라우저 등에서 다양한 AI 코딩 도구와 모델을 무료 토큰으로 자유롭게 연결해 사용할 수 있게 해 주는 프로그램입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "기기 유틸"]
 first_seen: 2026-11-13
-last_seen: 2026-11-13
-appearances: 1
+last_seen: 2026-12-06
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Alishahryar1/free-claude-code
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-13 | 12위 (+415) | – | – | 69,409 |
+| 2026-12-06 | 10위 (+388) | – | – | 77,217 |

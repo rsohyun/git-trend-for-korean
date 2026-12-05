@@ -2,13 +2,13 @@
 repo: obsidianmd/obsidian-skills
 url: https://github.com/obsidianmd/obsidian-skills
 language: Shell
-stars: 56048
+stars: 56439
 summary: "AI 에이전트가 옵시디언(Obsidian) 노트를 읽고 수정하며, 마크다운과 캔버스 파일을 직접 다룰 수 있게 해 주는 도구 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "노트 작성", "개발자 도구"]
 first_seen: 2026-11-27
-last_seen: 2026-12-04
-appearances: 8
+last_seen: 2026-12-06
+appearances: 9
 tags: [ai-trend, repo]
 ---
 # obsidianmd/obsidian-skills
@@ -40,3 +40,4 @@ AI 에이전트가 옵시디언 문서와 파일 형식을 이해하지 못해 �
 | 2026-12-02 | – | 13위 (+1,722) | – | 55,544 |
 | 2026-12-03 | – | 13위 (+1,935) | – | 55,785 |
 | 2026-12-04 | – | 13위 (+2,082) | – | 56,048 |
+| 2026-12-06 | – | – | 17위 (+5,699) | 56,439 |

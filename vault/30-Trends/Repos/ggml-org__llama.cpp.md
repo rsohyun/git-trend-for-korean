@@ -2,13 +2,13 @@
 repo: ggml-org/llama.cpp
 url: https://github.com/ggml-org/llama.cpp
 language: C++
-stars: 134622
+stars: 137611
 summary: "다양한 하드웨어 환경에서 대형 언어 모델(LLM)을 빠르게 실행할 수 있게 해 주는 C/C++ 기반의 인프런스 도구입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "기기 유틸"]
 first_seen: 2026-11-13
-last_seen: 2026-11-13
-appearances: 1
+last_seen: 2026-12-06
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # ggml-org/llama.cpp
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-13 | 13위 (+176) | – | – | 134,622 |
+| 2026-12-06 | 7위 (+169) | – | – | 137,611 |

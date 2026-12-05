@@ -2,13 +2,13 @@
 repo: NVIDIA/auto-ontology
 url: https://github.com/NVIDIA/auto-ontology
 language: Python
-stars: 19187
+stars: 19358
 summary: "기업 메타데이터를 바탕으로 지식 그래프와 시맨틱 레이어를 구축해, AI 에이전트와 LLM이 정확하고 신뢰할 수 있는 데이터 분석을 하도록 돕는 파이썬 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "데이터 분석", "개발자 도구"]
 first_seen: 2026-11-05
-last_seen: 2026-12-05
-appearances: 10
+last_seen: 2026-12-06
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # NVIDIA/auto-ontology
@@ -42,3 +42,4 @@ tags: [ai-trend, repo]
 | 2026-11-13 | – | 4위 (+5,802) | – | 12,286 |
 | 2026-11-14 | – | 7위 (+4,108) | – | 12,583 |
 | 2026-12-05 | – | – | 11위 (+15,608) | 19,187 |
+| 2026-12-06 | – | – | 16위 (+15,591) | 19,358 |

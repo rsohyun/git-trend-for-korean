@@ -2,13 +2,13 @@
 repo: zhouxiaoka/autoclip
 url: https://github.com/zhouxiaoka/autoclip
 language: Python
-stars: 22075
+stars: 22339
 summary: "긴 영상을 입력하면 AI가 자동으로 숏폼 영상, 자막, 썸네일, 홍보 문구를 만들어 주는 오픈소스 데스크톱 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "기기 유틸", "개발자 도구"]
 first_seen: 2026-11-20
-last_seen: 2026-12-05
-appearances: 16
+last_seen: 2026-12-06
+appearances: 17
 tags: [ai-trend, repo]
 ---
 # zhouxiaoka/autoclip
@@ -46,3 +46,4 @@ tags: [ai-trend, repo]
 | 2026-12-03 | 16위 (+793) | – | – | 20,785 |
 | 2026-12-04 | 16위 (+702) | – | – | 21,506 |
 | 2026-12-05 | – | 4위 (+4,778) | – | 22,075 |
+| 2026-12-06 | – | 5위 (+4,676) | – | 22,339 |

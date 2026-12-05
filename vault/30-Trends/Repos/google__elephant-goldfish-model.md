@@ -2,13 +2,13 @@
 repo: google/elephant-goldfish-model
 url: https://github.com/google/elephant-goldfish-model
 language: Python
-stars: 24983
+stars: 25271
 summary: "AI 코딩 에이전트를 위한 설계·리뷰 플러그인으로, 프로젝트 컨텍스트를 바탕으로 사양을 초안하고 별도 서브에이전트가 검토해 줍니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "소프트웨어 설계"]
 first_seen: 2026-11-14
-last_seen: 2026-12-05
-appearances: 5
+last_seen: 2026-12-06
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # google/elephant-goldfish-model
@@ -38,3 +38,4 @@ Elephant‑Goldfish Model은 AI 코딩 에이전트용 플러그인으로 설계
 | 2026-11-16 | – | 9위 (+5,060) | – | 19,831 |
 | 2026-11-17 | – | 9위 (+4,249) | – | 20,456 |
 | 2026-12-05 | – | – | 15위 (+13,409) | 24,983 |
+| 2026-12-06 | – | – | 14위 (+13,408) | 25,271 |
