@@ -2,13 +2,13 @@
 repo: bitcoin/bitcoin
 url: https://github.com/bitcoin/bitcoin
 language: C++
-stars: 91296
+stars: 91672
 summary: "비트코인 네트워크에 직접 연결해 거래를 검증하고 자산을 관리할 수 있게 해 주는 공식 비트코인 코어 프로그램입니다."
 main_category: "블록체인"
 categories: ["블록체인", "개발자 도구", "금융"]
 first_seen: 2026-12-05
-last_seen: 2026-12-06
-appearances: 2
+last_seen: 2026-12-07
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # bitcoin/bitcoin
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-05 | 2위 (+47) | – | – | 91,017 |
 | 2026-12-06 | 5위 (+309) | – | – | 91,296 |
+| 2026-12-07 | 2위 (+276) | 14위 (+496) | – | 91,672 |

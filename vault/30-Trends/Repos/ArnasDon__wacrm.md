@@ -2,13 +2,13 @@
 repo: ArnasDon/wacrm
 url: https://github.com/ArnasDon/wacrm
 language: TypeScript
-stars: 3250
+stars: 3563
 summary: "공식 왓츠앱(WhatsApp) 비즈니스 API를 기반으로 사내에서 직접 구축하고 데이터 소유권을 가질 수 있는 오픈소스 고객관계관리(CRM) 프로그램입니다."
 main_category: "고객 관리"
 categories: ["고객 관리", "커뮤니케이션", "개발자 도구"]
 first_seen: 2026-12-06
-last_seen: 2026-12-06
-appearances: 1
+last_seen: 2026-12-07
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # ArnasDon/wacrm
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-06 | 14위 (+156) | – | – | 3,250 |
+| 2026-12-07 | 12위 (+357) | – | – | 3,563 |

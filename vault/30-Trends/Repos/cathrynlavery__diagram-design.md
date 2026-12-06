@@ -2,13 +2,13 @@
 repo: cathrynlavery/diagram-design
 url: https://github.com/cathrynlavery/diagram-design
 language: HTML
-stars: 79539
+stars: 79884
 summary: "AI 코딩 도구에서 깔끔하고 세련된 HTML·SVG 형식의 다이어그램을 자동으로 그려주는 에이전트 스킬입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "디자인 도구"]
 first_seen: 2026-11-20
-last_seen: 2026-12-06
-appearances: 17
+last_seen: 2026-12-07
+appearances: 18
 tags: [ai-trend, repo]
 ---
 # cathrynlavery/diagram-design
@@ -46,3 +46,4 @@ tags: [ai-trend, repo]
 | 2026-12-04 | 9위 (+761) | – | – | 78,460 |
 | 2026-12-05 | – | 7위 (+4,878) | – | 79,172 |
 | 2026-12-06 | – | 6위 (+4,880) | – | 79,539 |
+| 2026-12-07 | – | 10위 (+4,816) | – | 79,884 |

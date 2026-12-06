@@ -2,13 +2,13 @@
 repo: yc-software/qm
 url: https://github.com/yc-software/qm
 language: TypeScript
-stars: 16355
+stars: 16420
 summary: "팀을 위한 멀티플레이어 AI 에이전트 실행 도구로, 슬랙과 웹에서 각 팀원과 협업할 수 있게 해 줍니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "협업 도구", "개발자 도구"]
 first_seen: 2026-12-05
-last_seen: 2026-12-06
-appearances: 2
+last_seen: 2026-12-07
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # yc-software/qm
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-05 | – | 13위 (+436) | – | 16,260 |
 | 2026-12-06 | – | 10위 (+440) | – | 16,355 |
+| 2026-12-07 | – | 12위 (+530) | – | 16,420 |

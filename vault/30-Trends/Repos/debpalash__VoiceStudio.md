@@ -2,13 +2,13 @@
 repo: debpalash/VoiceStudio
 url: https://github.com/debpalash/VoiceStudio
 language: Python
-stars: 110738
+stars: 124481
 summary: "VoiceStudio는 646개 언어를 지원하는 오픈소스 로컬 음성 클로닝 및 합성 도구로, 클라우드 없이 음성 생성·디자인·더빙·전사·오디오북 제작을 가능하게 합니다."
 main_category: "AI 음성 합성"
 categories: ["AI 음성 합성", "멀티미디어", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-11-15
-appearances: 12
+last_seen: 2026-12-07
+appearances: 13
 tags: [ai-trend, repo]
 ---
 # debpalash/VoiceStudio
@@ -47,3 +47,4 @@ VoiceStudio는 로컬에서 동작하는 음성 합성 플랫폼으로, 음성 �
 | 2026-11-13 | – | – | 10위 (+49,960) | 109,291 |
 | 2026-11-14 | – | – | 11위 (+48,848) | 110,029 |
 | 2026-11-15 | – | – | 13위 (+46,324) | 110,738 |
+| 2026-12-07 | 8위 (+736) | – | – | 124,481 |

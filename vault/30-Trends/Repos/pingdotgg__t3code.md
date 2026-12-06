@@ -2,13 +2,13 @@
 repo: pingdotgg/t3code
 url: https://github.com/pingdotgg/t3code
 language: TypeScript
-stars: 90261
+stars: 91121
 summary: "T3 Code는 로컬에 설치된 다양한 코딩 AI 에이전트를 모바일·웹·데스크톱 앱으로 제어할 수 있게 해 주는 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "원격 제어"]
 first_seen: 2026-11-04
-last_seen: 2026-12-06
-appearances: 33
+last_seen: 2026-12-07
+appearances: 34
 tags: [ai-trend, repo]
 ---
 # pingdotgg/t3code
@@ -68,3 +68,4 @@ T3 Code는 Claude, Codex, Cursor 등 여러 코딩 AI 에이전트를 하나의 
 | 2026-12-04 | – | – | 4위 (+47,623) | 88,325 |
 | 2026-12-05 | – | – | 8위 (+45,414) | 89,472 |
 | 2026-12-06 | – | – | 7위 (+44,283) | 90,261 |
+| 2026-12-07 | – | – | 8위 (+43,200) | 91,121 |
