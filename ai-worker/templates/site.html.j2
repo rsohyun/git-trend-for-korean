@@ -200,6 +200,20 @@ table.hist th { color: var(--muted); font-weight: 600; border-top: 0; }
 .list .row .num b { display: block; color: var(--ink); font-size: 14px; }
 h1.page { margin: 0; font-size: clamp(28px, 4.5vw, 40px); letter-spacing: -.01em; }
 
+.visits { font: 12.5px var(--mono); color: var(--muted); white-space: nowrap; }
+.visits b { color: var(--week); font-weight: 600; }
+.like { font: 600 14px var(--mono); }
+.like[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.fb { max-width: 560px; margin: 0 0 20px; display: grid; gap: 8px; }
+.fb h2 { margin: 0; font-size: 14px; color: var(--ink); }
+.fb textarea, .fb input { font: 14px var(--font); color: var(--ink); background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; padding: 8px 10px; width: 100%; }
+.fb textarea { min-height: 96px; resize: vertical; }
+.fb .row2 { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.fb .row2 input { flex: 1; min-width: 200px; }
+.fb button { cursor: pointer; font-family: inherit; }
+.fb .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.fb output { font-size: 13px; color: var(--ink-2); }
+@media (max-width: 640px) { .visits { display: none; } }
 footer { border-top: 1px solid var(--line); padding: 20px 0 40px; font-size: 12.5px; color: var(--muted); }
 
 @media (max-width: 760px) {
@@ -292,11 +306,24 @@ h1, h2, h3, .dayhead h1, h1.page, .repo-h h1 { font-weight: 500; letter-spacing:
       <a href="#/" data-nav="day"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>오늘</a>
       <a href="#/repos" data-nav="repos"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>전체 저장소</a>
     </div>
+    <span class="visits" id="visits" hidden></span>
+    <button class="icon-btn like" id="like" type="button" aria-pressed="false" aria-label="좋아요" hidden>♡ <span></span></button>
     <button class="icon-btn" id="theme" type="button" aria-label="화면 테마 바꾸기">◐</button>
   </nav>
 </div></header>
 <main class="wrap" id="app"></main>
-<footer><div class="wrap">순위 출처: <a href="https://github.com/trending">GitHub Trending</a>. 저장소 요약은 소개 문구와 README를 읽고 AI가 작성했습니다. 매일 오전 8시(KST) 이후에 갱신됩니다.</div></footer>
+<footer><div class="wrap">
+<form class="fb" id="fb">
+  <h2><label for="fb-msg">의견 보내기</label></h2>
+  <textarea id="fb-msg" name="message" maxlength="2000" required placeholder="사이트에 바라는 점이나 고칠 점을 적어 주세요."></textarea>
+  <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="row2">
+    <input type="email" name="email" maxlength="200" placeholder="답장받을 메일 (선택)" aria-label="답장받을 메일 (선택)">
+    <button class="btn" type="submit">보내기</button>
+  </div>
+  <output id="fb-out" aria-live="polite"></output>
+</form>
+순위 출처: <a href="https://github.com/trending">GitHub Trending</a>. 저장소 요약은 소개 문구와 README를 읽고 AI가 작성했습니다. 매일 오전 8시(KST) 이후에 갱신됩니다.</div></footer>
 
 <script id="data" type="application/json">{{ data_json | safe }}</script>
 <script>
@@ -584,6 +611,52 @@ document.getElementById("theme").onclick = () => {
   try { localStorage.setItem("theme", document.documentElement.dataset.theme); } catch {}
 };
 try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+// 방문자 수: 하루 한 번만 센다. API가 없으면 숫자를 숨긴다.
+(async () => {
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let seen = null; try { seen = localStorage.getItem("visited"); } catch {}
+  try {
+    const r = await fetch("/api/visit", { method: seen === today ? "GET" : "POST" });
+    if (!r.ok) return;
+    const v = await r.json();
+    try { localStorage.setItem("visited", today); } catch {}
+    const el = document.getElementById("visits");
+    el.innerHTML = `오늘 <b>${v.today.toLocaleString()}</b>명 · 누적 <b>${v.total.toLocaleString()}</b>명`;
+    el.hidden = false;
+  } catch {}
+})();
+// 좋아요: 사이트 전체에 하나. 누른 상태는 localStorage에 기억한다.
+(async () => {
+  const btn = document.getElementById("like");
+  let on = false; try { on = localStorage.getItem("liked") === "1"; } catch {}
+  const show = n => { btn.firstChild.textContent = on ? "♥ " : "♡ "; btn.lastChild.textContent = n.toLocaleString(); btn.setAttribute("aria-pressed", on); };
+  try {
+    const r = await fetch("/api/like");
+    if (!r.ok) return;
+    show((await r.json()).likes); btn.hidden = false;
+  } catch { return; }
+  btn.onclick = async () => {
+    btn.disabled = true;
+    try {
+      const r = await fetch("/api/like", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ on: !on }) });
+      if (r.ok) { on = !on; try { localStorage.setItem("liked", on ? "1" : "0"); } catch {} show((await r.json()).likes); }
+    } catch {}
+    btn.disabled = false;
+  };
+})();
+// 의견 메일
+document.getElementById("fb").onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, out = document.getElementById("fb-out"), btn = f.querySelector("button");
+  btn.disabled = true; out.textContent = "보내는 중…";
+  try {
+    const r = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(f))) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) { f.reset(); out.textContent = "메일을 전송했어요. 의견 감사합니다:)"; }
+    else out.textContent = j.error || "메일을 보내지 못했어요. 잠시 뒤에 다시 시도해 주세요.";
+  } catch { out.textContent = "메일을 보내지 못했어요. 잠시 뒤에 다시 시도해 주세요."; }
+  btn.disabled = false;
+};
 addEventListener("hashchange", route);
 route();
 {% endraw %}
