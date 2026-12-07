@@ -27,3 +27,6 @@ vault/30-Trends/*
 Thumbs.db
 .vscode/
 .idea/
+
+# Node
+node_modules/
