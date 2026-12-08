@@ -2,13 +2,13 @@
 repo: anthropics/skills
 url: https://github.com/anthropics/skills
 language: Python
-stars: 205126
+stars: 205612
 summary: "인공지능(AI) 모델인 클로드(Claude)가 특정 작업을 더 잘 수행하도록 안내하는 지침과 스크립트 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2026-11-04
-last_seen: 2026-12-07
-appearances: 34
+last_seen: 2026-12-08
+appearances: 35
 tags: [ai-trend, repo]
 ---
 # anthropics/skills
@@ -64,3 +64,4 @@ tags: [ai-trend, repo]
 | 2026-12-05 | – | – | 4위 (+17,590) | 204,403 |
 | 2026-12-06 | – | – | 3위 (+17,628) | 204,750 |
 | 2026-12-07 | – | – | 4위 (+17,641) | 205,126 |
+| 2026-12-08 | – | – | 4위 (+17,676) | 205,612 |

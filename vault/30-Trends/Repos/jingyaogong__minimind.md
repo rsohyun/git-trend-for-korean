@@ -2,13 +2,13 @@
 repo: jingyaogong/minimind
 url: https://github.com/jingyaogong/minimind
 language: Python
-stars: 75235
+stars: 75998
 summary: "대규모 언어 모델을 처음부터 직접 만들고 학습해 볼 수 있는 64M 파라미터 크기의 초소형 인공지능 학습 프로젝트입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "로컬 AI", "개발자 도구"]
 first_seen: 2026-11-18
-last_seen: 2026-12-04
-appearances: 16
+last_seen: 2026-12-08
+appearances: 17
 tags: [ai-trend, repo]
 ---
 # jingyaogong/minimind
@@ -47,3 +47,4 @@ tags: [ai-trend, repo]
 | 2026-12-02 | 4위 (+696) | – | – | 74,191 |
 | 2026-12-03 | 4위 (+557) | – | – | 74,698 |
 | 2026-12-04 | 4위 (+512) | – | – | 75,235 |
+| 2026-12-08 | – | – | 16위 (+11,195) | 75,998 |

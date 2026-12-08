@@ -2,13 +2,13 @@
 repo: kunkundi/crossdesk
 url: https://github.com/kunkundi/crossdesk
 language: C++
-stars: 12056
+stars: 12500
 summary: "다양한 운영체제와 브라우저를 넘나들며 원격 컴퓨터를 제어하고 관리할 수 있는 가벼운 원격 데스크톱 프로그램입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개발자 도구"]
 first_seen: 2026-12-07
-last_seen: 2026-12-07
-appearances: 1
+last_seen: 2026-12-08
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # kunkundi/crossdesk
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-07 | – | 9위 (+2,930) | – | 12,056 |
+| 2026-12-08 | – | 6위 (+2,738) | – | 12,500 |

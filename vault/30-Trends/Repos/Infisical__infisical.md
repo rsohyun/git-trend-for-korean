@@ -2,13 +2,13 @@
 repo: Infisical/infisical
 url: https://github.com/Infisical/infisical
 language: TypeScript
-stars: 32555
+stars: 33163
 summary: "애플리케이션 비밀번호, 인증서, 접근 권한 등을 한 곳에서 안전하게 관리할 수 있는 오픈소스 보안 인프라 플랫폼입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "클라우드 서비스"]
 first_seen: 2026-12-05
-last_seen: 2026-12-07
-appearances: 3
+last_seen: 2026-12-08
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # Infisical/infisical
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-05 | 7위 (+102) | – | – | 31,339 |
 | 2026-12-06 | 1위 (+513) | – | – | 31,931 |
 | 2026-12-07 | 6위 (+702) | – | – | 32,555 |
+| 2026-12-08 | 5위 (+582) | – | – | 33,163 |

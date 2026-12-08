@@ -2,13 +2,13 @@
 repo: backnotprop/plannotator
 url: https://github.com/backnotprop/plannotator
 language: TypeScript
-stars: 16721
+stars: 16890
 summary: "AI 코딩 에이전트가 만든 계획, 문서, 코드 변경 사항을 브라우저에서 직접 검토하고 피드백을 보낼 수 있는 로컬 리뷰 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "코드 리뷰"]
 first_seen: 2026-11-14
-last_seen: 2026-12-07
-appearances: 24
+last_seen: 2026-12-08
+appearances: 25
 tags: [ai-trend, repo]
 ---
 # backnotprop/plannotator
@@ -55,3 +55,4 @@ tags: [ai-trend, repo]
 | 2026-12-05 | – | – | 2위 (+6,555) | 16,504 |
 | 2026-12-06 | – | – | 1위 (+6,704) | 16,608 |
 | 2026-12-07 | – | – | 2위 (+6,788) | 16,721 |
+| 2026-12-08 | – | – | 3위 (+7,015) | 16,890 |
