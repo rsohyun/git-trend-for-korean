@@ -2,13 +2,13 @@
 repo: prometheus/prometheus
 url: https://github.com/prometheus/prometheus
 language: Go
-stars: 67452
+stars: 68419
 summary: "시스템과 서비스의 상태를 주기적으로 수집하고 모니터링할 수 있게 해 주는 시계열 데이터베이스 시스템입니다."
 main_category: "모니터링"
 categories: ["모니터링", "시계열 데이터베이스", "인프라 관리"]
 first_seen: 2026-11-07
-last_seen: 2026-11-08
-appearances: 2
+last_seen: 2026-12-09
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # prometheus/prometheus
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-11-07 | 9위 (+148) | – | – | 67,205 |
 | 2026-11-08 | 7위 (+322) | – | – | 67,452 |
+| 2026-12-09 | 18위 (+43) | – | – | 68,419 |

@@ -2,13 +2,13 @@
 repo: ZhuLinsen/daily_stock_analysis
 url: https://github.com/ZhuLinsen/daily_stock_analysis
 language: Python
-stars: 76699
+stars: 76909
 summary: "인공지능 대형 모델을 활용해 여러 국가의 주식 시장 데이터를 수집하고 분석해 주는 스마트 주식 분석 시스템입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "금융", "AI 에이전트"]
 first_seen: 2026-11-10
-last_seen: 2026-12-08
-appearances: 12
+last_seen: 2026-12-09
+appearances: 13
 tags: [ai-trend, repo]
 ---
 # ZhuLinsen/daily_stock_analysis
@@ -43,3 +43,4 @@ tags: [ai-trend, repo]
 | 2026-12-06 | – | – | 15위 (+8,748) | 76,158 |
 | 2026-12-07 | – | – | 12위 (+8,847) | 76,406 |
 | 2026-12-08 | – | – | 14위 (+9,253) | 76,699 |
+| 2026-12-09 | – | – | 12위 (+9,209) | 76,909 |

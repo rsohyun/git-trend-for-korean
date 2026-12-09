@@ -2,13 +2,13 @@
 repo: nodejs/node
 url: https://github.com/nodejs/node
 language: JavaScript
-stars: 123617
+stars: 123753
 summary: "운영체제와 플랫폼에 구애받지 않고 자바스크립트를 실행할 수 있는 오픈소스 런타임 환경입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "런타임", "기기 유틸"]
 first_seen: 2026-11-13
-last_seen: 2026-11-13
-appearances: 1
+last_seen: 2026-12-09
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # nodejs/node
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-13 | 8위 (+62) | – | – | 123,617 |
+| 2026-12-09 | 10위 (+45) | – | – | 123,753 |

@@ -2,13 +2,13 @@
 repo: thesysdev/openui
 url: https://github.com/thesysdev/openui
 language: TypeScript
-stars: 20861
+stars: 21602
 summary: "인공지능 모델이 텍스트 대신 버튼이나 표 같은 화면 요소를 실시간으로 만들어 화면에 띄워 주는 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "프론트엔드"]
 first_seen: 2026-12-05
-last_seen: 2026-12-08
-appearances: 4
+last_seen: 2026-12-09
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # thesysdev/openui
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-06 | 9위 (+969) | 12위 (+1,386) | – | 18,156 |
 | 2026-12-07 | 11위 (+1,055) | 7위 (+2,111) | – | 19,232 |
 | 2026-12-08 | 4위 (+1,306) | 3위 (+4,419) | – | 20,861 |
+| 2026-12-09 | 8위 (+1,187) | – | – | 21,602 |
