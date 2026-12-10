@@ -2,13 +2,13 @@
 repo: rancher/rancher
 url: https://github.com/rancher/rancher
 language: Go
-stars: 26230
+stars: 26413
 summary: "다양한 환경에서 실행 중인 컨테이너와 쿠버네티스를 손쉽게 관리할 수 있는 오픈소스 통합 플랫폼입니다."
 main_category: "클라우드"
 categories: ["클라우드", "개발자 도구", "서버 관리"]
 first_seen: 2026-12-09
-last_seen: 2026-12-09
-appearances: 1
+last_seen: 2026-12-10
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # rancher/rancher
@@ -30,3 +30,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-09 | 14위 (+14) | – | – | 26,230 |
+| 2026-12-10 | 10위 (+169) | – | – | 26,413 |

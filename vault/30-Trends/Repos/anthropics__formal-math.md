@@ -2,13 +2,13 @@
 repo: anthropics/formal-math
 url: https://github.com/anthropics/formal-math
 language: Lean
-stars: 2323
+stars: 2403
 summary: "앤트로픽(Anthropic)이 공개한 복잡한 수학·컴퓨터과학 이론의 컴퓨터 검증 수학 증명 모음입니다."
 main_category: "수학 검증"
 categories: ["수학 검증", "개발자 도구", "오픈소스"]
 first_seen: 2026-12-05
-last_seen: 2026-12-09
-appearances: 5
+last_seen: 2026-12-10
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # anthropics/formal-math
@@ -37,3 +37,4 @@ tags: [ai-trend, repo]
 | 2026-12-07 | – | 1위 (+864) | – | 2,120 |
 | 2026-12-08 | – | 1위 (+1,039) | – | 2,250 |
 | 2026-12-09 | – | 2위 (+804) | – | 2,323 |
+| 2026-12-10 | – | 11위 (+750) | – | 2,403 |

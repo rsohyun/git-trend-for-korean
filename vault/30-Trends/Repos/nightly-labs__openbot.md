@@ -2,13 +2,13 @@
 repo: nightly-labs/openbot
 url: https://github.com/nightly-labs/openbot
 language: TypeScript
-stars: 6078
+stars: 15850
 summary: "Claude, Codex, Grok 등 다양한 AI 에이전트를 하나의 데스크톱 공간에서 관리하고 서로 협업시킬 수 있는 로컬 중심 작업 공간입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "기기 유틸"]
 first_seen: 2026-11-07
-last_seen: 2026-11-07
-appearances: 1
+last_seen: 2026-12-10
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # nightly-labs/openbot
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-07 | – | 15위 (+1,808) | – | 6,078 |
+| 2026-12-10 | – | – | 17위 (+9,066) | 15,850 |

@@ -2,13 +2,13 @@
 repo: ruvnet/ruflo
 url: https://github.com/ruvnet/ruflo
 language: TypeScript
-stars: 83447
+stars: 83904
 summary: "Claude Code와 Codex에서 여러 AI 에이전트를 조율하고 복잡한 작업을 자동화할 수 있게 해 주는 에이전트 메타 하네스입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "로컬 AI"]
 first_seen: 2026-12-09
-last_seen: 2026-12-09
-appearances: 1
+last_seen: 2026-12-10
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # ruvnet/ruflo
@@ -31,3 +31,4 @@ AI 코딩 도구만으로는 복잡하고 방대한 프로젝트의 다단계 �
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-09 | 4위 (+129) | – | – | 83,447 |
+| 2026-12-10 | 5위 (+465) | – | – | 83,904 |

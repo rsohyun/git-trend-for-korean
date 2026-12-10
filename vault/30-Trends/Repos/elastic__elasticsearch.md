@@ -2,13 +2,13 @@
 repo: elastic/elasticsearch
 url: https://github.com/elastic/elasticsearch
 language: Java
-stars: 79113
+stars: 79277
 summary: "대량의 데이터를 빠르게 검색하고 분석할 수 있는 분산형 검색 및 분석 엔진입니다."
 main_category: "검색 엔진"
 categories: ["검색 엔진", "데이터베이스", "개발자 도구"]
 first_seen: 2026-12-09
-last_seen: 2026-12-09
-appearances: 1
+last_seen: 2026-12-10
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # elastic/elasticsearch
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-09 | 9위 (+18) | – | – | 79,113 |
+| 2026-12-10 | 12위 (+202) | – | – | 79,277 |
