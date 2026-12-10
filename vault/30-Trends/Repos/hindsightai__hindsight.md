@@ -2,13 +2,13 @@
 repo: hindsightai/hindsight
 url: https://github.com/hindsightai/hindsight
 language: Python
-stars: 68739
+stars: 69328
 summary: "AI 에이전트가 단순한 대화 기록 저장을 넘어 시간이 지나며 스스로 학습하고 기억을 발전시키게 해 주는 메모리 시스템입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "로컬 AI"]
 first_seen: 2026-12-10
-last_seen: 2026-12-10
-appearances: 1
+last_seen: 2026-12-11
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # hindsightai/hindsight
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-10 | 4위 (+1,573) | – | – | 68,739 |
+| 2026-12-11 | 6위 (+2,236) | – | – | 69,328 |

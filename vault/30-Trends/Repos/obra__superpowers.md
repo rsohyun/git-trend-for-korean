@@ -2,13 +2,13 @@
 repo: obra/superpowers
 url: https://github.com/obra/superpowers
 language: Shell
-stars: 335638
+stars: 335851
 summary: "AI 코딩 도구가 무작정 코드를 작성하는 대신, 철저한 설계와 계획을 거쳐 자율적으로 개발을 진행하도록 돕는 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-12-10
-appearances: 28
+last_seen: 2026-12-11
+appearances: 29
 tags: [ai-trend, repo]
 ---
 # obra/superpowers
@@ -57,3 +57,4 @@ AI 코딩 에이전트가 즉흥적으로 코드를 짜며 생기는 실수를 �
 | 2026-12-08 | – | 14위 (+5,405) | 12위 (+24,541) | 334,566 |
 | 2026-12-09 | – | – | 14위 (+24,572) | 335,061 |
 | 2026-12-10 | – | – | 12위 (+24,598) | 335,638 |
+| 2026-12-11 | – | – | 14위 (+24,598) | 335,851 |

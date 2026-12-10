@@ -2,13 +2,13 @@
 repo: jesdga95/basalt
 url: https://github.com/jesdga95/basalt
 language: C++
-stars: 5271
+stars: 5515
 summary: "NVIDIA Blackwell 그래픽카드에 최적화되어 대형 언어 모델을 로컬에서 실행할 수 있게 해 주는 추론 엔진입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "AI 인프라", "개발자 도구"]
 first_seen: 2026-12-07
-last_seen: 2026-12-10
-appearances: 4
+last_seen: 2026-12-11
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # jesdga95/basalt
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-08 | 6위 (+523) | 10위 (+1,296) | – | 4,164 |
 | 2026-12-09 | 17위 (+618) | 4위 (+1,879) | – | 4,631 |
 | 2026-12-10 | – | 4위 (+2,308) | – | 5,271 |
+| 2026-12-11 | – | 3위 (+2,308) | – | 5,515 |

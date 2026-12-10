@@ -2,13 +2,13 @@
 repo: langbot-app/LangBot
 url: https://github.com/langbot-app/LangBot
 language: Python
-stars: 20892
+stars: 21337
 summary: "다양한 메신저 플랫폼에 AI 챗봇과 에이전트를 손쉽게 배포하고 관리할 수 있는 프로덕션 급 플랫폼입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-10
-last_seen: 2026-12-10
-appearances: 1
+last_seen: 2026-12-11
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # langbot-app/LangBot
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-10 | 8위 (+265) | – | – | 20,892 |
+| 2026-12-11 | 1위 (+845) | 19위 (+1,119) | – | 21,337 |

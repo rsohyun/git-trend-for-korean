@@ -2,13 +2,13 @@
 repo: jundot/omlx
 url: https://github.com/jundot/omlx
 language: Python
-stars: 25309
+stars: 25340
 summary: "애플 실리콘 Mac에서 메뉴 바를 통해 간편하게 관리하고 SSD 캐시를 지원하는 고성능 LLM 실행 서버입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "기기 유틸"]
 first_seen: 2026-12-06
-last_seen: 2026-12-10
-appearances: 5
+last_seen: 2026-12-11
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # jundot/omlx
@@ -37,3 +37,4 @@ tags: [ai-trend, repo]
 | 2026-12-08 | 9위 (+305) | – | – | 25,059 |
 | 2026-12-09 | – | 9위 (+1,007) | – | 25,176 |
 | 2026-12-10 | – | 8위 (+1,097) | – | 25,309 |
+| 2026-12-11 | – | 9위 (+1,097) | – | 25,340 |
