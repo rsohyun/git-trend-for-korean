@@ -2,13 +2,13 @@
 repo: ethanplusai/sellbird
 url: https://github.com/ethanplusai/sellbird
 language: Python
-stars: 10011
+stars: 10518
 summary: "Claude나 ChatGPT 구독을 활용해 고객 발굴, 이메일 작성 및 발송, 답장 관리까지 자동으로 수행해 주는 오픈소스 영업 플랫폼입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "업무 생산성"]
 first_seen: 2026-12-10
-last_seen: 2026-12-10
-appearances: 1
+last_seen: 2026-12-12
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # ethanplusai/sellbird
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-10 | 9위 (+264) | – | – | 10,011 |
+| 2026-12-12 | – | 16위 (+2,255) | – | 10,518 |

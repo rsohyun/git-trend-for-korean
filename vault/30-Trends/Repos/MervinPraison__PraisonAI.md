@@ -2,13 +2,13 @@
 repo: MervinPraison/PraisonAI
 url: https://github.com/MervinPraison/PraisonAI
 language: 
-stars: 
+stars: 9983
 summary: "인터넷 연결 없이 내 컴퓨터에서 직접 실행할 수 있는 오픈소스 파이썬 AI 에이전트 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "로컬 AI", "개발자 도구"]
-first_seen: 
-last_seen: 
-appearances: 0
+first_seen: 2026-12-12
+last_seen: 2026-12-12
+appearances: 1
 tags: [ai-trend, repo]
 ---
 # MervinPraison/PraisonAI
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 ## 등장 기록
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
+| 2026-12-12 | 9위 (+24) | – | – | 9,983 |

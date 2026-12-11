@@ -2,13 +2,13 @@
 repo: Niko1221/Strata
 url: https://github.com/Niko1221/Strata
 language: C++
-stars: 59553
+stars: 60460
 summary: "대형 인공지능 모델을 일반 컴퓨터에서 로컬로 실행할 수 있게 해 주는 데스크톱 및 터미널용 추론 엔진입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "기기 유틸"]
 first_seen: 2026-12-06
-last_seen: 2026-12-11
-appearances: 5
+last_seen: 2026-12-12
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # Niko1221/Strata
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-08 | 2위 (+2,852) | – | – | 56,616 |
 | 2026-12-10 | – | 6위 (+8,593) | – | 59,168 |
 | 2026-12-11 | – | 6위 (+8,593) | – | 59,553 |
+| 2026-12-12 | – | 4위 (+9,398) | – | 60,460 |

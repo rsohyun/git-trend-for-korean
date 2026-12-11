@@ -2,13 +2,13 @@
 repo: figma/mcp-server-guide
 url: https://github.com/figma/mcp-server-guide
 language: Python
-stars: 2555
+stars: 2595
 summary: "피그마 디자인 파일과 AI 에이전트를 연결하여, 디자인 정보를 바탕으로 코드를 생성하거나 캔버스를 수정할 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "디자인 유틸"]
 first_seen: 2026-12-06
-last_seen: 2026-12-11
-appearances: 3
+last_seen: 2026-12-12
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # figma/mcp-server-guide
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-06 | 11위 (+36) | – | – | 2,382 |
 | 2026-12-10 | – | 16위 (+268) | – | 2,540 |
 | 2026-12-11 | – | 18위 (+268) | – | 2,555 |
+| 2026-12-12 | – | 18위 (+304) | – | 2,595 |

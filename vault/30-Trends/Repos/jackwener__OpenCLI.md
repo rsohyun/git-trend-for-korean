@@ -2,13 +2,13 @@
 repo: jackwener/OpenCLI
 url: https://github.com/jackwener/OpenCLI
 language: JavaScript
-stars: 32809
+stars: 33133
 summary: "웹사이트를 명령줄 인터페이스(CLI)로 변환하고, AI 에이전트가 로그인된 브라우저를 직접 제어할 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 자동화"]
 first_seen: 2026-12-08
-last_seen: 2026-12-09
-appearances: 2
+last_seen: 2026-12-12
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # jackwener/OpenCLI
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-08 | 12위 (+124) | – | – | 32,350 |
 | 2026-12-09 | 20위 (+575) | – | – | 32,809 |
+| 2026-12-12 | – | 14위 (+1,540) | – | 33,133 |

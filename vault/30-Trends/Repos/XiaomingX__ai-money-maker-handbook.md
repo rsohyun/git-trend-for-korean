@@ -2,13 +2,13 @@
 repo: XiaomingX/ai-money-maker-handbook
 url: https://github.com/XiaomingX/ai-money-maker-handbook
 language: CSS
-stars: 10689
+stars: 11962
 summary: "AI副业赚钱方法、工具和平台的合集，教你如何利用人工智能技术赚取工作之余的额外收入。"
 main_category: "副业赚钱"
 categories: ["副业赚钱", "AI应用", "开发教程"]
 first_seen: 2026-12-10
-last_seen: 2026-12-11
-appearances: 2
+last_seen: 2026-12-12
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # XiaomingX/ai-money-maker-handbook
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-10 | 11위 (+232) | – | – | 10,145 |
 | 2026-12-11 | 7위 (+1,193) | – | – | 10,689 |
+| 2026-12-12 | 13위 (+1,312) | – | – | 11,962 |

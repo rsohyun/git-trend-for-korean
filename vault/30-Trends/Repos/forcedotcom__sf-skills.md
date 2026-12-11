@@ -2,13 +2,13 @@
 repo: forcedotcom/sf-skills
 url: https://github.com/forcedotcom/sf-skills
 language: Python
-stars: 1276
+stars: 1460
 summary: "자연어로 요청하면 세일즈포스 앱을 자동으로 만들어 주는 AI 도구용 기능 모음입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-11
-last_seen: 2026-12-11
-appearances: 1
+last_seen: 2026-12-12
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # forcedotcom/sf-skills
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-11 | 4위 (+4) | – | – | 1,276 |
+| 2026-12-12 | 7위 (+213) | – | – | 1,460 |
