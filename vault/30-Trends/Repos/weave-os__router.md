@@ -2,13 +2,13 @@
 repo: weave-os/router
 url: https://github.com/weave-os/router
 language: Go
-stars: 5918
+stars: 6188
 summary: "AI 에이전트와 코딩 도구의 프롬프트를 분석해 가장 알맞은 AI 모델로 자동 연결해 주는 프록시 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "로컬 AI"]
 first_seen: 2026-12-12
-last_seen: 2026-12-12
-appearances: 1
+last_seen: 2026-12-13
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # weave-os/router
@@ -32,3 +32,4 @@ AI 모델 API 요청을 가로채어 상황에 맞는 최적의 모델로 라우
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-12 | 11위 (+93) | – | – | 5,918 |
+| 2026-12-13 | 11위 (+293) | – | – | 6,188 |

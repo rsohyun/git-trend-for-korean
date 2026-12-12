@@ -2,13 +2,13 @@
 repo: lemomo-ai/lemo-opuscar
 url: https://github.com/lemomo-ai/lemo-opuscar
 language: JavaScript
-stars: 28329
+stars: 28798
 summary: "Claude Code 등의 AI 에이전트에게 99가지 코드 기반 영상 스타일을 지정해 짧은 영화를 만들 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "콘텐츠 제작"]
 first_seen: 2026-12-11
-last_seen: 2026-12-12
-appearances: 2
+last_seen: 2026-12-13
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # lemomo-ai/lemo-opuscar
@@ -34,3 +34,4 @@ AI 코딩 에이전트를 활용해 별도의 동영상 생성 모델 없이 프
 |---|---|---|---|---|
 | 2026-12-11 | – | – | 7위 (+13,551) | 27,754 |
 | 2026-12-12 | – | – | 8위 (+13,554) | 28,329 |
+| 2026-12-13 | – | – | 8위 (+13,685) | 28,798 |

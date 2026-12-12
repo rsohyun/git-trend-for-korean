@@ -2,13 +2,13 @@
 repo: CopilotKit/OpenBot
 url: https://github.com/CopilotKit/OpenBot
 language: TypeScript
-stars: 11696
+stars: 15377
 summary: "AI 에이전트가 브라우저, 파일, 도구를 직접 다루며 업무를 수행할 수 있도록 독립된 가상 컴퓨터 환경을 제공하는 모듈형 작업 공간입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2026-11-13
-last_seen: 2026-11-13
-appearances: 1
+last_seen: 2026-12-13
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # CopilotKit/OpenBot
@@ -31,3 +31,4 @@ AI 에이전트가 로컬 파일이나 웹사이트를 다룰 때 생기는 보�
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-13 | 11위 (+298) | – | – | 11,696 |
+| 2026-12-13 | 8위 (+223) | – | – | 15,377 |
