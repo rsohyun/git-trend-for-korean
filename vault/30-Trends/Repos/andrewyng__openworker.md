@@ -2,13 +2,13 @@
 repo: andrewyng/openworker
 url: https://github.com/andrewyng/openworker
 language: Python
-stars: 23301
+stars: 23507
 summary: "내 PC에서 실행되며 다양한 도구와 연동해 연구, 문서 작성, 코드 검토 등의 업무를 수행하는 AI 데스크톱 앱이자 SDK입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "데스크톱 앱", "개발자 도구"]
 first_seen: 2026-12-05
-last_seen: 2026-12-13
-appearances: 7
+last_seen: 2026-12-14
+appearances: 8
 tags: [ai-trend, repo]
 ---
 # andrewyng/openworker
@@ -38,3 +38,4 @@ tags: [ai-trend, repo]
 | 2026-12-11 | – | 4위 (+2,660) | – | 22,794 |
 | 2026-12-12 | – | 5위 (+2,909) | – | 23,154 |
 | 2026-12-13 | – | 7위 (+2,919) | – | 23,301 |
+| 2026-12-14 | – | 11위 (+2,385) | – | 23,507 |

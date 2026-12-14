@@ -2,13 +2,13 @@
 repo: LadybirdBrowser/ladybird
 url: https://github.com/LadybirdBrowser/ladybird
 language: Rust
-stars: 71464
+stars: 71645
 summary: "기존 웹 브라우저 엔진을 쓰지 않고 독자적인 표준 기술로 만들어진 독립 웹 브라우저입니다."
 main_category: "웹 브라우저"
 categories: ["웹 브라우저", "개발자 도구"]
 first_seen: 2026-12-05
-last_seen: 2026-12-13
-appearances: 8
+last_seen: 2026-12-14
+appearances: 9
 tags: [ai-trend, repo]
 ---
 # LadybirdBrowser/ladybird
@@ -38,3 +38,4 @@ tags: [ai-trend, repo]
 | 2026-12-11 | – | – | 16위 (+4,509) | 71,265 |
 | 2026-12-12 | – | – | 17위 (+4,548) | 71,370 |
 | 2026-12-13 | – | – | 18위 (+4,614) | 71,464 |
+| 2026-12-14 | – | – | 17위 (+4,770) | 71,645 |
