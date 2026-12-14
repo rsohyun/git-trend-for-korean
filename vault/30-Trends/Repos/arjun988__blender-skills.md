@@ -2,13 +2,13 @@
 repo: arjun988/blender-skills
 url: https://github.com/arjun988/blender-skills
 language: TypeScript
-stars: 7560
+stars: 7708
 summary: "Cursor나 Claude Code 같은 AI 도구에서 Blender를 직접 제어하여 3D 에셋을 만들 수 있게 해 주는 95개의 전문 기술 묶음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "기기 유틸"]
 first_seen: 2026-12-12
-last_seen: 2026-12-14
-appearances: 3
+last_seen: 2026-12-15
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # arjun988/blender-skills
@@ -33,3 +33,4 @@ Blender를 수동으로 조작해야 하는 번거로움을 해결하기 위해 
 | 2026-12-12 | – | – | 13위 (+4,221) | 6,818 |
 | 2026-12-13 | – | – | 14위 (+4,330) | 7,053 |
 | 2026-12-14 | – | – | 15위 (+4,691) | 7,560 |
+| 2026-12-15 | – | – | 14위 (+4,691) | 7,708 |

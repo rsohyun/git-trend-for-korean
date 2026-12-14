@@ -2,13 +2,13 @@
 repo: AlexsJones/llmfit
 url: https://github.com/AlexsJones/llmfit
 language: Rust
-stars: 40376
+stars: 40613
 summary: "내 컴퓨터나 서버 환경에 맞는 인공지능 언어모델(LLM)을 찾아 주고 실행 가능 여부를 진단해 주는 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "로컬 AI", "기기 유틸"]
 first_seen: 2026-12-14
-last_seen: 2026-12-14
-appearances: 1
+last_seen: 2026-12-15
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # AlexsJones/llmfit
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-14 | 7위 (+202) | – | – | 40,376 |
+| 2026-12-15 | 8위 (+553) | – | – | 40,613 |

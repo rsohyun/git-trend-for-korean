@@ -2,13 +2,13 @@
 repo: p-e-w/heretic
 url: https://github.com/p-e-w/heretic
 language: Python
-stars: 47053
+stars: 47096
 summary: "비싼 재학습 과정 없이 대형 언어 모델의 검열을 해제하고 특정 성향을 조절할 수 있는 프로그램입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "AI 유틸"]
 first_seen: 2026-11-04
-last_seen: 2026-12-14
-appearances: 11
+last_seen: 2026-12-15
+appearances: 12
 tags: [ai-trend, repo]
 ---
 # p-e-w/heretic
@@ -43,3 +43,4 @@ tags: [ai-trend, repo]
 | 2026-12-12 | – | – | 6위 (+6,655) | 46,758 |
 | 2026-12-13 | – | – | 6위 (+6,681) | 46,876 |
 | 2026-12-14 | – | – | 4위 (+6,723) | 47,053 |
+| 2026-12-15 | – | – | 3위 (+6,723) | 47,096 |

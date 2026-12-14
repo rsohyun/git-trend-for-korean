@@ -2,13 +2,13 @@
 repo: mvanhorn/last30days-skill
 url: https://github.com/mvanhorn/last30days-skill
 language: Python
-stars: 84228
+stars: 84361
 summary: "AI 에이전트를 이용해 레딧, 엑스(X), 유튜브, 해커뉴스 등 여러 플랫폼의 최신 정보를 동시에 검색하고 요약해 주는 검색 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "정보 검색"]
 first_seen: 2026-11-17
-last_seen: 2026-12-14
-appearances: 28
+last_seen: 2026-12-15
+appearances: 29
 tags: [ai-trend, repo]
 ---
 # mvanhorn/last30days-skill
@@ -58,3 +58,4 @@ tags: [ai-trend, repo]
 | 2026-12-12 | – | – | 5위 (+16,266) | 83,472 |
 | 2026-12-13 | – | – | 4위 (+16,529) | 83,731 |
 | 2026-12-14 | – | – | 5위 (+16,915) | 84,228 |
+| 2026-12-15 | – | – | 5위 (+16,915) | 84,361 |

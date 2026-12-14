@@ -2,13 +2,13 @@
 repo: xtool-org/xtool
 url: https://github.com/xtool-org/xtool
 language: Swift
-stars: 17293
+stars: 18157
 summary: "리눅스, 윈도우, 맥에서 맥 없이도 Swift 패키지만으로 iOS 앱을 만들고 기기에 설치할 수 있게 해 주는 크로스플랫폼 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "기기 유틸"]
 first_seen: 2026-12-12
-last_seen: 2026-12-12
-appearances: 1
+last_seen: 2026-12-15
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # xtool-org/xtool
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-12 | 15위 (+531) | – | – | 17,293 |
+| 2026-12-15 | – | 18위 (+1,582) | – | 18,157 |

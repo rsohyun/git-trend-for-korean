@@ -2,13 +2,13 @@
 repo: abhinavxd/libredesk
 url: https://github.com/abhinavxd/libredesk
 language: Go
-stars: 4408
+stars: 4737
 summary: "이메일과 실시간 채팅, 왓츠앱 대화를 한곳에서 관리할 수 있는 가벼운 오픈소스 고객 지원 프로그램입니다."
 main_category: "고객 지원"
 categories: ["고객 지원", "개발자 도구", "생산성"]
 first_seen: 2026-12-14
-last_seen: 2026-12-14
-appearances: 1
+last_seen: 2026-12-15
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # abhinavxd/libredesk
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-14 | 12위 (+134) | – | – | 4,408 |
+| 2026-12-15 | 3위 (+773) | – | – | 4,737 |

@@ -2,13 +2,13 @@
 repo: tt-a1i/archify
 url: https://github.com/tt-a1i/archify
 language: JavaScript
-stars: 109828
+stars: 110110
 summary: "아이디어, 계획, 소스 코드를 대화형 시각 자료나 한 페이지 설명서로 바꿔 주는 AI 에이전트용 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "문서화"]
 first_seen: 2026-12-08
-last_seen: 2026-12-14
-appearances: 4
+last_seen: 2026-12-15
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # tt-a1i/archify
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-10 | – | 14위 (+4,378) | – | 107,064 |
 | 2026-12-11 | – | 17위 (+4,378) | – | 107,290 |
 | 2026-12-14 | – | 19위 (+5,253) | – | 109,828 |
+| 2026-12-15 | – | 16위 (+5,253) | – | 110,110 |
