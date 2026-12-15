@@ -2,13 +2,13 @@
 repo: PurpleDoubleD/locally-uncensored
 url: https://github.com/PurpleDoubleD/locally-uncensored
 language: TypeScript
-stars: 8945
+stars: 9256
 summary: "내 PC에서 AI 채팅, 이미지 및 동영상 생성, 코딩 작업을 모두 실행할 수 있는 오픈소스 데스크톱 프로그램입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "기기 유틸"]
 first_seen: 2026-12-10
-last_seen: 2026-12-15
-appearances: 5
+last_seen: 2026-12-16
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # PurpleDoubleD/locally-uncensored
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-13 | – | 13위 (+3,083) | – | 8,108 |
 | 2026-12-14 | – | 12위 (+3,362) | – | 8,752 |
 | 2026-12-15 | – | 10위 (+3,362) | – | 8,945 |
+| 2026-12-16 | – | 6위 (+3,737) | – | 9,256 |

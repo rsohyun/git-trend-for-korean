@@ -2,13 +2,13 @@
 repo: flectar/mail
 url: https://github.com/flectar/mail
 language: Rust
-stars: 3209
+stars: 4706
 summary: "이메일, 캘린더, 주소록을 가볍고 빠르게 통합 관리할 수 있는 네이티브 이메일 클라이언트입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "생산성", "개발자 도구"]
 first_seen: 2026-12-08
-last_seen: 2026-12-08
-appearances: 1
+last_seen: 2026-12-16
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # flectar/mail
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-08 | 11위 (+270) | – | – | 3,209 |
+| 2026-12-16 | – | 14위 (+1,889) | – | 4,706 |
