@@ -2,13 +2,13 @@
 repo: twobirdsfly/Hentai-Park
 url: https://github.com/twobirdsfly/Hentai-Park
 language: TypeScript
-stars: 16964
+stars: 18558
 summary: "다양한 서브컬처 및 성인 콘텐츠를 한곳에서 모아보고 관리할 수 있는 멀티 플랫폼 클라이언트입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개발자 도구"]
 first_seen: 2026-12-13
-last_seen: 2026-12-16
-appearances: 4
+last_seen: 2026-12-17
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # twobirdsfly/Hentai-Park
@@ -38,3 +38,4 @@ tags: [ai-trend, repo]
 | 2026-12-14 | 4위 (+1,646) | – | – | 12,927 |
 | 2026-12-15 | 7위 (+3,388) | – | – | 14,546 |
 | 2026-12-16 | 5위 (+2,655) | – | – | 16,964 |
+| 2026-12-17 | – | 3위 (+11,968) | – | 18,558 |

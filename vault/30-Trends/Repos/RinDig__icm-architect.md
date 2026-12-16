@@ -2,13 +2,13 @@
 repo: RinDig/icm-architect
 url: https://github.com/RinDig/icm-architect
 language: Python
-stars: 12615
+stars: 13010
 summary: "복잡한 아이디어나 프로젝트를 AI 에이전트가 바로 이해하고 실행할 수 있는 폴더 구조(ICM 워크스페이스)로 설계하거나 정리해 주는 에이전트 스킬입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "문서화"]
 first_seen: 2026-12-07
-last_seen: 2026-12-16
-appearances: 6
+last_seen: 2026-12-17
+appearances: 7
 tags: [ai-trend, repo]
 ---
 # RinDig/icm-architect
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-14 | – | 2위 (+5,251) | – | 12,091 |
 | 2026-12-15 | – | 4위 (+5,251) | – | 12,237 |
 | 2026-12-16 | – | 7위 (+4,326) | – | 12,615 |
+| 2026-12-17 | – | 15위 (+3,050) | – | 13,010 |

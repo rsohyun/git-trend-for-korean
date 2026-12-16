@@ -2,13 +2,13 @@
 repo: Tencent/LoopForge
 url: https://github.com/Tencent/LoopForge
 language: Go
-stars: 3390
+stars: 6777
 summary: "다양한 AI 코딩 도우미와 표준 작업 절차를 결합하여 소프트웨어 개발을 자동화하고 관리할 수 있는 셀프 호스팅 작업 공간입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2026-11-15
-last_seen: 2026-11-18
-appearances: 3
+last_seen: 2026-12-17
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # Tencent/LoopForge
@@ -35,3 +35,4 @@ AI 코딩 에이전트를 사용할 때 매번 결과가 달라지거나 검토 
 | 2026-11-15 | 13위 (+33) | – | – | 939 |
 | 2026-11-16 | 7위 (+423) | – | – | 1,619 |
 | 2026-11-18 | 4위 (+591) | – | – | 3,390 |
+| 2026-12-17 | – | – | 9위 (+6,191) | 6,777 |
