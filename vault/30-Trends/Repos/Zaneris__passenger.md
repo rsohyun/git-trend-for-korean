@@ -2,13 +2,13 @@
 repo: Zaneris/passenger
 url: https://github.com/Zaneris/passenger
 language: C#
-stars: 1878
+stars: 2137
 summary: "C#과 .NET 개발을 위한 무료 오픈소스 통합 개발 환경(IDE)으로, 디버깅, 성능 분석, AI 에이전트 연동 기능을 제공합니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "로컬 AI"]
 first_seen: 2026-12-17
-last_seen: 2026-12-17
-appearances: 1
+last_seen: 2026-12-18
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Zaneris/passenger
@@ -33,3 +33,4 @@ C#과 .NET 프로젝트를 개발할 때 디버깅, 성능 분석, 데이터베�
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-17 | 7위 (+521) | – | – | 1,878 |
+| 2026-12-18 | 9위 (+388) | – | – | 2,137 |

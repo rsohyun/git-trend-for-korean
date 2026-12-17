@@ -2,13 +2,13 @@
 repo: DietrichGebert/ponytail
 url: https://github.com/DietrichGebert/ponytail
 language: JavaScript
-stars: 214684
+stars: 215336
 summary: "AI 에이전트가 가장 게으른 시니어 개발자처럼 최소한의 코드만 작성하도록 도와주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "코드 최적화"]
 first_seen: 2026-12-12
-last_seen: 2026-12-17
-appearances: 5
+last_seen: 2026-12-18
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # DietrichGebert/ponytail
@@ -37,3 +37,4 @@ Ponytail은 AI 에이전트가 기존 레포지토리를 분석해 필요한 부
 | 2026-12-14 | 2위 (+1,316) | – | – | 212,456 |
 | 2026-12-16 | – | 15위 (+6,790) | – | 213,652 |
 | 2026-12-17 | – | 16위 (+6,805) | – | 214,684 |
+| 2026-12-18 | – | 15위 (+7,014) | – | 215,336 |

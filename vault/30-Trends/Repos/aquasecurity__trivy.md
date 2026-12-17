@@ -2,13 +2,13 @@
 repo: aquasecurity/trivy
 url: https://github.com/aquasecurity/trivy
 language: Go
-stars: 40469
+stars: 40776
 summary: "컨테이너, 소스 코드, 클라우드 환경의 보안 취약점과 비밀번호 노출 위험을 찾아 주는 종합 보안 점검 도구입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "클라우드"]
 first_seen: 2026-12-17
-last_seen: 2026-12-17
-appearances: 1
+last_seen: 2026-12-18
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # aquasecurity/trivy
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-17 | 11위 (+77) | – | – | 40,469 |
+| 2026-12-18 | 8위 (+366) | – | – | 40,776 |

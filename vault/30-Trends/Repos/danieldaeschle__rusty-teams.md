@@ -2,13 +2,13 @@
 repo: danieldaeschle/rusty-teams
 url: https://github.com/danieldaeschle/rusty-teams
 language: Rust
-stars: 2582
+stars: 3020
 summary: "공식 앱보다 가볍고 빠르게 동작하는 마이크로소프트 팀즈(Microsoft Teams) 전용 채팅 프로그램입니다."
 main_category: "데스크톱 앱"
 categories: ["데스크톱 앱", "커뮤니케이션", "개발자 도구"]
 first_seen: 2026-12-16
-last_seen: 2026-12-17
-appearances: 2
+last_seen: 2026-12-18
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # danieldaeschle/rusty-teams
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-16 | 10위 (+616) | – | – | 1,581 |
 | 2026-12-17 | 2위 (+830) | – | – | 2,582 |
+| 2026-12-18 | 5위 (+669) | – | – | 3,020 |

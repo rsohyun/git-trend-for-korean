@@ -2,13 +2,13 @@
 repo: gofiber/fiber
 url: https://github.com/gofiber/fiber
 language: Go
-stars: 40658
+stars: 40936
 summary: "Node.js의 Express 프레임워크에서 영감을 받아 Go 언어로 작성된 고성능 웹 프레임워크입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "백엔드", "웹 프레임워크"]
 first_seen: 2026-12-17
-last_seen: 2026-12-17
-appearances: 1
+last_seen: 2026-12-18
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # gofiber/fiber
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-17 | 12위 (+124) | – | – | 40,658 |
+| 2026-12-18 | 6위 (+388) | – | – | 40,936 |

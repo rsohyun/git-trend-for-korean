@@ -2,13 +2,13 @@
 repo: MiniMax-AI/minimax-code
 url: https://github.com/MiniMax-AI/minimax-code
 language: TypeScript
-stars: 3683
+stars: 3756
 summary: "AI 코딩 에이전트와 도구를 터미널, 편집기, CI 파이프라인에서 실행할 수 있는 오픈소스 개발 도구입니다."
 main_category: "AI 코딩"
 categories: ["AI 코딩", "개발자 도구", "터미널 유틸"]
 first_seen: 2026-12-11
-last_seen: 2026-12-17
-appearances: 3
+last_seen: 2026-12-18
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # MiniMax-AI/minimax-code
@@ -34,3 +34,4 @@ MiniMax Code는 AI 모델을 활용해 터미널이나 편집기 안에서 코�
 | 2026-12-11 | 10위 (+200) | – | – | 2,863 |
 | 2026-12-12 | 8위 (+413) | – | – | 3,264 |
 | 2026-12-17 | – | 5위 (+1,218) | – | 3,683 |
+| 2026-12-18 | – | 8위 (+1,071) | – | 3,756 |

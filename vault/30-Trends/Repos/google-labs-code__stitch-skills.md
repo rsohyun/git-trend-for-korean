@@ -2,13 +2,13 @@
 repo: google-labs-code/stitch-skills
 url: https://github.com/google-labs-code/stitch-skills
 language: TypeScript
-stars: 18273
+stars: 18340
 summary: "Google Stitch 환경에서 코딩 에이전트가 디자인 작업과 코드 생성을 수행할 수 있도록 돕는 에이전트 스킬 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "디자인"]
 first_seen: 2026-11-16
-last_seen: 2026-12-17
-appearances: 32
+last_seen: 2026-12-18
+appearances: 33
 tags: [ai-trend, repo]
 ---
 # google-labs-code/stitch-skills
@@ -64,3 +64,4 @@ AI 코딩 에이전트가 디자인 도구와 원활하게 연동되지 않아 �
 | 2026-12-15 | – | – | 4위 (+9,345) | 18,069 |
 | 2026-12-16 | – | – | 4위 (+9,400) | 18,172 |
 | 2026-12-17 | – | – | 4위 (+9,279) | 18,273 |
+| 2026-12-18 | – | – | 5위 (+8,828) | 18,340 |

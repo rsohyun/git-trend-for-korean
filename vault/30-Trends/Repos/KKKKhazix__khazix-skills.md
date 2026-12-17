@@ -2,13 +2,13 @@
 repo: KKKKhazix/khazix-skills
 url: https://github.com/KKKKhazix/khazix-skills
 language: Python
-stars: 23962
+stars: 24094
 summary: "数字生命卡兹克开源的 AI 技能合集，让 Claude Code、Codex 等 AI 助手直接具备多模型协作、磁盘清理、资讯查询等实用能力。"
 main_category: "AI 助手"
 categories: ["AI 助手", "开发者工具", "系统工具"]
 first_seen: 2026-12-12
-last_seen: 2026-12-17
-appearances: 2
+last_seen: 2026-12-18
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # KKKKhazix/khazix-skills
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-12 | 5위 (+175) | – | – | 23,384 |
 | 2026-12-17 | – | 10위 (+1,038) | – | 23,962 |
+| 2026-12-18 | – | 9위 (+1,082) | – | 24,094 |
