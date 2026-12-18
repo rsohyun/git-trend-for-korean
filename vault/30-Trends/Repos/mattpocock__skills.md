@@ -2,13 +2,13 @@
 repo: mattpocock/skills
 url: https://github.com/mattpocock/skills
 language: Shell
-stars: 350732
+stars: 351939
 summary: "실제 개발 업무에서 AI 코딩 에이전트의 완성도와 소통 방식을 개선해 주는 맞춤형 스킬 모음입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트"]
 first_seen: 2026-11-04
-last_seen: 2026-12-18
-appearances: 16
+last_seen: 2026-12-19
+appearances: 17
 tags: [ai-trend, repo]
 ---
 # mattpocock/skills
@@ -45,3 +45,4 @@ AI 코딩 에이전트가 개발자의 의도를 제대로 이해하지 못하�
 | 2026-12-16 | 9위 (+904) | – | – | 347,899 |
 | 2026-12-17 | 5위 (+1,313) | – | – | 349,541 |
 | 2026-12-18 | 2위 (+1,341) | – | – | 350,732 |
+| 2026-12-19 | 1위 (+1,242) | – | – | 351,939 |

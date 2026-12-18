@@ -2,13 +2,13 @@
 repo: BaaRai/ARTEX
 url: https://github.com/BaaRai/ARTEX
 language: Go
-stars: 45000
+stars: 46062
 summary: "AI 에이전트가 직접 보안 취약점을 진단하고 실제 도구로 검증해 주는 자율형 모의 해킹 플랫폼입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "보안", "개발자 도구"]
 first_seen: 2026-12-11
-last_seen: 2026-12-18
-appearances: 8
+last_seen: 2026-12-19
+appearances: 9
 tags: [ai-trend, repo]
 ---
 # BaaRai/ARTEX
@@ -40,3 +40,4 @@ tags: [ai-trend, repo]
 | 2026-12-16 | – | – | 1위 (+38,397) | 42,440 |
 | 2026-12-17 | – | – | 1위 (+39,085) | 44,018 |
 | 2026-12-18 | – | – | 1위 (+39,545) | 45,000 |
+| 2026-12-19 | – | – | 1위 (+39,703) | 46,062 |

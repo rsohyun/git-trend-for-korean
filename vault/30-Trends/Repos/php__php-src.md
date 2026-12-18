@@ -2,13 +2,13 @@
 repo: php/php-src
 url: https://github.com/php/php-src
 language: C
-stars: 41813
+stars: 41971
 summary: "세계적인 웹 사이트와 블로그를 만드는 데 널리 쓰이는 PHP 스크립트 언어의 공식 소스 코드 저장소입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "프로그래밍 언어"]
 first_seen: 2026-11-19
-last_seen: 2026-11-19
-appearances: 1
+last_seen: 2026-12-19
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # php/php-src
@@ -30,3 +30,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-11-19 | – | – | 4위 (+1,454) | 41,813 |
+| 2026-12-19 | 4위 (+41) | – | – | 41,971 |

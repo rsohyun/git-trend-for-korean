@@ -2,13 +2,13 @@
 repo: PathOfBuildingCommunity/PathOfBuilding-PoE2
 url: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
 language: Lua
-stars: 2157
+stars: 2334
 summary: "액션 RPG 게임인 패스 오브 엑자일 2의 캐릭터 성장 계획을 게임 실행 없이 미리 세워볼 수 있는 오프라인 프로그램입니다."
 main_category: "게임 유틸"
 categories: ["게임 유틸", "개발자 도구"]
 first_seen: 2026-12-12
-last_seen: 2026-12-13
-appearances: 2
+last_seen: 2026-12-19
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # PathOfBuildingCommunity/PathOfBuilding-PoE2
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-12 | 12위 (+12) | – | – | 2,059 |
 | 2026-12-13 | 5위 (+108) | – | – | 2,157 |
+| 2026-12-19 | – | 9위 (+307) | – | 2,334 |

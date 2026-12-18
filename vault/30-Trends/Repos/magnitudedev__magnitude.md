@@ -2,13 +2,13 @@
 repo: magnitudedev/magnitude
 url: https://github.com/magnitudedev/magnitude
 language: Rust
-stars: 21706
+stars: 22263
 summary: "그래픽카드와 시스템 메모리, SSD를 함께 활용해 고성능 오픈소스 인공지능 모델을 일반 컴퓨터에서도 실행할 수 있게 해 주는 인공지능 추론 엔진입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "기기 유틸"]
 first_seen: 2026-12-08
-last_seen: 2026-12-18
-appearances: 11
+last_seen: 2026-12-19
+appearances: 12
 tags: [ai-trend, repo]
 ---
 # magnitudedev/magnitude
@@ -42,3 +42,4 @@ tags: [ai-trend, repo]
 | 2026-12-16 | – | 3위 (+8,440) | – | 20,221 |
 | 2026-12-17 | – | 6위 (+7,804) | – | 21,178 |
 | 2026-12-18 | – | 5위 (+6,972) | – | 21,706 |
+| 2026-12-19 | – | 10위 (+5,835) | – | 22,263 |

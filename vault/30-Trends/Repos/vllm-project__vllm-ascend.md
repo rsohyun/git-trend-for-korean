@@ -2,13 +2,13 @@
 repo: vllm-project/vllm-ascend
 url: https://github.com/vllm-project/vllm-ascend
 language: Python
-stars: 3354
+stars: 3500
 summary: "화웨이 어센드 NPU 환경에서 고성능 대형 언어 모델 서빙 프레임워크인 vLLM을 원활하게 실행할 수 있게 해 주는 하드웨어 연동 플러그인입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-17
-last_seen: 2026-12-17
-appearances: 1
+last_seen: 2026-12-19
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # vllm-project/vllm-ascend
@@ -30,3 +30,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-17 | 10위 (+6) | – | – | 3,354 |
+| 2026-12-19 | 12위 (+30) | – | – | 3,500 |
