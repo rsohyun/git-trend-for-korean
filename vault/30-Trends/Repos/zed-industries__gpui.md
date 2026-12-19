@@ -2,13 +2,13 @@
 repo: zed-industries/gpui
 url: https://github.com/zed-industries/gpui
 language: Rust
-stars: 7749
+stars: 7975
 summary: "그래픽카드 성능을 활용해 화면을 빠르게 그려 주는 러스트(Rust) 기반의 사용자 인터페이스 프레임워크입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "기기 유틸"]
 first_seen: 2026-12-11
-last_seen: 2026-12-19
-appearances: 4
+last_seen: 2026-12-20
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # zed-industries/gpui
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-12 | 14위 (+1,078) | – | – | 5,216 |
 | 2026-12-13 | 2위 (+648) | – | – | 5,778 |
 | 2026-12-19 | – | 7위 (+3,244) | – | 7,749 |
+| 2026-12-20 | – | 12위 (+2,593) | – | 7,975 |

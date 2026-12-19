@@ -2,13 +2,13 @@
 repo: koala73/worldmonitor
 url: https://github.com/koala73/worldmonitor
 language: TypeScript
-stars: 95575
+stars: 95715
 summary: "전 세계의 뉴스, 분쟁, 경제, 인프라 상황을 실시간으로 모니터링하고 AI로 분석해 주는 오픈소스 대시보드입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "기기 유틸"]
 first_seen: 2026-12-11
-last_seen: 2026-12-19
-appearances: 9
+last_seen: 2026-12-20
+appearances: 10
 tags: [ai-trend, repo]
 ---
 # koala73/worldmonitor
@@ -40,3 +40,4 @@ tags: [ai-trend, repo]
 | 2026-12-17 | – | 7위 (+3,337) | – | 95,216 |
 | 2026-12-18 | – | 6위 (+3,507) | – | 95,390 |
 | 2026-12-19 | – | 11위 (+3,418) | – | 95,575 |
+| 2026-12-20 | – | 16위 (+2,963) | – | 95,715 |

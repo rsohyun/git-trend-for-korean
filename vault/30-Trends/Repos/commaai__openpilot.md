@@ -2,13 +2,13 @@
 repo: commaai/openpilot
 url: https://github.com/commaai/openpilot
 language: Python
-stars: 65788
+stars: 66146
 summary: "325개 이상의 차량에서 운전자 보조 시스템을 업그레이드할 수 있는 오픈소스 로보틱스 운영체제입니다."
 main_category: "로보틱스"
 categories: ["로보틱스", "자동차", "오픈소스"]
 first_seen: 2026-12-18
-last_seen: 2026-12-19
-appearances: 2
+last_seen: 2026-12-20
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # commaai/openpilot
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-18 | 7위 (+264) | – | – | 65,230 |
 | 2026-12-19 | 6위 (+715) | – | – | 65,788 |
+| 2026-12-20 | 6위 (+383) | – | – | 66,146 |

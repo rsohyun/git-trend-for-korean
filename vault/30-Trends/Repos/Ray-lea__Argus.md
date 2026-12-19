@@ -2,13 +2,13 @@
 repo: Ray-lea/Argus
 url: https://github.com/Ray-lea/Argus
 language: Rust
-stars: 26000
+stars: 27494
 summary: "Rust로 만들어 빠르고 상세한 정보을 보여 주는 현대적인 윈도우 작업 관리자입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개발자 도구"]
 first_seen: 2026-12-19
-last_seen: 2026-12-19
-appearances: 1
+last_seen: 2026-12-20
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Ray-lea/Argus
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-19 | – | 6위 (+11,560) | – | 26,000 |
+| 2026-12-20 | – | 6위 (+11,510) | – | 27,494 |

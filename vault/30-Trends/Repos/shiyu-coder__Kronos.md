@@ -2,13 +2,13 @@
 repo: shiyu-coder/Kronos
 url: https://github.com/shiyu-coder/Kronos
 language: Python
-stars: 50137
+stars: 50284
 summary: "전 세계 45개 이상의 금융 거래소 데이터로 학습한 최초의 오픈소스 금융 캔들스틱(K라인) 기반 파운데이션 모델입니다."
 main_category: "금융 AI"
 categories: ["금융 AI", "시계열 예측", "머신러닝"]
 first_seen: 2026-11-07
-last_seen: 2026-12-19
-appearances: 5
+last_seen: 2026-12-20
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # shiyu-coder/Kronos
@@ -38,3 +38,4 @@ tags: [ai-trend, repo]
 | 2026-12-14 | 9위 (+67) | – | – | 49,174 |
 | 2026-12-16 | 8위 (+321) | – | – | 49,340 |
 | 2026-12-19 | – | 14위 (+1,358) | – | 50,137 |
+| 2026-12-20 | – | 10위 (+1,406) | – | 50,284 |

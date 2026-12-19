@@ -2,13 +2,13 @@
 repo: NVIDIA/physicsnemo
 url: https://github.com/NVIDIA/physicsnemo
 language: Python
-stars: 3786
+stars: 4077
 summary: "파이토치(PyTorch) 기반으로 과학 및 공학 분야의 물리 인공지능 모델을 연구하고 학습할 수 있는 오픈소스 프레임워크입니다."
 main_category: "과학 AI"
 categories: ["과학 AI", "개발자 도구", "머신러닝"]
 first_seen: 2026-12-19
-last_seen: 2026-12-19
-appearances: 1
+last_seen: 2026-12-20
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # NVIDIA/physicsnemo
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-19 | 13위 (+37) | – | – | 3,786 |
+| 2026-12-20 | 8위 (+305) | – | – | 4,077 |
