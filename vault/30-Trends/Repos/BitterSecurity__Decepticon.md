@@ -2,13 +2,13 @@
 repo: BitterSecurity/Decepticon
 url: https://github.com/BitterSecurity/Decepticon
 language: Python
-stars: 20487
+stars: 21006
 summary: "모의 해킹(레드 팀) 작업을 자율적으로 수행해 주는 인공지능 에이전트 기반의 오픈소스 도구입니다."
 main_category: "보안"
 categories: ["보안", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-07
-last_seen: 2026-12-20
-appearances: 14
+last_seen: 2026-12-21
+appearances: 15
 tags: [ai-trend, repo]
 ---
 # BitterSecurity/Decepticon
@@ -45,3 +45,4 @@ tags: [ai-trend, repo]
 | 2026-12-18 | 10위 (+1,432) | 1위 (+7,756) | – | 19,043 |
 | 2026-12-19 | – | 1위 (+8,324) | – | 19,909 |
 | 2026-12-20 | – | 1위 (+8,898) | – | 20,487 |
+| 2026-12-21 | – | 1위 (+9,188) | – | 21,006 |

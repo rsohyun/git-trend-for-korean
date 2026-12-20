@@ -2,13 +2,13 @@
 repo: antirez/ds4
 url: https://github.com/antirez/ds4
 language: C
-stars: 24825
+stars: 25014
 summary: "개인용 하드웨어에서 대규모 언어 모델을 빠르게 실행할 수 있도록 최적화된 네이티브 인공지능 추론 엔진입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "인공지능"]
 first_seen: 2026-12-20
-last_seen: 2026-12-20
-appearances: 1
+last_seen: 2026-12-21
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # antirez/ds4
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-20 | 9위 (+95) | – | – | 24,825 |
+| 2026-12-21 | 6위 (+202) | – | – | 25,014 |

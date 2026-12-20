@@ -2,13 +2,13 @@
 repo: HiveForensics-AI/knolo-core
 url: https://github.com/HiveForensics-AI/knolo-core
 language: JavaScript
-stars: 404
+stars: 729
 summary: "AI 에이전트들이 서로 지식을 안전하게 공유하고 검증할 수 있게 해 주는 오픈소스 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "로컬 AI"]
 first_seen: 2026-12-20
-last_seen: 2026-12-20
-appearances: 1
+last_seen: 2026-12-21
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # HiveForensics-AI/knolo-core
@@ -32,3 +32,4 @@ AI 에이전트마다 지식 파일이 따로 놀고 검증이 어려운 문제�
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-20 | 4위 (+12) | – | – | 404 |
+| 2026-12-21 | 2위 (+326) | – | – | 729 |

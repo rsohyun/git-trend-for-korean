@@ -2,13 +2,13 @@
 repo: google/GNM
 url: https://github.com/google/GNM
 language: Python
-stars: 2776
+stars: 4000
 summary: "정밀한 3D 인체 모델과 얼굴 분석 및 생성 기능을 제공하는 오픈소스 생태계 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "컴퓨터 비전", "개발자 도구"]
 first_seen: 2026-12-20
-last_seen: 2026-12-20
-appearances: 1
+last_seen: 2026-12-21
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # google/GNM
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-20 | 1위 (+329) | – | – | 2,776 |
+| 2026-12-21 | 1위 (+1,241) | – | – | 4,000 |
