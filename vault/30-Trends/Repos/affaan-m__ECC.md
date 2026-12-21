@@ -2,13 +2,13 @@
 repo: affaan-m/ECC
 url: https://github.com/affaan-m/ECC
 language: JavaScript
-stars: 306647
+stars: 326288
 summary: "Claude Code, Cursor 등 다양한 AI 코딩 도구의 성능과 보안을 높여 주는 에이전트 하네스 최적화 시스템입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-04
-last_seen: 2026-11-19
-appearances: 3
+last_seen: 2026-12-22
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # affaan-m/ECC
@@ -32,3 +32,4 @@ AI 코딩 에이전트가 작업할 때 성능 저하나 보안 취약점이 발
 | 2026-11-04 | – | 16위 (+6,053) | – | 296,629 |
 | 2026-11-18 | 13위 (+883) | – | – | 305,659 |
 | 2026-11-19 | 15위 (+1,108) | – | – | 306,647 |
+| 2026-12-22 | 9위 (+605) | – | – | 326,288 |

@@ -2,13 +2,13 @@
 repo: fastrepl/anarlog
 url: https://github.com/fastrepl/anarlog
 language: Rust
-stars: 11629
+stars: 12503
 summary: "화상 회의에 봇을 보내지 않고 기기 오디오를 직접 녹음해 AI로 요약해 주는 오픈소스 로컬 AI 메모장입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "로컬 AI", "기기 유틸"]
 first_seen: 2026-12-19
-last_seen: 2026-12-21
-appearances: 3
+last_seen: 2026-12-22
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # fastrepl/anarlog
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 | 2026-12-19 | 10위 (+16) | – | – | 10,490 |
 | 2026-12-20 | 7위 (+598) | – | – | 11,009 |
 | 2026-12-21 | 10위 (+532) | – | – | 11,629 |
+| 2026-12-22 | 5위 (+791) | 13위 (+1,326) | – | 12,503 |

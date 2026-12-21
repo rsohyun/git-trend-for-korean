@@ -2,13 +2,13 @@
 repo: kajisho5/ffmpeg-skill
 url: https://github.com/kajisho5/ffmpeg-skill
 language: Python
-stars: 18104
+stars: 18384
 summary: "AI 코딩 에이전트가 로컬에서 안전하게 동영상을 편집하고 검증할 수 있게 해 주는 42가지 FFmpeg 도구 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "멀티미디어"]
 first_seen: 2026-11-17
-last_seen: 2026-12-21
-appearances: 33
+last_seen: 2026-12-22
+appearances: 34
 tags: [ai-trend, repo]
 ---
 # kajisho5/ffmpeg-skill
@@ -65,3 +65,4 @@ tags: [ai-trend, repo]
 | 2026-12-19 | – | – | 18위 (+9,967) | 17,677 |
 | 2026-12-20 | – | – | 15위 (+9,776) | 17,872 |
 | 2026-12-21 | – | – | 17위 (+9,770) | 18,104 |
+| 2026-12-22 | – | – | 18위 (+9,511) | 18,384 |

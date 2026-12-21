@@ -2,13 +2,13 @@
 repo: 1jehuang/jcode
 url: https://github.com/1jehuang/jcode
 language: Rust
-stars: 22993
+stars: 23416
 summary: "여러 코딩 에이전트를 가벼운 백그라운드 프로세스로 동시에 실행해 복잡한 개발 작업을 처리할 수 있는 고성능 코딩 에이전트 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "로컬 AI"]
 first_seen: 2026-12-21
-last_seen: 2026-12-21
-appearances: 1
+last_seen: 2026-12-22
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # 1jehuang/jcode
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-21 | 5위 (+180) | – | – | 22,993 |
+| 2026-12-22 | 10위 (+454) | – | – | 23,416 |

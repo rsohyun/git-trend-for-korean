@@ -2,13 +2,13 @@
 repo: mksglu/context-mode
 url: https://github.com/mksglu/context-mode
 language: JavaScript
-stars: 43177
+stars: 43669
 summary: "코딩 에이전트가 참고하는 대화창에 대용량 도구 출력 결과가 쌓이지 않도록 막아 주어 토큰 사용량을 대폭 줄여 주는 로컬 플러그인입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "로컬 AI"]
 first_seen: 2026-11-05
-last_seen: 2026-12-21
-appearances: 13
+last_seen: 2026-12-22
+appearances: 14
 tags: [ai-trend, repo]
 ---
 # mksglu/context-mode
@@ -44,3 +44,4 @@ tags: [ai-trend, repo]
 | 2026-12-19 | – | 3위 (+6,461) | 15위 (+8,015) | 42,473 |
 | 2026-12-20 | – | 4위 (+6,346) | 12위 (+8,378) | 42,832 |
 | 2026-12-21 | – | 7위 (+5,515) | 12위 (+8,666) | 43,177 |
+| 2026-12-22 | – | – | 12위 (+8,968) | 43,669 |

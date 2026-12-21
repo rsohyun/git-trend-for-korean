@@ -2,13 +2,13 @@
 repo: scenario-labs/skills
 url: https://github.com/scenario-labs/skills
 language: Python
-stars: 3135
+stars: 5651
 summary: "클로드 코드나 커서 같은 AI 코딩 도구가 이미지, 영상, 3D 에셋을 직접 제작할 수 있도록 시나리오(Scenario) 연동 기능을 가르쳐 주는 에이전트 스킬 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "그래픽/디자인"]
 first_seen: 2026-11-05
-last_seen: 2026-11-06
-appearances: 2
+last_seen: 2026-12-22
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # scenario-labs/skills
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-11-05 | 16위 (+224) | – | – | 2,512 |
 | 2026-11-06 | 11위 (+667) | – | – | 3,135 |
+| 2026-12-22 | 8위 (+102) | – | – | 5,651 |
