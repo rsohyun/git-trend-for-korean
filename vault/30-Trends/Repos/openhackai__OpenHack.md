@@ -2,13 +2,13 @@
 repo: openhackai/OpenHack
 url: https://github.com/openhackai/OpenHack
 language: TypeScript
-stars: 4034
+stars: 4874
 summary: "AI를 활용해 소스 코드의 보안 취약점을 찾고 실행 중인 웹 앱을 모의 해킹해 주는 로컬 보안 검사 도구입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-21
-last_seen: 2026-12-22
-appearances: 2
+last_seen: 2026-12-23
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # openhackai/OpenHack
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-21 | 12위 (+512) | – | – | 2,769 |
 | 2026-12-22 | 3위 (+1,189) | – | – | 4,034 |
+| 2026-12-23 | 10위 (+1,088) | – | – | 4,874 |

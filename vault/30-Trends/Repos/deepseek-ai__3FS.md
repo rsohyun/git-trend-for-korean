@@ -2,13 +2,13 @@
 repo: deepseek-ai/3FS
 url: https://github.com/deepseek-ai/3FS
 language: C++
-stars: 11572
+stars: 12086
 summary: "AI 학습과 추론 작업에 최적화된 고성능 분산 파일 시스템으로, 대규모 데이터와 대용량 캐시를 효율적으로 처리할 수 있게 해 줍니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "기기 유틸"]
 first_seen: 2026-12-22
-last_seen: 2026-12-22
-appearances: 1
+last_seen: 2026-12-23
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # deepseek-ai/3FS
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-22 | 13위 (+482) | 8위 (+419) | – | 11,572 |
+| 2026-12-23 | 3위 (+568) | 5위 (+830) | – | 12,086 |

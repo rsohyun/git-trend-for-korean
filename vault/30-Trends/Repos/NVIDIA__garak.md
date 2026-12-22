@@ -2,13 +2,13 @@
 repo: NVIDIA/garak
 url: https://github.com/NVIDIA/garak
 language: Python
-stars: 11850
+stars: 12483
 summary: "인공지능 모델과 애플리케이션의 취약점을 찾아내는 보안 진단 도구입니다."
 main_category: "보안"
 categories: ["보안", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-22
-last_seen: 2026-12-22
-appearances: 1
+last_seen: 2026-12-23
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # NVIDIA/garak
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-22 | 7위 (+647) | – | – | 11,850 |
+| 2026-12-23 | 7위 (+1,024) | – | – | 12,483 |
