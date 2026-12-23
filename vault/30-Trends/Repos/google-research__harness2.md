@@ -2,13 +2,13 @@
 repo: google-research/harness2
 url: https://github.com/google-research/harness2
 language: Python
-stars: 32308
+stars: 33014
 summary: "Harness²는 모델 가중치를 고정한 채 에이전트의 프롬프트·도구·메모리 등을 재귀적으로 최적화해 주는 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "벤치마크", "개발자 도구"]
 first_seen: 2026-12-21
-last_seen: 2026-12-23
-appearances: 2
+last_seen: 2026-12-24
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # google-research/harness2
@@ -37,3 +37,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-21 | 8위 (+357) | – | – | 30,795 |
 | 2026-12-23 | 8위 (+516) | – | – | 32,308 |
+| 2026-12-24 | 8위 (+839) | – | – | 33,014 |

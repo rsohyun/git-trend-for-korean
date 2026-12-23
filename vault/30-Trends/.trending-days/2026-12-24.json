@@ -1,0 +1,919 @@
+{
+ "date": "2026-12-24",
+ "collected_at": "2026-12-24T06:54+09:00",
+ "stale": true,
+ "repos": {
+  "daily": [
+   {
+    "name": "NVIDIA/NOCA",
+    "rank": 1,
+    "gain": 2976,
+    "stars": 11020,
+    "language": "Python",
+    "is_new": false,
+    "summary": "격리된 가상 환경에서 AI 에이전트가 데스크톱, 브라우저, 터미널 작업을 수행하도록 실험하고 관리하는 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "보안"
+    ]
+   },
+   {
+    "name": "google/GNM",
+    "rank": 2,
+    "gain": 1059,
+    "stars": 8930,
+    "language": "Python",
+    "is_new": false,
+    "summary": "정밀한 3D 인체 모델과 얼굴 분석 및 생성 기능을 제공하는 오픈소스 생태계 프로그램입니다.",
+    "categories": [
+     "AI 에이전트",
+     "컴퓨터 비전",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "deepseek-ai/3FS",
+    "rank": 3,
+    "gain": 494,
+    "stars": 12522,
+    "language": "C++",
+    "is_new": false,
+    "summary": "AI 학습과 추론 작업에 최적화된 고성능 분산 파일 시스템으로, 대규모 데이터와 대용량 캐시를 효율적으로 처리할 수 있게 해 줍니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "기기 유틸"
+    ]
+   },
+   {
+    "name": "kalil0321/reverse-api-engineer",
+    "rank": 4,
+    "gain": 851,
+    "stars": 8473,
+    "language": "Python",
+    "is_new": false,
+    "summary": "웹사이트를 탐색하면 사이트가 실제로 사용하는 통신 규격을 분석해 원하는 언어의 API 연동 코드로 바꿔 주는 도구입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "자동화"
+    ]
+   },
+   {
+    "name": "google/skills",
+    "rank": 5,
+    "gain": 430,
+    "stars": 27130,
+    "language": "Python",
+    "is_new": false,
+    "summary": "구글 클라우드 및 관련 기술을 AI 에이전트가 이해하고 활용할 수 있도록 돕는 에이전트 스킬 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "클라우드",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "HKUDS/Vibe-Trading",
+    "rank": 6,
+    "gain": 744,
+    "stars": 43102,
+    "language": "Python",
+    "is_new": false,
+    "summary": "사용자가 명령어 하나로 종합적인 트레이딩 기능과 전략 연구를 수행할 수 있는 개인용 트레이딩 에이전트 프로그램입니다.",
+    "categories": [
+     "개발자 도구",
+     "로컬 AI",
+     "금융"
+    ]
+   },
+   {
+    "name": "NVIDIA/garak",
+    "rank": 7,
+    "gain": 508,
+    "stars": 12891,
+    "language": "Python",
+    "is_new": false,
+    "summary": "인공지능 모델과 애플리케이션의 취약점을 찾아내는 보안 진단 도구입니다.",
+    "categories": [
+     "보안",
+     "AI 에이전트",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "google-research/harness2",
+    "rank": 8,
+    "gain": 839,
+    "stars": 33014,
+    "language": "Python",
+    "is_new": false,
+    "summary": "Harness²는 모델 가중치를 고정한 채 에이전트의 프롬프트·도구·메모리 등을 재귀적으로 최적화해 주는 프레임워크입니다.",
+    "categories": [
+     "AI 에이전트",
+     "벤치마크",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "alibaba/open-code-review",
+    "rank": 9,
+    "gain": 419,
+    "stars": 60324,
+    "language": "Go",
+    "is_new": false,
+    "summary": "알리바바 그룹에서 검증된 대규모 코드 리뷰 도구로, AI와 규칙 기반 파이프라인을 결합해 정확한 코드 결함을 찾아 줍니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "코드 품질 관리"
+    ]
+   },
+   {
+    "name": "openhackai/OpenHack",
+    "rank": 10,
+    "gain": 821,
+    "stars": 5714,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "AI를 활용해 소스 코드의 보안 취약점을 찾고 실행 중인 웹 앱을 모의 해킹해 주는 로컬 보안 검사 도구입니다.",
+    "categories": [
+     "보안",
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "MengTo/Skills",
+    "rank": 11,
+    "gain": 571,
+    "stars": 13643,
+    "language": "HTML",
+    "is_new": false,
+    "summary": "디자이너와 개발자가 AI 코딩 도구에 전달해 3D 그래픽, 게임, 웹 페이지를 구현할 수 있게 해 주는 재사용 가능한 기술 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "웹 디자인"
+    ]
+   },
+   {
+    "name": "1jehuang/jcode",
+    "rank": 12,
+    "gain": 269,
+    "stars": 23948,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "여러 코딩 에이전트를 가벼운 백그라운드 프로세스로 동시에 실행해 복잡한 개발 작업을 처리할 수 있는 고성능 코딩 에이전트 도구입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "로컬 AI"
+    ]
+   },
+   {
+    "name": "twbs/bootstrap",
+    "rank": 13,
+    "gain": 310,
+    "stars": 175641,
+    "language": "JavaScript",
+    "is_new": false,
+    "summary": "반응형 웹사이트를 쉽고 빠르게 만들 수 있도록 돕는 가장 인기 있는 프론트엔드 프레임워크입니다.",
+    "categories": [
+     "웹 개발",
+     "프론트엔드",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "rank": 14,
+    "gain": 1255,
+    "stars": 168433,
+    "language": "Python",
+    "is_new": false,
+    "summary": "다양한 플랫폼과 프레임워크에서 전문적인 UI/UX 디자인을 만들 수 있도록 AI에게 디자인 지식을 제공하는 도구입니다.",
+    "categories": [
+     "디자이너 도구",
+     "AI 에이전트",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "rank": 15,
+    "gain": 648,
+    "stars": 13780,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "화상 회의에 봇을 보내지 않고 기기 오디오를 직접 녹음해 AI로 요약해 주는 오픈소스 로컬 AI 메모장입니다.",
+    "categories": [
+     "AI 에이전트",
+     "로컬 AI",
+     "기기 유틸"
+    ]
+   },
+   {
+    "name": "earendil-works/pi",
+    "rank": 16,
+    "gain": 534,
+    "stars": 128934,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "사용자 작업 환경에 맞게 확장할 수 있는 최소형 AI 코딩 에이전트 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "터미널 유틸"
+    ]
+   },
+   {
+    "name": "Jakubantalik/transitions.dev",
+    "rank": 17,
+    "gain": 495,
+    "stars": 7877,
+    "language": "HTML",
+    "is_new": false,
+    "summary": "웹사이트에 바로 쓸 수 있는 세련된 CSS 애니메이션과 인터랙션 효과를 모아 두고, 터미널이나 AI 도구로 간편하게 가져다 쓸 수 있게 해 주는 라이브러리입니다.",
+    "categories": [
+     "개발자 도구",
+     "UI 디자인",
+     "웹 개발"
+    ]
+   },
+   {
+    "name": "vitejs/vite",
+    "rank": 18,
+    "gain": 291,
+    "stars": 85020,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "웹 개발을 할 때 서버를 빠르게 띄우고 코드를 즉시 반영해 주는 차세대 프론트엔드 빌드 도구입니다.",
+    "categories": [
+     "개발자 도구",
+     "웹 개발"
+    ]
+   },
+   {
+    "name": "Leonxlnx/cinetic",
+    "rank": 19,
+    "gain": 1287,
+    "stars": 11510,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "AI 코딩 에이전트에게 지시하여 제품 출시 영상이나 모션 디자인을 코드로 직접 만들 수 있게 해 주는 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "미디어 유틸"
+    ]
+   },
+   {
+    "name": "hacksider/Deep-Live-Cam",
+    "rank": 20,
+    "gain": 858,
+    "stars": 101457,
+    "language": "Python",
+    "is_new": false,
+    "summary": "단 한장의 사진만으로 영상이나 실시간 카메라 속 얼굴을 원하는 사람의 얼굴로 바꿔 주는 딥페이크 프로그램입니다.",
+    "categories": [
+     "AI 에이전트",
+     "미디어 제작",
+     "기기 유틸"
+    ]
+   }
+  ],
+  "weekly": [
+   {
+    "name": "Leonxlnx/cinetic",
+    "rank": 1,
+    "gain": 8028,
+    "stars": 11510,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "AI 코딩 에이전트에게 지시하여 제품 출시 영상이나 모션 디자인을 코드로 직접 만들 수 있게 해 주는 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "미디어 유틸"
+    ]
+   },
+   {
+    "name": "openai/plugins",
+    "rank": 2,
+    "gain": 3920,
+    "stars": 12926,
+    "language": "JavaScript",
+    "is_new": false,
+    "summary": "다양한 외부 도구와 서비스를 연동할 수 있는 코덱스(Codex) 플러그인 예제 모음입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "shanraisshan/claude-code-best-practice",
+    "rank": 3,
+    "gain": 5211,
+    "stars": 75417,
+    "language": "HTML",
+    "is_new": false,
+    "summary": "클로드 코드(Claude Code)를 체계적으로 활용하기 위한 모범 사례와 설정 방법을 모아 둔 저장소입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "BitterSecurity/Decepticon",
+    "rank": 4,
+    "gain": 7614,
+    "stars": 23141,
+    "language": "Python",
+    "is_new": false,
+    "summary": "모의 해킹(레드 팀) 작업을 자율적으로 수행해 주는 인공지능 에이전트 기반의 오픈소스 도구입니다.",
+    "categories": [
+     "보안",
+     "AI 에이전트",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "deepseek-ai/3FS",
+    "rank": 5,
+    "gain": 1383,
+    "stars": 12522,
+    "language": "C++",
+    "is_new": false,
+    "summary": "AI 학습과 추론 작업에 최적화된 고성능 분산 파일 시스템으로, 대규모 데이터와 대용량 캐시를 효율적으로 처리할 수 있게 해 줍니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "기기 유틸"
+    ]
+   },
+   {
+    "name": "danieldaeschle/rusty-teams",
+    "rank": 6,
+    "gain": 2253,
+    "stars": 3847,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "공식 앱보다 가볍고 빠르게 동작하는 마이크로소프트 팀즈(Microsoft Teams) 전용 채팅 프로그램입니다.",
+    "categories": [
+     "데스크톱 앱",
+     "커뮤니케이션",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "Ray-lea/Argus",
+    "rank": 7,
+    "gain": 11708,
+    "stars": 34513,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "Rust로 만들어 빠르고 상세한 정보을 보여 주는 현대적인 윈도우 작업 관리자입니다.",
+    "categories": [
+     "기기 유틸",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "google-gemini/gemini-skills",
+    "rank": 8,
+    "gain": 2379,
+    "stars": 7876,
+    "language": "Python",
+    "is_new": false,
+    "summary": "AI 에이전트가 최신 Gemini API와 SDK를 정확하게 활용할 수 있도록 관련 지식과 규칙을 공급해 주는 도구 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "로컬 AI"
+    ]
+   },
+   {
+    "name": "twobirdsfly/Hentai-Park",
+    "rank": 9,
+    "gain": 7768,
+    "stars": 24878,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "다양한 서브컬처 및 성인 콘텐츠를 한곳에서 모아보고 관리할 수 있는 멀티 플랫폼 클라이언트입니다.",
+    "categories": [
+     "기기 유틸",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "fastrepl/anarlog",
+    "rank": 10,
+    "gain": 2823,
+    "stars": 13780,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "화상 회의에 봇을 보내지 않고 기기 오디오를 직접 녹음해 AI로 요약해 주는 오픈소스 로컬 AI 메모장입니다.",
+    "categories": [
+     "AI 에이전트",
+     "로컬 AI",
+     "기기 유틸"
+    ]
+   },
+   {
+    "name": "mattpocock/skills",
+    "rank": 11,
+    "gain": 7707,
+    "stars": 356168,
+    "language": "Shell",
+    "is_new": false,
+    "summary": "실제 개발 업무에서 AI 코딩 에이전트의 완성도와 소통 방식을 개선해 주는 맞춤형 스킬 모음입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "commaai/openpilot",
+    "rank": 12,
+    "gain": 2160,
+    "stars": 66650,
+    "language": "Python",
+    "is_new": false,
+    "summary": "325개 이상의 차량에서 운전자 보조 시스템을 업그레이드할 수 있는 오픈소스 로보틱스 운영체제입니다.",
+    "categories": [
+     "로보틱스",
+     "자동차",
+     "오픈소스"
+    ]
+   },
+   {
+    "name": "horizon-rust/horizon",
+    "rank": 13,
+    "gain": 2217,
+    "stars": 15957,
+    "language": "Rust",
+    "is_new": false,
+    "summary": "마인크래프트 자바 에디션 26.3 버전을 러스트(Rust) 언어로 처음부터 다시 구현하여 성능과 속도를 높인 게임 실행 프로그램입니다.",
+    "categories": [
+     "게임",
+     "개발자 도구",
+     "오픈소스"
+    ]
+   },
+   {
+    "name": "0x4m4/hexstrike-ai",
+    "rank": 14,
+    "gain": 1867,
+    "stars": 16549,
+    "language": "Python",
+    "is_new": false,
+    "summary": "클로드, 챗GPT 등 AI 에이전트가 150개 이상의 보안 도구를 직접 실행해 모의 해킹과 취약점 진단을 자동으로 수행할 수 있게 해 주는 서버 프로그램입니다.",
+    "categories": [
+     "AI 에이전트",
+     "보안",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "HKUDS/Vibe-Trading",
+    "rank": 15,
+    "gain": 2103,
+    "stars": 43102,
+    "language": "Python",
+    "is_new": false,
+    "summary": "사용자가 명령어 하나로 종합적인 트레이딩 기능과 전략 연구를 수행할 수 있는 개인용 트레이딩 에이전트 프로그램입니다.",
+    "categories": [
+     "개발자 도구",
+     "로컬 AI",
+     "금융"
+    ]
+   }
+  ],
+  "monthly": [
+   {
+    "name": "BaaRai/ARTEX",
+    "rank": 1,
+    "gain": 34089,
+    "stars": 50716,
+    "language": "Go",
+    "is_new": false,
+    "summary": "AI 에이전트가 직접 보안 취약점을 진단하고 실제 도구로 검증해 주는 자율형 모의 해킹 플랫폼입니다.",
+    "categories": [
+     "AI 에이전트",
+     "보안",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "openai/plugins",
+    "rank": 2,
+    "gain": 4790,
+    "stars": 12926,
+    "language": "JavaScript",
+    "is_new": false,
+    "summary": "다양한 외부 도구와 서비스를 연동할 수 있는 코덱스(Codex) 플러그인 예제 모음입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "elementalsouls/Claude-BugHunter",
+    "rank": 3,
+    "gain": 23986,
+    "stars": 40585,
+    "language": "Python",
+    "is_new": false,
+    "summary": "Claude Code에 버그 사냥과 외부 모의 해킹(Red-team) 전문 지식을 추가해 주는 도구 모음입니다.",
+    "categories": [
+     "보안",
+     "개발자 도구",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "p-e-w/heretic",
+    "rank": 4,
+    "gain": 7277,
+    "stars": 49730,
+    "language": "Python",
+    "is_new": false,
+    "summary": "비싼 재학습 과정 없이 대형 언어 모델의 검열을 해제하고 특정 성향을 조절할 수 있는 프로그램입니다.",
+    "categories": [
+     "로컬 AI",
+     "개발자 도구",
+     "AI 유틸"
+    ]
+   },
+   {
+    "name": "stablyai/orca",
+    "rank": 5,
+    "gain": 72467,
+    "stars": 207634,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "Orca는 여러 코딩 AI 에이전트를 한 곳에서 실행·관리해 주는 AI 오케스트레이터입니다.",
+    "categories": [
+     "AI 오케스트레이션",
+     "개발자 도구",
+     "원격 협업"
+    ]
+   },
+   {
+    "name": "mvanhorn/last30days-skill",
+    "rank": 6,
+    "gain": 14720,
+    "stars": 87086,
+    "language": "Python",
+    "is_new": false,
+    "summary": "AI 에이전트를 이용해 레딧, 엑스(X), 유튜브, 해커뉴스 등 여러 플랫폼의 최신 정보를 동시에 검색하고 요약해 주는 검색 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "정보 검색"
+    ]
+   },
+   {
+    "name": "VoltAgent/awesome-design-md",
+    "rank": 7,
+    "gain": 16063,
+    "stars": 144981,
+    "language": null,
+    "is_new": false,
+    "summary": "인기 브랜드의 디자인 시스템을 분석해 놓은 텍스트 문서 모음으로, AI 코딩 도구가 일관된 사용자 인터페이스를 만들 수 있게 도와줍니다.",
+    "categories": [
+     "개발자 도구",
+     "디자인",
+     "AI 에이전트"
+    ]
+   },
+   {
+    "name": "pingdotgg/t3code",
+    "rank": 8,
+    "gain": 38900,
+    "stars": 109793,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "T3 Code는 로컬에 설치된 다양한 코딩 AI 에이전트를 모바일·웹·데스크톱 앱으로 제어할 수 있게 해 주는 도구입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "원격 제어"
+    ]
+   },
+   {
+    "name": "mksglu/context-mode",
+    "rank": 9,
+    "gain": 9706,
+    "stars": 44141,
+    "language": "JavaScript",
+    "is_new": false,
+    "summary": "코딩 에이전트가 참고하는 대화창에 대용량 도구 출력 결과가 쌓이지 않도록 막아 주어 토큰 사용량을 대폭 줄여 주는 로컬 플러그인입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "로컬 AI"
+    ]
+   },
+   {
+    "name": "cursor/plugins",
+    "rank": 10,
+    "gain": 8970,
+    "stars": 27370,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "Cursor 에디터에서 활용할 수 있는 공식 플러그인과 사양을 모아둔 저장소입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "생산성"
+    ]
+   },
+   {
+    "name": "MengTo/Skills",
+    "rank": 11,
+    "gain": 4888,
+    "stars": 13643,
+    "language": "HTML",
+    "is_new": false,
+    "summary": "디자이너와 개발자가 AI 코딩 도구에 전달해 3D 그래픽, 게임, 웹 페이지를 구현할 수 있게 해 주는 재사용 가능한 기술 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "웹 디자인"
+    ]
+   },
+   {
+    "name": "HKUDS/CLI-Anything",
+    "rank": 12,
+    "gain": 13189,
+    "stars": 75558,
+    "language": "Python",
+    "is_new": false,
+    "summary": "다양한 소프트웨어를 AI 에이전트가 명령줄 인터페이스(CLI)를 통해 직접 다룰 수 있도록 변환해 주는 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "유틸리티"
+    ]
+   },
+   {
+    "name": "google-labs-code/stitch-skills",
+    "rank": 13,
+    "gain": 7174,
+    "stars": 18842,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "Google Stitch 환경에서 코딩 에이전트가 디자인 작업과 코드 생성을 수행할 수 있도록 돕는 에이전트 스킬 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "디자인"
+    ]
+   },
+   {
+    "name": "lemomo-ai/lemo-opuscar",
+    "rank": 14,
+    "gain": 12372,
+    "stars": 32523,
+    "language": "JavaScript",
+    "is_new": false,
+    "summary": "Claude Code 등의 AI 에이전트에게 99가지 코드 기반 영상 스타일을 지정해 짧은 영화를 만들 수 있게 해 주는 도구입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "콘텐츠 제작"
+    ]
+   },
+   {
+    "name": "anthropics/skills",
+    "rank": 15,
+    "gain": 12610,
+    "stars": 211282,
+    "language": "Python",
+    "is_new": false,
+    "summary": "인공지능(AI) 모델인 클로드(Claude)가 특정 작업을 더 잘 수행하도록 안내하는 지침과 스크립트 모음입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구",
+     "생산성"
+    ]
+   },
+   {
+    "name": "obra/superpowers",
+    "rank": 16,
+    "gain": 20925,
+    "stars": 342872,
+    "language": "Shell",
+    "is_new": false,
+    "summary": "AI 코딩 도구가 무작정 코드를 작성하는 대신, 철저한 설계와 계획을 거쳐 자율적으로 개발을 진행하도록 돕는 프레임워크입니다.",
+    "categories": [
+     "AI 에이전트",
+     "개발자 도구"
+    ]
+   },
+   {
+    "name": "heygen-com/hyperframes",
+    "rank": 17,
+    "gain": 24312,
+    "stars": 112841,
+    "language": "TypeScript",
+    "is_new": false,
+    "summary": "HTML과 CSS로 작성한 콘텐츠와 애니메이션을 고화질 MP4 동영상으로 변환해 주는 오픈소스 프레임워크입니다.",
+    "categories": [
+     "개발자 도구",
+     "AI 에이전트",
+     "기기 유틸"
+    ]
+   }
+  ]
+ },
+ "developers": {
+  "weekly": [
+   {
+    "login": "t8y2",
+    "name": "t8y2",
+    "rank": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4",
+    "repo": "t8y2/motty",
+    "repo_summary": "SSH, SFTP, 원격 데스크톱, AI 비서 기능을 하나의 창에서 제공하는 데스크톱 원격 관리 프로그램입니다.",
+    "is_new": false
+   },
+   {
+    "login": "danielmeppiel",
+    "name": "Daniel Meppiel",
+    "rank": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/51440732?s=96&v=4",
+    "repo": "danielmeppiel/agentic-sdlc-handbook",
+    "repo_summary": "AI 중심 소프트웨어 개발 방법론을 임원과 실무자 양쪽 시선에서 다루는 종합 안내서이자 오픈소스 책입니다.",
+    "is_new": false
+   },
+   {
+    "login": "shiaho777",
+    "name": "shiaho",
+    "rank": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/222622008?s=96&v=4",
+    "repo": "shiaho777/web-to-app",
+    "repo_summary": "안드로이드폰에서 직접 웹사이트와 로컬 파일을 서명된 APK 파일로 변환할 수 있는 종합 웹 투 앱 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "backnotprop",
+    "name": "Michael Ramos",
+    "rank": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
+    "repo": "backnotprop/pstack",
+    "repo_summary": "다양한 AI 에이전트에서 엄격한 공학적 원칙을 적용해 고품질 코드를 작성할 수 있게 해 주는 에이전트 스킬 모음입니다.",
+    "is_new": false
+   },
+   {
+    "login": "flaviomartil",
+    "name": "Flávio Martil",
+    "rank": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/60192455?s=96&v=4",
+    "repo": "flaviomartil/herdr-jev",
+    "repo_summary": "여러 AI 코딩 도구의 작업 성격에 맞춰 최적의 AI 모델을 자동으로 골라주고 할당량 부족 시 우회 실행해 주는 관리 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "mxsm",
+    "name": "mxsm",
+    "rank": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
+    "repo": "mxsm/rocketmq-rust",
+    "repo_summary": "아파치 록켓MQ(Apache RocketMQ)를 러스트(Rust)로 다시 구현하여, 고성능과 메모리 안전성을 제공하는 메시지 미들웨어입니다.",
+    "is_new": false
+   },
+   {
+    "login": "BaaRai",
+    "name": "BaaRai",
+    "rank": 7,
+    "avatar": "https://avatars.githubusercontent.com/u/130491490?s=96&v=4",
+    "repo": "BaaRai/ARTEX",
+    "repo_summary": "AI 에이전트가 직접 보안 취약점을 진단하고 실제 도구로 검증해 주는 자율형 모의 해킹 플랫폼입니다.",
+    "is_new": false
+   },
+   {
+    "login": "cmungall",
+    "name": "Chris Mungall",
+    "rank": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/50745?s=96&v=4",
+    "repo": "cmungall/linkml-phenopackets",
+    "repo_summary": "질병 생물학 데이터 표준인 페노패킷(Phenopackets)을 링크엠엘(LinkML) 형식으로 변환해 주는 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "igorlukanin",
+    "name": "Igor Lukanin",
+    "rank": 9,
+    "avatar": "https://avatars.githubusercontent.com/u/3852894?s=96&v=4",
+    "repo": "igorlukanin/atrisk",
+    "repo_summary": "국제 보안 표준인 ISO 2700x에 맞춘 정보 보안 위험 관리 시스템의 기본 동작을 보여 주는 학생 프로젝트입니다.",
+    "is_new": false
+   },
+   {
+    "login": "magnus919",
+    "name": "Magnus Hedemark",
+    "rank": 10,
+    "avatar": "https://avatars.githubusercontent.com/u/942000?s=96&v=4",
+    "repo": "magnus919/agent-skills",
+    "repo_summary": "AI 에이전트가 복잡한 업무와 개발 작업을 사람처럼 정확하게 수행할 수 있도록 돕는 재사용 가능한 작업 흐름과 규칙 모음입니다.",
+    "is_new": false
+   }
+  ],
+  "monthly": [
+   {
+    "login": "t8y2",
+    "name": "t8y2",
+    "rank": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4",
+    "repo": "t8y2/dbx",
+    "repo_summary": "100개가 넘는 데이터베이스를 25MB의 가벼운 용량으로 관리하고 인공지능과 연동할 수 있는 통합 데이터베이스 클라이언트입니다.",
+    "is_new": false
+   },
+   {
+    "login": "poteto",
+    "name": "lauren",
+    "rank": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/1390709?s=96&v=4",
+    "repo": "poteto/hiring-without-whiteboards",
+    "repo_summary": "화이트보드 코딩 테스트 대신 실무 중심의 면접을 진행하는 기업 목록을 모아 둔 저장소입니다.",
+    "is_new": false
+   },
+   {
+    "login": "code-yeongyu",
+    "name": "YeonGyu-Kim",
+    "rank": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
+    "repo": "code-yeongyu/oh-my-openagent",
+    "repo_summary": "다양한 AI 모델과 에이전트를 조합해 복잡한 개발 및 리서치 작업을 자동으로 처리해 주는 터미널 기반 AI 에이전트 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "RockChinQ",
+    "name": "🍪",
+    "rank": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/45992437?s=96&v=4",
+    "repo": "RockChinQ/free-one-api",
+    "repo_summary": "다양한 인공지능(AI) 서비스의 비공식 우회 접속 경로를 표준 오픈에이아이(OpenAI) API 형식으로 묶어 한 번에 쓸 수 있게 해 주는 통합 관리 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "hoangsvit",
+    "name": "David Nguyen",
+    "rank": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/11882322?s=96&v=4",
+    "repo": "hoangsvit/google-ai",
+    "repo_summary": "안드로이드 기기와 에뮬레이터를 통해 구글 원(Google One) 구독과 구글 AI 상품 변경 내역을 터미널에서 확인하고 관리하는 도구입니다.",
+    "is_new": false
+   },
+   {
+    "login": "deepcoldy",
+    "name": "DeepCold",
+    "rank": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
+    "repo": "deepcoldy/botmux",
+    "repo_summary": "飞书消息与各类 AI 编程命令行工具之间的桥梁，让用户能在手机或电脑上直接通过飞书控制 AI 编码进程并查看实时输出。",
+    "is_new": false
+   },
+   {
+    "login": "ccch1mneyyy",
+    "name": "Chimney",
+    "rank": 7,
+    "avatar": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+    "repo": "ccch1mneyyy/dsh-Go",
+    "repo_summary": "Android 기기에서 DeepSeek Harness를 실행하고, 로컬 엔진 또는 원격 PC를 제어할 수 있게 해 주는 앱입니다.",
+    "is_new": false
+   },
+   {
+    "login": "SamuelSchlesinger",
+    "name": "Samuel Schlesinger",
+    "rank": 8,
+    "avatar": "https://avatars.githubusercontent.com/u/10200200?s=96&v=4",
+    "repo": "SamuelSchlesinger/leanlings",
+    "repo_summary": "오류가 난 Lean 4 코드를 하나씩 고치면서 프로그래밍과 수학 증명 기초를 배울 수 있는 연습 문제 모음입니다.",
+    "is_new": false
+   },
+   {
+    "login": "tiensonqin",
+    "name": "Tienson Qin",
+    "rank": 9,
+    "avatar": "https://avatars.githubusercontent.com/u/479169?s=96&v=4",
+    "repo": "tiensonqin/pi-logseq",
+    "repo_summary": "대화형 AI 도구 pi의 대화 기록과 기억을 Logseq 데이터베이스에 자동으로 동기화해 주는 확장 프로그램입니다.",
+    "is_new": false
+   },
+   {
+    "login": "kim-em",
+    "name": "Kim Morrison",
+    "rank": 10,
+    "avatar": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
+    "repo": "kim-em/lean-zip",
+    "repo_summary": "데이터 압축 및 해제 과정이 완전히 수학적으로 증명되어 오류가 나지 않는 Lean 4 기반의 DEFLATE 압축 라이브러리입니다.",
+    "is_new": false
+   }
+  ]
+ }
+}

@@ -2,13 +2,13 @@
 repo: horizon-rust/horizon
 url: https://github.com/horizon-rust/horizon
 language: Rust
-stars: 15743
+stars: 15957
 summary: "마인크래프트 자바 에디션 26.3 버전을 러스트(Rust) 언어로 처음부터 다시 구현하여 성능과 속도를 높인 게임 실행 프로그램입니다."
 main_category: "게임"
 categories: ["게임", "개발자 도구", "오픈소스"]
 first_seen: 2026-12-15
-last_seen: 2026-12-23
-appearances: 5
+last_seen: 2026-12-24
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # horizon-rust/horizon
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-17 | 8위 (+1,040) | – | – | 14,794 |
 | 2026-12-22 | – | 12위 (+3,324) | – | 15,574 |
 | 2026-12-23 | – | 13위 (+3,261) | – | 15,743 |
+| 2026-12-24 | – | 13위 (+2,217) | – | 15,957 |

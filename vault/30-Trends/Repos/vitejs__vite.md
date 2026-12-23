@@ -2,13 +2,13 @@
 repo: vitejs/vite
 url: https://github.com/vitejs/vite
 language: TypeScript
-stars: 84752
+stars: 85020
 summary: "웹 개발을 할 때 서버를 빠르게 띄우고 코드를 즉시 반영해 주는 차세대 프론트엔드 빌드 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "웹 개발"]
 first_seen: 2026-12-23
-last_seen: 2026-12-23
-appearances: 1
+last_seen: 2026-12-24
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # vitejs/vite
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-23 | 18위 (+32) | – | – | 84,752 |
+| 2026-12-24 | 18위 (+291) | – | – | 85,020 |

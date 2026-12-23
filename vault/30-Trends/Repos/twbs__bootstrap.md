@@ -2,13 +2,13 @@
 repo: twbs/bootstrap
 url: https://github.com/twbs/bootstrap
 language: JavaScript
-stars: 175357
+stars: 175641
 summary: "반응형 웹사이트를 쉽고 빠르게 만들 수 있도록 돕는 가장 인기 있는 프론트엔드 프레임워크입니다."
 main_category: "웹 개발"
 categories: ["웹 개발", "프론트엔드", "개발자 도구"]
 first_seen: 2026-12-23
-last_seen: 2026-12-23
-appearances: 1
+last_seen: 2026-12-24
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # twbs/bootstrap
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-23 | 13위 (+16) | – | – | 175,357 |
+| 2026-12-24 | 13위 (+310) | – | – | 175,641 |

@@ -2,13 +2,13 @@
 repo: Jakubantalik/transitions.dev
 url: https://github.com/Jakubantalik/transitions.dev
 language: HTML
-stars: 7409
+stars: 7877
 summary: "웹사이트에 바로 쓸 수 있는 세련된 CSS 애니메이션과 인터랙션 효과를 모아 두고, 터미널이나 AI 도구로 간편하게 가져다 쓸 수 있게 해 주는 라이브러리입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "UI 디자인", "웹 개발"]
 first_seen: 2026-12-23
-last_seen: 2026-12-23
-appearances: 1
+last_seen: 2026-12-24
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Jakubantalik/transitions.dev
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-23 | 17위 (+110) | – | – | 7,409 |
+| 2026-12-24 | 17위 (+495) | – | – | 7,877 |
