@@ -2,13 +2,13 @@
 repo: stablyai/orca
 url: https://github.com/stablyai/orca
 language: TypeScript
-stars: 207634
+stars: 210606
 summary: "Orca는 여러 코딩 AI 에이전트를 한 곳에서 실행·관리해 주는 AI 오케스트레이터입니다."
 main_category: "AI 오케스트레이션"
 categories: ["AI 오케스트레이션", "개발자 도구", "원격 협업"]
 first_seen: 2026-12-05
-last_seen: 2026-12-24
-appearances: 20
+last_seen: 2026-12-25
+appearances: 21
 tags: [ai-trend, repo]
 ---
 # stablyai/orca
@@ -53,3 +53,4 @@ Orca는 Codex, ClaudeCode 등 다양한 코딩 에이전트를 데스크톱, 모
 | 2026-12-22 | – | – | 6위 (+68,391) | 201,943 |
 | 2026-12-23 | – | – | 5위 (+70,792) | 204,728 |
 | 2026-12-24 | – | – | 5위 (+72,467) | 207,634 |
+| 2026-12-25 | 6위 (+3,015) | – | 4위 (+74,100) | 210,606 |

@@ -2,13 +2,13 @@
 repo: earendil-works/pi
 url: https://github.com/earendil-works/pi
 language: TypeScript
-stars: 128934
+stars: 129368
 summary: "사용자 작업 환경에 맞게 확장할 수 있는 최소형 AI 코딩 에이전트 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "터미널 유틸"]
 first_seen: 2026-12-23
-last_seen: 2026-12-24
-appearances: 2
+last_seen: 2026-12-25
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # earendil-works/pi
@@ -33,3 +33,4 @@ AI 모델을 활용해 터미널에서 코딩 작업을 자동화하고 관리�
 |---|---|---|---|---|
 | 2026-12-23 | 16위 (+310) | – | – | 128,487 |
 | 2026-12-24 | 16위 (+534) | – | – | 128,934 |
+| 2026-12-25 | 5위 (+424) | – | – | 129,368 |

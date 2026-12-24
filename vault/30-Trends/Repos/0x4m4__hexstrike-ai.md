@@ -2,13 +2,13 @@
 repo: 0x4m4/hexstrike-ai
 url: https://github.com/0x4m4/hexstrike-ai
 language: Python
-stars: 16549
+stars: 16703
 summary: "클로드, 챗GPT 등 AI 에이전트가 150개 이상의 보안 도구를 직접 실행해 모의 해킹과 취약점 진단을 자동으로 수행할 수 있게 해 주는 서버 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "보안", "개발자 도구"]
 first_seen: 2026-12-20
-last_seen: 2026-12-24
-appearances: 3
+last_seen: 2026-12-25
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # 0x4m4/hexstrike-ai
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 | 2026-12-20 | 10위 (+334) | – | – | 15,647 |
 | 2026-12-23 | – | 14위 (+1,794) | – | 16,415 |
 | 2026-12-24 | – | 14위 (+1,867) | – | 16,549 |
+| 2026-12-25 | – | 11위 (+2,008) | – | 16,703 |

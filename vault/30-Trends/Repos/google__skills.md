@@ -2,13 +2,13 @@
 repo: google/skills
 url: https://github.com/google/skills
 language: Python
-stars: 27130
+stars: 27401
 summary: "구글 클라우드 및 관련 기술을 AI 에이전트가 이해하고 활용할 수 있도록 돕는 에이전트 스킬 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "클라우드", "개발자 도구"]
 first_seen: 2026-11-06
-last_seen: 2026-12-24
-appearances: 7
+last_seen: 2026-12-25
+appearances: 8
 tags: [ai-trend, repo]
 ---
 # google/skills
@@ -37,3 +37,4 @@ AI 에이전트가 구글 클라우드와 관련된 복잡한 작업을 수행�
 | 2026-11-13 | – | 10위 (+1,933) | – | 24,084 |
 | 2026-12-23 | 5위 (+109) | – | – | 26,682 |
 | 2026-12-24 | 5위 (+430) | – | – | 27,130 |
+| 2026-12-25 | 3위 (+265) | – | – | 27,401 |
