@@ -2,13 +2,13 @@
 repo: wondelai/skills
 url: https://github.com/wondelai/skills
 language: Python
-stars: 3846
+stars: 3977
 summary: "유명 도서와 업계 지침에 나오는 비즈니스, 마케팅, UX, 코딩 프레임워크를 AI 에이전트가 활용할 수 있게 해 주는 도구 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2026-12-25
-last_seen: 2026-12-25
-appearances: 1
+last_seen: 2026-12-26
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # wondelai/skills
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-25 | – | – | 14위 (+1,007) | 3,846 |
+| 2026-12-26 | – | – | 16위 (+1,041) | 3,977 |

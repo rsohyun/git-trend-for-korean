@@ -2,13 +2,13 @@
 repo: google-gemini/gemini-skills
 url: https://github.com/google-gemini/gemini-skills
 language: Python
-stars: 8045
+stars: 8195
 summary: "AI 에이전트가 최신 Gemini API와 SDK를 정확하게 활용할 수 있도록 관련 지식과 규칙을 공급해 주는 도구 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "로컬 AI"]
 first_seen: 2026-12-18
-last_seen: 2026-12-25
-appearances: 8
+last_seen: 2026-12-26
+appearances: 9
 tags: [ai-trend, repo]
 ---
 # google-gemini/gemini-skills
@@ -40,3 +40,4 @@ tags: [ai-trend, repo]
 | 2026-12-23 | – | 8위 (+2,247) | – | 7,743 |
 | 2026-12-24 | – | 8위 (+2,379) | – | 7,876 |
 | 2026-12-25 | – | 6위 (+2,498) | 8위 (+3,336) | 8,045 |
+| 2026-12-26 | – | 11위 (+2,406) | 9위 (+3,352) | 8,195 |

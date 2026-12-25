@@ -2,13 +2,13 @@
 repo: anomalyco/rune
 url: https://github.com/anomalyco/rune
 language: Rust
-stars: 14449
+stars: 14656
 summary: "맥OS, 윈도우, 리눅스, 모바일, 웹에서 모두 동작하며 자체 렌더러와 애니메이션 기능을 갖춘 러스트(Rust) 기반의 네이티브 사용자 인터페이스 프레임워크입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "UI 프레임워크", "크로스 플랫폼"]
 first_seen: 2026-12-25
-last_seen: 2026-12-25
-appearances: 1
+last_seen: 2026-12-26
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # anomalyco/rune
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-25 | – | 12위 (+3,396) | – | 14,449 |
+| 2026-12-26 | – | 10위 (+3,444) | – | 14,656 |

@@ -2,13 +2,13 @@
 repo: pydantic/monty
 url: https://github.com/pydantic/monty
 language: Rust
-stars: 9831
+stars: 10182
 summary: "인공지능이 작성한 파이썬 코드를 안전하고 빠르게 실행할 수 있게 해 주는 보안 실행 환경입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-25
-last_seen: 2026-12-25
-appearances: 1
+last_seen: 2026-12-26
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # pydantic/monty
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-25 | 16위 (+124) | – | – | 9,831 |
+| 2026-12-26 | 10위 (+281) | – | – | 10,182 |

@@ -2,13 +2,13 @@
 repo: BerriAI/litellm
 url: https://github.com/BerriAI/litellm
 language: Python
-stars: 65765
+stars: 66026
 summary: "OpenAI API 형식 하나로 100개가 넘는 다양한 거대언어모델(LLM)을 호출하고 관리할 수 있게 해 주는 AI 게이트웨이입니다."
 main_category: "AI 게이트웨이"
 categories: ["AI 게이트웨이", "개발자 도구", "백엔드"]
 first_seen: 2026-12-25
-last_seen: 2026-12-25
-appearances: 1
+last_seen: 2026-12-26
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # BerriAI/litellm
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-25 | 11위 (+80) | – | – | 65,765 |
+| 2026-12-26 | 13위 (+267) | – | – | 66,026 |
