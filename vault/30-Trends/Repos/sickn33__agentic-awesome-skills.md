@@ -2,13 +2,13 @@
 repo: sickn33/agentic-awesome-skills
 url: https://github.com/sickn33/agentic-awesome-skills
 language: Python
-stars: 54904
+stars: 55202
 summary: "Claude Code, Cursor 등 다양한 AI 코딩 도구에서 바로 활용할 수 있는 3,800여 개의 재사용 가능한 에이전트 기술 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2026-12-20
-last_seen: 2026-12-25
-appearances: 3
+last_seen: 2026-12-27
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # sickn33/agentic-awesome-skills
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 | 2026-12-20 | 3위 (+83) | – | – | 52,060 |
 | 2026-12-21 | 7위 (+613) | – | – | 52,676 |
 | 2026-12-25 | – | 10위 (+2,983) | – | 54,904 |
+| 2026-12-27 | – | 8위 (+3,351) | – | 55,202 |

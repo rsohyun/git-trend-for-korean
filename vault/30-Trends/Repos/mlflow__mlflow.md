@@ -2,13 +2,13 @@
 repo: mlflow/mlflow
 url: https://github.com/mlflow/mlflow
 language: Python
-stars: 30279
+stars: 30521
 summary: "에이전트와 거대 언어 모델, 머신러닝 모델을 개발하고 운영할 수 있게 해 주는 오픈소스 AI 엔지니어링 플랫폼입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "로컬 AI"]
 first_seen: 2026-12-26
-last_seen: 2026-12-26
-appearances: 1
+last_seen: 2026-12-27
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # mlflow/mlflow
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-26 | 5위 (+95) | – | – | 30,279 |
+| 2026-12-27 | – | 14위 (+934) | – | 30,521 |

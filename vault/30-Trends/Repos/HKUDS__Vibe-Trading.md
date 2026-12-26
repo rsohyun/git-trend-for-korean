@@ -2,13 +2,13 @@
 repo: HKUDS/Vibe-Trading
 url: https://github.com/HKUDS/Vibe-Trading
 language: Python
-stars: 43717
+stars: 43921
 summary: "사용자가 명령어 하나로 종합적인 트레이딩 기능과 전략 연구를 수행할 수 있는 개인용 트레이딩 에이전트 프로그램입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "로컬 AI", "금융"]
 first_seen: 2026-12-20
-last_seen: 2026-12-26
-appearances: 6
+last_seen: 2026-12-27
+appearances: 7
 tags: [ai-trend, repo]
 ---
 # HKUDS/Vibe-Trading
@@ -37,3 +37,4 @@ tags: [ai-trend, repo]
 | 2026-12-24 | 6위 (+744) | 15위 (+2,103) | – | 43,102 |
 | 2026-12-25 | – | 9위 (+2,785) | – | 43,387 |
 | 2026-12-26 | – | 7위 (+3,183) | – | 43,717 |
+| 2026-12-27 | – | 7위 (+3,482) | – | 43,921 |

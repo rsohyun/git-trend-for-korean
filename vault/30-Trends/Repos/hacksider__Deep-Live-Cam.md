@@ -2,13 +2,13 @@
 repo: hacksider/Deep-Live-Cam
 url: https://github.com/hacksider/Deep-Live-Cam
 language: Python
-stars: 101845
+stars: 102427
 summary: "단 한장의 사진만으로 영상이나 실시간 카메라 속 얼굴을 원하는 사람의 얼굴로 바꿔 주는 딥페이크 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "미디어 제작", "기기 유틸"]
 first_seen: 2026-12-23
-last_seen: 2026-12-25
-appearances: 3
+last_seen: 2026-12-27
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # hacksider/Deep-Live-Cam
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 | 2026-12-23 | 20위 (+412) | – | – | 100,593 |
 | 2026-12-24 | 20위 (+858) | – | – | 101,457 |
 | 2026-12-25 | 9위 (+447) | – | – | 101,845 |
+| 2026-12-27 | – | 13위 (+2,749) | – | 102,427 |

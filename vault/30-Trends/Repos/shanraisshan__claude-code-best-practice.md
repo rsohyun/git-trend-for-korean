@@ -2,13 +2,13 @@
 repo: shanraisshan/claude-code-best-practice
 url: https://github.com/shanraisshan/claude-code-best-practice
 language: HTML
-stars: 75875
+stars: 76122
 summary: "클로드 코드(Claude Code)를 체계적으로 활용하기 위한 모범 사례와 설정 방법을 모아 둔 저장소입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-17
-last_seen: 2026-12-26
-appearances: 10
+last_seen: 2026-12-27
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # shanraisshan/claude-code-best-practice
@@ -40,3 +40,4 @@ tags: [ai-trend, repo]
 | 2026-12-24 | – | 3위 (+5,211) | – | 75,417 |
 | 2026-12-25 | – | 4위 (+4,733) | – | 75,660 |
 | 2026-12-26 | – | 5위 (+3,798) | – | 75,875 |
+| 2026-12-27 | – | 11위 (+2,788) | 20위 (+6,725) | 76,122 |

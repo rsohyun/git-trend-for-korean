@@ -2,13 +2,13 @@
 repo: immich-app/immich
 url: https://github.com/immich-app/immich
 language: TypeScript
-stars: 124083
+stars: 124265
 summary: "스마트폰과 컴퓨터에 있는 사진과 동영상을 직접 구축한 서버에 안전하게 모으고 관리하는 고성능 미디어 관리 프로그램입니다."
 main_category: "기기 유틸"
 categories: ["기기 유틸", "개발자 도구"]
 first_seen: 2026-12-20
-last_seen: 2026-12-26
-appearances: 4
+last_seen: 2026-12-27
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # immich-app/immich
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-21 | 11위 (+684) | – | – | 122,867 |
 | 2026-12-25 | – | 14위 (+2,189) | – | 123,878 |
 | 2026-12-26 | – | 9위 (+2,210) | – | 124,083 |
+| 2026-12-27 | – | 10위 (+2,295) | – | 124,265 |
