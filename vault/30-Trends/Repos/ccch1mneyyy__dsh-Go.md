@@ -2,13 +2,13 @@
 repo: ccch1mneyyy/dsh-Go
 url: https://github.com/ccch1mneyyy/dsh-Go
 language: Dart
-stars: 79838
+stars: 81697
 summary: "Android 기기에서 DeepSeek Harness를 실행하고, 로컬 엔진 또는 원격 PC를 제어할 수 있게 해 주는 앱입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "모바일 앱", "개발자 도구"]
 first_seen: 2026-12-26
-last_seen: 2026-12-27
-appearances: 2
+last_seen: 2026-12-28
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # ccch1mneyyy/dsh-Go
@@ -38,3 +38,4 @@ DSH Go는 DeepSeek Harness의 Android 클라이언트로, 스마트폰에 Ubuntu
 |---|---|---|---|---|
 | 2026-12-26 | 2위 (+2,386) | – | 13위 (+46,586) | 77,508 |
 | 2026-12-27 | – | – | 12위 (+47,045) | 79,838 |
+| 2026-12-28 | – | – | 11위 (+48,794) | 81,697 |

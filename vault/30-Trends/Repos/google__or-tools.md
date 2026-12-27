@@ -2,13 +2,13 @@
 repo: google/or-tools
 url: https://github.com/google/or-tools
 language: C++
-stars: 15200
+stars: 15891
 summary: "복잡한 제약 조건 속에서 가장 효율적인 해답을 찾아내는 구글의 최적화 문제 해결 도구 모음입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "최적화", "알고리즘"]
 first_seen: 2026-12-27
-last_seen: 2026-12-27
-appearances: 1
+last_seen: 2026-12-28
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # google/or-tools
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-27 | 4위 (+247) | – | – | 15,200 |
+| 2026-12-28 | 5위 (+645) | – | – | 15,891 |

@@ -2,13 +2,13 @@
 repo: agegr/pi-web
 url: https://github.com/agegr/pi-web
 language: TypeScript
-stars: 9284
+stars: 9490
 summary: "pi 코딩 에이전트를 웹 브라우저에서 편리하게 사용할 수 있도록 도와주는 로컬 웹 UI 프로그램입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "기기 유틸"]
 first_seen: 2026-12-27
-last_seen: 2026-12-27
-appearances: 1
+last_seen: 2026-12-28
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # agegr/pi-web
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-27 | 15위 (+126) | – | – | 9,284 |
+| 2026-12-28 | 11위 (+196) | – | – | 9,490 |
