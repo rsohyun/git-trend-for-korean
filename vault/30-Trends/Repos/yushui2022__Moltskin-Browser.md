@@ -2,13 +2,13 @@
 repo: yushui2022/Moltskin-Browser
 url: https://github.com/yushui2022/Moltskin-Browser
 language: Python
-stars: 1084
+stars: 1702
 summary: "다양한 기기 지문과 프록시를 창마다 독립적으로 설정할 수 있는 오픈소스 안티탐지 브라우저입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "보안", "기기 유틸"]
 first_seen: 2026-12-28
-last_seen: 2026-12-28
-appearances: 1
+last_seen: 2026-12-29
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # yushui2022/Moltskin-Browser
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-28 | 9위 (+227) | – | – | 1,084 |
+| 2026-12-29 | 8위 (+532) | – | – | 1,702 |

@@ -2,13 +2,13 @@
 repo: nextlevelbuilder/ui-ux-pro-max-skill
 url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 language: Python
-stars: 172839
+stars: 174822
 summary: "다양한 플랫폼과 프레임워크에서 전문적인 UI/UX 디자인을 만들 수 있도록 AI에게 디자인 지식을 제공하는 도구입니다."
 main_category: "디자이너 도구"
 categories: ["디자이너 도구", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-08
-last_seen: 2026-12-27
-appearances: 6
+last_seen: 2026-12-29
+appearances: 7
 tags: [ai-trend, repo]
 ---
 # nextlevelbuilder/ui-ux-pro-max-skill
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-25 | 1위 (+1,267) | – | – | 169,871 |
 | 2026-12-26 | 6위 (+1,963) | – | – | 171,641 |
 | 2026-12-27 | 3위 (+1,280) | – | – | 172,839 |
+| 2026-12-29 | – | 13위 (+8,272) | – | 174,822 |

@@ -2,13 +2,13 @@
 repo: lusor-ai/lusor
 url: https://github.com/lusor-ai/lusor
 language: TypeScript
-stars: 1635
+stars: 2607
 summary: "Claude, ChatGPT, Cursor 등 AI 에이전트나 코드로 실제 아이폰과 안드로이드 기기를 제어하고 자동화할 수 있는 도구입니다."
 main_category: "모바일 자동화"
 categories: ["모바일 자동화", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-28
-last_seen: 2026-12-28
-appearances: 1
+last_seen: 2026-12-29
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # lusor-ai/lusor
@@ -33,3 +33,4 @@ AI 에이전트가 스마트폰 앱을 직접 조작하지 못해 발생하는 �
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-28 | 12위 (+46) | – | – | 1,635 |
+| 2026-12-29 | 6위 (+920) | – | – | 2,607 |

@@ -2,13 +2,13 @@
 repo: NVIDIA/warp
 url: https://github.com/NVIDIA/warp
 language: Python
-stars: 8021
+stars: 8696
 summary: "파이썬 함수를 GPU에서 빠르게 실행되는 코드로 바꿔 물리 시뮬레이션과 로보틱스 연산을 빠르게 처리할 수 있게 해 주는 프레임워크입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "머신러닝"]
 first_seen: 2026-12-28
-last_seen: 2026-12-28
-appearances: 1
+last_seen: 2026-12-29
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # NVIDIA/warp
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-28 | 13위 (+208) | – | – | 8,021 |
+| 2026-12-29 | 5위 (+680) | – | – | 8,696 |

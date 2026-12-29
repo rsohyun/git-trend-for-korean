@@ -2,13 +2,13 @@
 repo: openai/plugins
 url: https://github.com/openai/plugins
 language: JavaScript
-stars: 13344
+stars: 13451
 summary: "다양한 외부 도구와 서비스를 연동할 수 있는 코덱스(Codex) 플러그인 예제 모음입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-16
-last_seen: 2026-12-28
-appearances: 13
+last_seen: 2026-12-29
+appearances: 14
 tags: [ai-trend, repo]
 ---
 # openai/plugins
@@ -45,3 +45,4 @@ tags: [ai-trend, repo]
 | 2026-12-26 | – | – | 4위 (+4,845) | 13,165 |
 | 2026-12-27 | – | – | 5위 (+4,910) | 13,253 |
 | 2026-12-28 | – | – | 6위 (+4,980) | 13,344 |
+| 2026-12-29 | – | – | 6위 (+5,116) | 13,451 |

@@ -2,13 +2,13 @@
 repo: Panniantong/Agent-Reach
 url: https://github.com/Panniantong/Agent-Reach
 language: Python
-stars: 126499
+stars: 128643
 summary: "AI 에이전트가 소셜 미디어와 동영상 플랫폼의 글과 영상을 검색하고 읽을 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "크롤링"]
 first_seen: 2026-12-28
-last_seen: 2026-12-28
-appearances: 1
+last_seen: 2026-12-29
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Panniantong/Agent-Reach
@@ -33,3 +33,4 @@ AI 에이전트가 일반 검색으로는 찾기 어려운 소셜 미디어의 �
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-28 | 3위 (+1,925) | – | – | 126,499 |
+| 2026-12-29 | 9위 (+2,232) | – | – | 128,643 |

@@ -2,13 +2,13 @@
 repo: Gamer92000/echo-dot-assist
 url: https://github.com/Gamer92000/echo-dot-assist
 language: C
-stars: 3714
+stars: 4391
 summary: "아마존 에코(Echo) 기기의 내부 음성 인식 기능만 남긴 채 아마존 클라우드 대신 홈 어시스턴트(Home Assistant)와 연동해 로컬 음성 비서로 바꿔 주는 도구입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "스마트 홈", "기기 유틸"]
 first_seen: 2026-12-26
-last_seen: 2026-12-26
-appearances: 1
+last_seen: 2026-12-29
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # Gamer92000/echo-dot-assist
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-26 | 8위 (+293) | – | – | 3,714 |
+| 2026-12-29 | – | 16위 (+1,556) | – | 4,391 |

@@ -2,13 +2,13 @@
 repo: Leonxlnx/cinetic
 url: https://github.com/Leonxlnx/cinetic
 language: TypeScript
-stars: 14314
+stars: 15202
 summary: "AI 코딩 에이전트에게 지시하여 제품 출시 영상이나 모션 디자인을 코드로 직접 만들 수 있게 해 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "미디어 유틸"]
 first_seen: 2026-12-19
-last_seen: 2026-12-28
-appearances: 10
+last_seen: 2026-12-29
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # Leonxlnx/cinetic
@@ -42,3 +42,4 @@ tags: [ai-trend, repo]
 | 2026-12-26 | – | 1위 (+9,476) | – | 12,854 |
 | 2026-12-27 | – | 2위 (+9,306) | – | 13,629 |
 | 2026-12-28 | – | 3위 (+8,807) | – | 14,314 |
+| 2026-12-29 | – | 4위 (+6,968) | – | 15,202 |
