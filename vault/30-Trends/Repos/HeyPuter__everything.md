@@ -2,13 +2,13 @@
 repo: HeyPuter/everything
 url: https://github.com/HeyPuter/everything
 language: JavaScript
-stars: 14180
+stars: 17346
 summary: "유료 상용 소프트웨어를 대체하기 위해 다양한 오피스, 협업, 크리에이티브 도구를 오픈소스로 다시 만드는 프로젝트입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "오피스", "협업 도구"]
 first_seen: 2026-12-28
-last_seen: 2026-12-28
-appearances: 1
+last_seen: 2026-12-30
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # HeyPuter/everything
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-28 | 10위 (+1,465) | – | – | 14,180 |
+| 2026-12-30 | 10위 (+865) | – | – | 17,346 |

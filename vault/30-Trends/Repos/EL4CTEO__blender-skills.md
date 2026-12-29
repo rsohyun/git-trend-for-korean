@@ -2,13 +2,13 @@
 repo: EL4CTEO/blender-skills
 url: https://github.com/EL4CTEO/blender-skills
 language: Python
-stars: 6267
+stars: 8266
 summary: "Claude Code, Codex 등 AI 에이전트가 블렌더(Blender) 3D 작업을 전문적으로 수행할 수 있게 해 주는 작업 기술 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "3D 그래픽"]
 first_seen: 2026-12-16
-last_seen: 2026-12-16
-appearances: 1
+last_seen: 2026-12-30
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # EL4CTEO/blender-skills
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-16 | – | – | 7위 (+4,891) | 6,267 |
+| 2026-12-30 | – | – | 18위 (+5,075) | 8,266 |

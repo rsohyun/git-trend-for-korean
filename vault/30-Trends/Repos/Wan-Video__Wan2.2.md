@@ -2,13 +2,13 @@
 repo: Wan-Video/Wan2.2
 url: https://github.com/Wan-Video/Wan2.2
 language: Python
-stars: 21296
+stars: 21453
 summary: "글자나 이미지를 입력하면 고화질의 영상을 만들어 주는 오픈소스 대규모 영상 생성 AI 모델입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "기기 유틸"]
 first_seen: 2026-12-28
-last_seen: 2026-12-29
-appearances: 2
+last_seen: 2026-12-30
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # Wan-Video/Wan2.2
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-28 | – | – | 19위 (+2,001) | 21,050 |
 | 2026-12-29 | – | – | 21위 (+2,261) | 21,296 |
+| 2026-12-30 | – | – | 19위 (+2,261) | 21,453 |

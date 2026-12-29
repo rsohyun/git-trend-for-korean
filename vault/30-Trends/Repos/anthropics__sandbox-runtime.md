@@ -2,13 +2,13 @@
 repo: anthropics/sandbox-runtime
 url: https://github.com/anthropics/sandbox-runtime
 language: TypeScript
-stars: 8327
+stars: 8741
 summary: "컨테이너 없이 운영체제 수준에서 임의의 프로그램에 파일 및 네트워크 접근 제한을 걸어 주는 경량 샌드박스 도구입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구"]
 first_seen: 2026-12-25
-last_seen: 2026-12-25
-appearances: 1
+last_seen: 2026-12-30
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # anthropics/sandbox-runtime
@@ -31,3 +31,4 @@ AI 에이전트나 로컬 서버 등이 시스템을 임의로 조작하거나 �
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-25 | 15위 (+429) | – | – | 8,327 |
+| 2026-12-30 | – | 16위 (+1,054) | – | 8,741 |

@@ -2,13 +2,13 @@
 repo: thisnick/agent-wechat
 url: https://github.com/thisnick/agent-wechat
 language: Rust
-stars: 3547
+stars: 5082
 summary: "공식 앱 없이도 데스크톱, 터미널, API, AI 에이전트로 위챗을 사용할 수 있게 해 주는 오픈소스 위챗 대안 프로그램입니다."
 main_category: "메신저"
 categories: ["메신저", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-29
-last_seen: 2026-12-29
-appearances: 1
+last_seen: 2026-12-30
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # thisnick/agent-wechat
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-29 | 3위 (+841) | – | – | 3,547 |
+| 2026-12-30 | 4위 (+1,875) | – | – | 5,082 |
