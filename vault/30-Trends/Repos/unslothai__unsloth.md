@@ -2,13 +2,13 @@
 repo: unslothai/unsloth
 url: https://github.com/unslothai/unsloth
 language: Python
-stars: 85754
+stars: 85986
 summary: "내 PC에서 인공지능 모델을 직접 실행하고 학습시킬 수 있는 데스크톱 앱입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "개발자 도구", "AI 에이전트"]
 first_seen: 2026-12-06
-last_seen: 2026-12-30
-appearances: 16
+last_seen: 2026-12-31
+appearances: 17
 tags: [ai-trend, repo]
 ---
 # unslothai/unsloth
@@ -47,3 +47,4 @@ tags: [ai-trend, repo]
 | 2026-12-28 | – | – | 16위 (+5,253) | 85,455 |
 | 2026-12-29 | – | – | 18위 (+5,373) | 85,618 |
 | 2026-12-30 | – | – | 21위 (+5,373) | 85,754 |
+| 2026-12-31 | – | – | 21위 (+5,468) | 85,986 |

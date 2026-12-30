@@ -2,13 +2,13 @@
 repo: opendatalab/MinerU
 url: https://github.com/opendatalab/MinerU
 language: Python
-stars: 89025
+stars: 89649
 summary: "PDF이나 Office 문서를 AI가 처리하기 좋은 마크다운과 구조화된 JSON으로 변환해 주는 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "문서 처리", "AI 에이전트"]
 first_seen: 2026-12-27
-last_seen: 2026-12-30
-appearances: 4
+last_seen: 2026-12-31
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # opendatalab/MinerU
@@ -35,3 +35,4 @@ tags: [ai-trend, repo]
 | 2026-12-28 | 6위 (+962) | – | – | 87,069 |
 | 2026-12-29 | 10위 (+1,071) | – | – | 88,335 |
 | 2026-12-30 | – | 18위 (+2,587) | – | 89,025 |
+| 2026-12-31 | 10위 (+487) | 7위 (+3,455) | – | 89,649 |

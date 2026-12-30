@@ -2,13 +2,13 @@
 repo: NVIDIA/NOCA
 url: https://github.com/NVIDIA/NOCA
 language: Python
-stars: 14489
+stars: 14953
 summary: "격리된 가상 환경에서 AI 에이전트가 데스크톱, 브라우저, 터미널 작업을 수행하도록 실험하고 관리하는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "보안"]
 first_seen: 2026-12-23
-last_seen: 2026-12-30
-appearances: 4
+last_seen: 2026-12-31
+appearances: 5
 tags: [ai-trend, repo]
 ---
 # NVIDIA/NOCA
@@ -36,3 +36,4 @@ AI 에이전트가 그래픽 프로그램이나 웹 브라우저를 직접 조�
 | 2026-12-24 | 1위 (+2,976) | – | – | 11,020 |
 | 2026-12-25 | 4위 (+1,654) | – | – | 12,192 |
 | 2026-12-30 | – | 2위 (+7,304) | – | 14,489 |
+| 2026-12-31 | – | 4위 (+7,007) | – | 14,953 |

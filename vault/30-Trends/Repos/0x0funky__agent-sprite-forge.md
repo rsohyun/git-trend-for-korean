@@ -2,13 +2,13 @@
 repo: 0x0funky/agent-sprite-forge
 url: https://github.com/0x0funky/agent-sprite-forge
 language: Python
-stars: 12901
+stars: 14705
 summary: "AI 에이전트와 연동해 텍스트 명령을 웹 브라우저에서 바로 즐길 수 있는 2D 게임 아트와 플레이 가능한 게임으로 바꿔 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "게임 개발"]
 first_seen: 2026-12-26
-last_seen: 2026-12-30
-appearances: 5
+last_seen: 2026-12-31
+appearances: 6
 tags: [ai-trend, repo]
 ---
 # 0x0funky/agent-sprite-forge
@@ -36,3 +36,4 @@ tags: [ai-trend, repo]
 | 2026-12-28 | 2위 (+770) | – | – | 8,858 |
 | 2026-12-29 | 1위 (+1,492) | 11위 (+3,153) | – | 10,771 |
 | 2026-12-30 | 1위 (+2,028) | 4위 (+3,153) | 23위 (+4,310) | 12,901 |
+| 2026-12-31 | 2위 (+2,252) | 2위 (+5,225) | 11위 (+6,077) | 14,705 |

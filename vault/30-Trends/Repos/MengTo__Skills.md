@@ -2,13 +2,13 @@
 repo: MengTo/Skills
 url: https://github.com/MengTo/Skills
 language: HTML
-stars: 14614
+stars: 14730
 summary: "디자이너와 개발자가 AI 코딩 도구에 전달해 3D 그래픽, 게임, 웹 페이지를 구현할 수 있게 해 주는 재사용 가능한 기술 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 디자인"]
 first_seen: 2026-12-17
-last_seen: 2026-12-30
-appearances: 13
+last_seen: 2026-12-31
+appearances: 14
 tags: [ai-trend, repo]
 ---
 # MengTo/Skills
@@ -43,3 +43,4 @@ tags: [ai-trend, repo]
 | 2026-12-28 | – | – | 10위 (+5,835) | 14,350 |
 | 2026-12-29 | – | – | 12위 (+5,983) | 14,506 |
 | 2026-12-30 | – | – | 13위 (+5,983) | 14,614 |
+| 2026-12-31 | – | – | 17위 (+6,050) | 14,730 |

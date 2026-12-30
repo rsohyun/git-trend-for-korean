@@ -2,13 +2,13 @@
 repo: togg53192-cmd/jailbreaks
 url: https://github.com/togg53192-cmd/jailbreaks
 language: 
-stars: 13661
+stars: 32869
 summary: "다양한 LLM 모델용 시스템 프롬프트와 에이전트 설정을 바로 복사해 사용할 수 있게 제공하는 컬렉션입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "보안", "개발자 도구"]
-first_seen: 
-last_seen: 
-appearances: 0
+first_seen: 2026-12-31
+last_seen: 2026-12-31
+appearances: 1
 tags: [ai-trend, repo]
 ---
 # togg53192-cmd/jailbreaks
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 ## 등장 기록
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
+| 2026-12-31 | 16위 (+1,158) | – | – | 32,869 |

@@ -2,13 +2,13 @@
 repo: VoltAgent/awesome-design-md
 url: https://github.com/VoltAgent/awesome-design-md
 language: 
-stars: 148736
+stars: 149342
 summary: "인기 브랜드의 디자인 시스템을 분석해 놓은 텍스트 문서 모음으로, AI 코딩 도구가 일관된 사용자 인터페이스를 만들 수 있게 도와줍니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "디자인", "AI 에이전트"]
 first_seen: 2026-12-05
-last_seen: 2026-12-30
-appearances: 25
+last_seen: 2026-12-31
+appearances: 26
 tags: [ai-trend, repo]
 ---
 # VoltAgent/awesome-design-md
@@ -54,3 +54,4 @@ tags: [ai-trend, repo]
 | 2026-12-28 | – | – | 7위 (+17,967) | 147,226 |
 | 2026-12-29 | – | – | 8위 (+18,612) | 147,957 |
 | 2026-12-30 | – | – | 8위 (+18,612) | 148,736 |
+| 2026-12-31 | – | – | 9위 (+19,330) | 149,342 |

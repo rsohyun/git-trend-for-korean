@@ -2,13 +2,13 @@
 repo: infiniflow/ragflow
 url: https://github.com/infiniflow/ragflow
 language: Go
-stars: 96631
+stars: 97175
 summary: "다양한 형식의 문서를 분석해 정확한 답변을 찾아주는 RAG(검색증강생성) 엔진이자 AI 에이전트 기반 인프라입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "로컬 AI", "개발자 도구"]
 first_seen: 2026-12-30
-last_seen: 2026-12-30
-appearances: 1
+last_seen: 2026-12-31
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # infiniflow/ragflow
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-30 | 6위 (+273) | – | – | 96,631 |
+| 2026-12-31 | 7위 (+626) | – | – | 97,175 |

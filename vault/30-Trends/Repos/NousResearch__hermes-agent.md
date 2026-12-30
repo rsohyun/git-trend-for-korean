@@ -2,13 +2,13 @@
 repo: NousResearch/hermes-agent
 url: https://github.com/NousResearch/hermes-agent
 language: Python
-stars: 277461
+stars: 278166
 summary: "스스로 학습하고 발전하며 다양한 메신저와 환경에서 실행되는 자기 개선형 AI 에이전트입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "자동화"]
 first_seen: 2026-12-11
-last_seen: 2026-12-30
-appearances: 12
+last_seen: 2026-12-31
+appearances: 13
 tags: [ai-trend, repo]
 ---
 # NousResearch/hermes-agent
@@ -44,3 +44,4 @@ tags: [ai-trend, repo]
 | 2026-12-21 | – | 11위 (+3,944) | – | 274,824 |
 | 2026-12-22 | – | 11위 (+3,706) | – | 275,205 |
 | 2026-12-30 | 11위 (+365) | – | – | 277,461 |
+| 2026-12-31 | 15위 (+779) | – | – | 278,166 |
