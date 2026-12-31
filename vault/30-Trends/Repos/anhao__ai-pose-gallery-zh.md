@@ -2,13 +2,13 @@
 repo: anhao/ai-pose-gallery-zh
 url: https://github.com/anhao/ai-pose-gallery-zh
 language: TypeScript
-stars: 13357
+stars: 13709
 summary: "AI 绘画的姿势、服装、人像和原创角色卡参考图库与合成工作台，提供四大参考图库与多平台生图接口。"
 main_category: "AI 绘画"
 categories: ["AI 绘画", "开发者工具", "创意辅助"]
 first_seen: 2026-12-31
-last_seen: 2026-12-31
-appearances: 1
+last_seen: 2027-01-01
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # anhao/ai-pose-gallery-zh
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-31 | – | 10위 (+2,195) | – | 13,357 |
+| 2027-01-01 | – | 8위 (+2,377) | – | 13,709 |

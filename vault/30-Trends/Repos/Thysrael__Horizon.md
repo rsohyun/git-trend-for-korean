@@ -2,13 +2,13 @@
 repo: Thysrael/Horizon
 url: https://github.com/Thysrael/Horizon
 language: Python
-stars: 24535
+stars: 24948
 summary: "인공지능을 이용해 매일 영어와 중국어로 맞춤형 뉴스 요약 브리핑을 만들어 주는 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-05
-last_seen: 2026-12-31
-appearances: 8
+last_seen: 2027-01-01
+appearances: 9
 tags: [ai-trend, repo]
 ---
 # Thysrael/Horizon
@@ -37,3 +37,4 @@ tags: [ai-trend, repo]
 | 2026-12-29 | 2위 (+1,853) | 1위 (+6,163) | – | 22,656 |
 | 2026-12-30 | 3위 (+1,223) | 1위 (+6,163) | 14위 (+7,322) | 23,702 |
 | 2026-12-31 | – | 1위 (+7,285) | 10위 (+8,209) | 24,535 |
+| 2027-01-01 | – | 1위 (+8,288) | 9위 (+9,290) | 24,948 |
