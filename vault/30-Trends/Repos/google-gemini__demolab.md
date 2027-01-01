@@ -2,13 +2,13 @@
 repo: google-gemini/demolab
 url: https://github.com/google-gemini/demolab
 language: JavaScript
-stars: 12268
+stars: 12431
 summary: "AI 코딩 에이전트가 뛰어난 웹 인터페이스, 대화형 데모, 심층 연구 보고서를 만들 수 있도록 돕는 재사용 가능한 기술 모음입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 개발"]
 first_seen: 2026-12-25
-last_seen: 2027-01-01
-appearances: 7
+last_seen: 2027-01-02
+appearances: 8
 tags: [ai-trend, repo]
 ---
 # google-gemini/demolab
@@ -37,3 +37,4 @@ AI 코딩 에이전트가 복잡한 작업을 정확하게 수행하도록 안�
 | 2026-12-30 | – | – | 2위 (+9,950) | 11,886 |
 | 2026-12-31 | – | – | 3위 (+9,343) | 12,096 |
 | 2027-01-01 | – | – | 6위 (+9,640) | 12,268 |
+| 2027-01-02 | – | – | 9위 (+8,854) | 12,431 |

@@ -2,13 +2,13 @@
 repo: physicsdolphin/nv-uefi-unlocker
 url: https://github.com/physicsdolphin/nv-uefi-unlocker
 language: Rust
-stars: 7688
+stars: 9426
 summary: "NVIDIA 지포스 그래픽카드의 AI 연산 성능 제한을 UEFI 부팅 과정에서 풀어주는 프로그램입니다."
 main_category: "로컬 AI"
 categories: ["로컬 AI", "하드웨어 유틸", "개발자 도구"]
 first_seen: 2026-12-31
-last_seen: 2027-01-01
-appearances: 2
+last_seen: 2027-01-02
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # physicsdolphin/nv-uefi-unlocker
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-31 | 13위 (+1,217) | – | – | 5,760 |
 | 2027-01-01 | 10위 (+1,777) | – | – | 7,688 |
+| 2027-01-02 | 1위 (+1,568) | – | – | 9,426 |

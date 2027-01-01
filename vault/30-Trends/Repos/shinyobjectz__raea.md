@@ -2,13 +2,13 @@
 repo: shinyobjectz/raea
 url: https://github.com/shinyobjectz/raea
 language: TypeScript
-stars: 9480
+stars: 10269
 summary: "AI에게 지시하여 영상, 모션 그래픽, 3D, 게임을 리액트 코드로 만들고 GPU로 렌더링하는 프로그램입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "미디어 유틸"]
 first_seen: 2026-12-30
-last_seen: 2027-01-01
-appearances: 2
+last_seen: 2027-01-02
+appearances: 3
 tags: [ai-trend, repo]
 ---
 # shinyobjectz/raea
@@ -34,3 +34,4 @@ tags: [ai-trend, repo]
 |---|---|---|---|---|
 | 2026-12-30 | 5위 (+222) | – | – | 7,684 |
 | 2027-01-01 | 7위 (+430) | 10위 (+2,202) | – | 9,480 |
+| 2027-01-02 | – | 9위 (+2,488) | – | 10,269 |

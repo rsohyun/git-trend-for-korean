@@ -2,13 +2,13 @@
 repo: NVIDIA/SkillEvaluator
 url: https://github.com/NVIDIA/SkillEvaluator
 language: Python
-stars: 3808
+stars: 5810
 summary: "AI 에이전트의 성능과 안전성을 평가하고 개선하는 다단계 프레임워크입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구"]
 first_seen: 2026-11-16
-last_seen: 2026-11-19
-appearances: 3
+last_seen: 2027-01-02
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # NVIDIA/SkillEvaluator
@@ -33,3 +33,4 @@ AI 에이전트가 사용하는 지침과 파일(스킬)의 품질을 검증하�
 | 2026-11-16 | 12위 (+122) | – | – | 1,772 |
 | 2026-11-17 | 10위 (+873) | – | – | 2,892 |
 | 2026-11-19 | 5위 (+312) | – | – | 3,808 |
+| 2027-01-02 | 14위 (+153) | – | – | 5,810 |

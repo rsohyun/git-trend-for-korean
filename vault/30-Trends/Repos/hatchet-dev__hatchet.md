@@ -2,13 +2,13 @@
 repo: hatchet-dev/hatchet
 url: https://github.com/hatchet-dev/hatchet
 language: Go
-stars: 8734
+stars: 9110
 summary: "백그라운드 작업과 인공지능 에이전트, 안정적인 장기 실행 워크플로우를 대규모로 조율하는 엔진입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "백엔드", "작업 큐"]
 first_seen: 2027-01-01
-last_seen: 2027-01-01
-appearances: 1
+last_seen: 2027-01-02
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # hatchet-dev/hatchet
@@ -32,3 +32,4 @@ Hatchet은 백그라운드 작업과 복잡한 워크플로우를 안정적으�
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2027-01-01 | 8위 (+22) | – | – | 8,734 |
+| 2027-01-02 | 13위 (+313) | – | – | 9,110 |

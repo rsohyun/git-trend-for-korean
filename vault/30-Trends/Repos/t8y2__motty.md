@@ -2,13 +2,13 @@
 repo: t8y2/motty
 url: https://github.com/t8y2/motty
 language: 
-stars: 
+stars: 6867
 summary: "SSH, SFTP, 원격 데스크톱, AI 비서 기능을 하나의 창에서 제공하는 데스크톱 원격 관리 프로그램입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "기기 유틸", "네트워크"]
-first_seen: 
-last_seen: 
-appearances: 0
+first_seen: 2027-01-02
+last_seen: 2027-01-02
+appearances: 1
 tags: [ai-trend, repo]
 ---
 # t8y2/motty
@@ -31,3 +31,4 @@ tags: [ai-trend, repo]
 ## 등장 기록
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
+| 2027-01-02 | 4위 (+160) | – | – | 6,867 |

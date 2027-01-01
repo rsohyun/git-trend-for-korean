@@ -2,13 +2,13 @@
 repo: sergebulaev/linkedin-skills
 url: https://github.com/sergebulaev/linkedin-skills
 language: Python
-stars: 9772
+stars: 9952
 summary: "Claude Code와 Codex에서 사용할 수 있는 12개의 링크드인 마케팅 스킬 모음으로, 자연스러운 문체로 글과 댓글을 작성해 줍니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "마케팅 자동화"]
 first_seen: 2026-12-27
-last_seen: 2027-01-01
-appearances: 6
+last_seen: 2027-01-02
+appearances: 7
 tags: [ai-trend, repo]
 ---
 # sergebulaev/linkedin-skills
@@ -39,3 +39,4 @@ tags: [ai-trend, repo]
 | 2026-12-30 | – | 13위 (+1,953) | – | 9,394 |
 | 2026-12-31 | – | 8위 (+2,594) | – | 9,599 |
 | 2027-01-01 | – | 9위 (+2,790) | – | 9,772 |
+| 2027-01-02 | – | 10위 (+2,947) | – | 9,952 |

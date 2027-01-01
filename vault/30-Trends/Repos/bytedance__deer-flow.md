@@ -2,13 +2,13 @@
 repo: bytedance/deer-flow
 url: https://github.com/bytedance/deer-flow
 language: Python
-stars: 88235
+stars: 88595
 summary: "복잡한 다단계 작업을 스스로 조사하고 코딩하며 수행하는 오픈소스 슈퍼 에이전트 실행 환경입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "생산성"]
 first_seen: 2027-01-01
-last_seen: 2027-01-01
-appearances: 1
+last_seen: 2027-01-02
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # bytedance/deer-flow
@@ -32,3 +32,4 @@ DeerFlow는 인공지능 에이전트가 단 몇 분에서 몇 시간 동안 지
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2027-01-01 | 9위 (+403) | – | – | 88,235 |
+| 2027-01-02 | – | 12위 (+1,368) | – | 88,595 |

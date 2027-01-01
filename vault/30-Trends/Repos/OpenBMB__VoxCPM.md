@@ -2,13 +2,13 @@
 repo: OpenBMB/VoxCPM
 url: https://github.com/OpenBMB/VoxCPM
 language: Python
-stars: 46648
+stars: 47256
 summary: "30개 언어를 지원하며, 텍스트나 간단한 설명만으로 스튜디오 급의 자연스러운 음성을 생성하고 목소리를 복제하는 AI 음성 합성 프로그램입니다."
 main_category: "AI 음성"
 categories: ["AI 음성", "음성 합성", "개발자 도구"]
 first_seen: 2026-12-31
-last_seen: 2026-12-31
-appearances: 1
+last_seen: 2027-01-02
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # OpenBMB/VoxCPM
@@ -33,3 +33,4 @@ AI 모델을 활용해 텍스트를 사람의 목소리로 변환하거나 새�
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2026-12-31 | 4위 (+487) | – | – | 46,648 |
+| 2027-01-02 | – | 11위 (+2,554) | – | 47,256 |

@@ -2,13 +2,13 @@
 repo: kalil0321/reverse-api-engineer
 url: https://github.com/kalil0321/reverse-api-engineer
 language: Python
-stars: 17229
+stars: 18290
 summary: "웹사이트를 탐색하면 사이트가 실제로 사용하는 통신 규격을 분석해 원하는 언어의 API 연동 코드로 바꿔 주는 도구입니다."
 main_category: "개발자 도구"
 categories: ["개발자 도구", "AI 에이전트", "자동화"]
 first_seen: 2026-12-23
-last_seen: 2027-01-01
-appearances: 10
+last_seen: 2027-01-02
+appearances: 11
 tags: [ai-trend, repo]
 ---
 # kalil0321/reverse-api-engineer
@@ -42,3 +42,4 @@ tags: [ai-trend, repo]
 | 2026-12-30 | – | 3위 (+7,825) | – | 15,365 |
 | 2026-12-31 | – | 3위 (+8,120) | 12위 (+11,066) | 16,048 |
 | 2027-01-01 | – | 3위 (+7,506) | 11위 (+11,142) | 17,229 |
+| 2027-01-02 | – | 4위 (+7,424) | 12위 (+12,054) | 18,290 |

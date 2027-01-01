@@ -2,13 +2,13 @@
 repo: OpenBMB/MiniCPM-o
 url: https://github.com/OpenBMB/MiniCPM-o
 language: Python
-stars: 28020
+stars: 28347
 summary: "실시간으로 보고 듣고 말하며 생각과 도구 실행을 동시에 수행하는 오픈소스 전이중(Full-duplex) 멀티모달 AI 에이전트 모델입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "로컬 AI", "음성 및 비전 AI"]
 first_seen: 2027-01-01
-last_seen: 2027-01-01
-appearances: 1
+last_seen: 2027-01-02
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # OpenBMB/MiniCPM-o
@@ -32,3 +32,4 @@ tags: [ai-trend, repo]
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2027-01-01 | 11위 (+208) | – | – | 28,020 |
+| 2027-01-02 | 6위 (+365) | – | – | 28,347 |

@@ -2,13 +2,13 @@
 repo: firecrawl/firecrawl
 url: https://github.com/firecrawl/firecrawl
 language: TypeScript
-stars: 227302
+stars: 228272
 summary: "웹사이트를 AI가 읽기 쉬운 마크다운이나 구조화된 데이터로 바꿔 주고, AI 에이전트와 연동할 수 있게 해 주는 지식 인프라 도구입니다."
 main_category: "AI 에이전트"
 categories: ["AI 에이전트", "개발자 도구", "웹 크롤러"]
 first_seen: 2026-11-20
-last_seen: 2027-01-01
-appearances: 17
+last_seen: 2027-01-02
+appearances: 18
 tags: [ai-trend, repo]
 ---
 # firecrawl/firecrawl
@@ -49,3 +49,4 @@ tags: [ai-trend, repo]
 | 2026-12-04 | 6위 (+969) | – | – | 216,104 |
 | 2026-12-31 | 11위 (+504) | – | – | 226,323 |
 | 2027-01-01 | 6위 (+1,192) | – | – | 227,302 |
+| 2027-01-02 | 3위 (+912) | – | – | 228,272 |

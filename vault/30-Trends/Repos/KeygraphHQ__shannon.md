@@ -2,13 +2,13 @@
 repo: KeygraphHQ/shannon
 url: https://github.com/KeygraphHQ/shannon
 language: TypeScript
-stars: 55971
+stars: 56420
 summary: "소스 코드를 분석하고 실제 공격을 수행해 웹 애플리케이션과 API의 보안 취약점을 증명해 주는 AI 모의 해킹 도구입니다."
 main_category: "보안"
 categories: ["보안", "AI 에이전트", "개발자 도구"]
 first_seen: 2026-12-14
-last_seen: 2027-01-01
-appearances: 3
+last_seen: 2027-01-02
+appearances: 4
 tags: [ai-trend, repo]
 ---
 # KeygraphHQ/shannon
@@ -33,3 +33,4 @@ tags: [ai-trend, repo]
 | 2026-12-14 | 6위 (+83) | – | – | 53,622 |
 | 2026-12-15 | 9위 (+672) | – | – | 53,872 |
 | 2027-01-01 | 3위 (+178) | – | – | 55,971 |
+| 2027-01-02 | 7위 (+450) | – | – | 56,420 |

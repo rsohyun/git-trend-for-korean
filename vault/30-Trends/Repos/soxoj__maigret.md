@@ -2,13 +2,13 @@
 repo: soxoj/maigret
 url: https://github.com/soxoj/maigret
 language: Python
-stars: 42880
+stars: 43694
 summary: "사용자의 닉네임만으로 전 세계 수만 개의 웹사이트에서 계정을 찾아내고 프로필 정보를 수집해 주는 도구입니다."
 main_category: "보안"
 categories: ["보안", "개발자 도구", "OSINT"]
 first_seen: 2027-01-01
-last_seen: 2027-01-01
-appearances: 1
+last_seen: 2027-01-02
+appearances: 2
 tags: [ai-trend, repo]
 ---
 # soxoj/maigret
@@ -33,3 +33,4 @@ Maigret은 특정 닉네임을 사용하는 대상이 어떤 웹사이트에 가
 | 날짜 | Today | Week | Month | ★ |
 |---|---|---|---|---|
 | 2027-01-01 | 5위 (+134) | – | – | 42,880 |
+| 2027-01-02 | 8위 (+683) | – | – | 43,694 |
